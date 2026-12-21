@@ -40,6 +40,8 @@ Commit everything onto that branch with the `commit` skill.
 
 The user merges the PR, or explicitly approves Claude merging it. Approval covers that one PR only.
 
+Wait for the checks with `gh pr checks <pr> --watch`, then make a merge commit: `gh pr merge <pr> --merge --subject "<PR title> (#<pr>)" --body ""`. The subject adds the PR number, so the PR title itself ends without one; the `PR title` check enforces this.
+
 ## 5. Clean up after the merge
 
 1. Confirm the PR is merged: `gh pr view <pr> --json state` reports `MERGED`. Otherwise stop.
