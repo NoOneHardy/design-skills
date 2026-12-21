@@ -20,6 +20,10 @@ _Avoid_: Web app, dashboard, product UI
 The goals of one design, approved by the user before anything is designed: audience, task, real content, limits and how success is judged. It contains no design choices.
 _Avoid_: Specification, spec, requirements
 
+**Review Context**:
+The audience and main task a Design Review judges against when no Brief exists, confirmed by the user before the review starts.
+_Avoid_: Mini brief, short brief, assumed brief
+
 **Prototype**:
 A working, throwaway version of a design, made to be looked at and tried. It is judged by its visuals and interaction, never by its code.
 _Avoid_: Mockup, draft, implementation
