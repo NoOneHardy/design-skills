@@ -11,8 +11,6 @@ How the engineering skills should consume this repo's domain documentation when 
 
 If any of these don't exist, **proceed silently**. Don't flag their absence; don't suggest creating them upfront. The `/domain-modeling` skill (reached via `/grill-with-docs` and `/improve-codebase-architecture`) creates the glossary and ADRs lazily when terms or decisions actually get resolved.
 
-The Alexandria idea linked in the foundation is background only. Where it disagrees with the foundation, the foundation wins.
-
 ## Layout
 
 Single-context: one `GLOSSARY.md` and one `docs/adr/`, both for the whole repo.
@@ -27,4 +25,4 @@ If the concept you need isn't in the glossary yet, that's a signal: either you'r
 
 If your output contradicts the foundation or an existing ADR, surface it explicitly rather than silently overriding:
 
-> _Contradicts ADR-0007 (event-sourced orders), but worth reopening because…_
+> _Contradicts the foundation ("No skill edits production code"), but worth reopening because…_
