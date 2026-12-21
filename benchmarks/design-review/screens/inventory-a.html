@@ -9,107 +9,117 @@
 </style>
 <style>
 :root{
-  --page:#e9f0f2; --card:#fbfdfd; --ink:#0f2830; --soft:#48606a; --line:#c9d6da; --edge:#718a94;
-  --now:#c22a14; --now-bg:#ffe3dc; --soon:#7a4b00; --soon-bg:#ffdf94; --act:#0b4f5c; --act-2:#083b45;
-  --unknown:#5a4a86; --unknown-bg:#e8e3f6;
+  --page:#eef2f0; --card:#fff; --ink:#10221c; --soft:#4f605a; --line:#d5deda; --edge:#74857e; --sel:#dcebe4;
+  --act:#0f5c43; --act-2:#0a4431; --now:#c42d17; --deep:#0d2f25;
 }
 *{box-sizing:border-box}
 html{scrollbar-gutter:stable}
-body{margin:0;background:var(--page);color:var(--ink);font:400 1rem/1.45 "Schibsted Grotesk",system-ui,sans-serif;padding-bottom:7rem}
+body{margin:0;background:var(--page);color:var(--ink);font:400 1rem/1.4 "Schibsted Grotesk",system-ui,sans-serif}
 button,input{font:inherit;color:inherit}
 button{cursor:pointer}
 h1,h2,h3,p,ul,dl,dd{margin:0;padding:0}
 ul{list-style:none}
 [hidden]{display:none!important}
-:focus-visible{outline:3px solid var(--act);outline-offset:3px;border-radius:6px}
+:focus-visible{outline:3px solid var(--act);outline-offset:2px;border-radius:6px}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 .skip{position:absolute;left:1rem;top:-5rem;background:var(--ink);color:#fff;padding:.7rem 1rem;border-radius:8px;z-index:9}
 .skip:focus{top:1rem}
 
-.wrap{max-width:84rem;margin:0 auto;padding:0 clamp(1rem,3vw,2.5rem)}
-.bar{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding:1.25rem 0 0;color:var(--soft)}
-.bar b{color:var(--ink);font-weight:800;font-size:1.15rem;letter-spacing:-.02em}
-.answer{padding:clamp(1.75rem,5vw,3.75rem) 0 clamp(1.5rem,3vw,2.5rem);max-width:60rem}
-.answer h1{font-weight:700;font-size:clamp(2rem,1.3rem + 3.1vw,4rem);line-height:1.04;letter-spacing:-.04em;text-wrap:balance}
-.answer h1 a{color:var(--now);text-decoration-thickness:.06em;text-underline-offset:.12em}
-.answer h1 a:hover{text-decoration-thickness:.11em}
-.answer p{margin-top:1rem;font-size:1.125rem;color:var(--soft);max-width:44rem}
+.ico{display:block;flex:none;overflow:visible}
+.ico .o{fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.ico rect{transition:y .25s ease-out}
+.ico{--fill:#6cc79a}
+.ico .now{fill:var(--fill);opacity:.35}
+.ico .then{fill:var(--fill)}
+.ui{width:1.35rem;height:1.35rem;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 
-.tools{display:flex;flex-wrap:wrap;gap:.75rem 1.25rem;align-items:center;margin-bottom:1rem}
-.places{display:flex;flex-wrap:wrap;gap:.35rem}
-.places button{border:1px solid var(--edge);background:transparent;border-radius:99px;padding:.5rem .95rem;min-height:2.75rem}
-.places button:hover{background:#dbe6e9}
-.places button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
-.places span{opacity:.85;margin-left:.3rem;font-variant-numeric:tabular-nums}
-.search{flex:1 1 14rem;max-width:22rem}
-.search input{width:100%;min-height:2.75rem;border:1px solid var(--edge);border-radius:99px;background:var(--card);padding:.5rem 1.1rem}
+.side{background:var(--deep);color:#fff;padding:.8rem 1rem 0}
+.side :focus-visible{outline-color:#fff}
+.id{color:#b9d0c6}
+.id b{color:#fff;font-weight:800;font-size:1.2rem;letter-spacing:-.03em;margin-right:.6rem}
+.places{display:flex;flex-wrap:wrap;gap:0 .2rem;margin:.35rem -.5rem 0}
+.places button{display:flex;align-items:center;gap:.45rem;border:0;background:none;padding:.5rem;min-height:3rem;border-bottom:3px solid transparent;color:#b9d0c6;font-weight:600}
+.places button:hover{color:#fff}
+.places button[aria-pressed=true]{color:#fff;border-bottom-color:#fff}
+
+.front{min-width:0;padding:0 1rem 7rem}
+.tools{display:flex;flex-wrap:wrap;gap:.6rem 1rem;align-items:center;padding:1.1rem 0 .2rem}
+.tools h1{font-size:1.625rem;font-weight:750;letter-spacing:-.03em;margin-right:auto}
+.search{flex:1 1 11rem;max-width:17rem;position:relative}
+.search .ui{position:absolute;left:.8rem;top:50%;transform:translateY(-50%);color:var(--soft);pointer-events:none}
+.search input{width:100%;min-height:2.9rem;border:1px solid var(--edge);border-radius:12px;background:var(--card);padding:.4rem .8rem .4rem 2.7rem}
 .search input::placeholder{color:var(--soft);opacity:1}
 
-.front{min-width:0}
-.split{display:grid;grid-template-columns:minmax(0,1fr);gap:1.5rem;align-items:start}
-.list>*{--day:2.2rem}
-.list{background:var(--card);border-radius:18px;container-type:inline-size;padding:.25rem 0 .75rem;min-width:0}
-.row,.cols{display:flex;flex-wrap:wrap;gap:.1rem 1rem;padding:.8rem 1.25rem;align-items:center}
-@container (max-width:44.99rem){.cols{display:none}}
-.group h2{font-size:1rem;font-weight:700;padding:1.5rem 1.25rem .5rem;border-bottom:1px solid var(--line)}
-.group.today h2{color:var(--now)}
-.group li+li{border-top:1px solid var(--line)}
-.row{color:inherit;text-decoration:none;position:relative;min-height:4rem}
-.row:hover{background:#edf4f5}
-.row:focus-visible{outline-offset:-3px}
-.row[aria-current]{background:#d9e8eb}
-.name{font-weight:650;font-size:1.0625rem;overflow-wrap:anywhere;hyphens:auto}
-.place{display:block;font-weight:400;font-size:.9rem;color:var(--soft)}
-.row .name{flex:1 1 8rem}
-.left{margin-left:auto;font-weight:650;text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
-.ends{flex:1 0 100%;font-size:.95rem;color:var(--soft)}
-.ends .tag{display:inline-block;border-radius:6px;padding:.05rem .5rem;margin-left:-.5rem;font-weight:600}
-.t-now .tag{background:var(--now-bg);color:#9d1e0b}
-.t-soon .tag{background:var(--soon-bg);color:#633c00}
-.t-none .tag{background:var(--unknown-bg);color:var(--unknown)}
-.ruler{display:none}
-@container (min-width:45rem){
-  .row,.cols{display:grid;grid-template-columns:minmax(0,1fr) 5.5rem 14rem repeat(8,var(--day));column-gap:0;padding-block:.65rem}
-  .cols{padding-block:1rem .25rem;font-size:.85rem;color:var(--soft);align-items:end}
-  .cols .day{text-align:center;line-height:1.2}
-  .cols .day b{display:block;color:var(--ink);font-size:1rem;font-weight:650}
-  .cols .r{text-align:right}
-  .cols .e,.ends{padding-left:1.75rem}
-  .ends{grid-column:auto}
-  .group h2{padding-top:1.25rem}
-  .ruler{display:grid;grid-column:4/-1;grid-template-columns:subgrid;align-self:stretch;margin-block:-.65rem;align-items:center;background:repeating-linear-gradient(90deg,var(--line) 0 1px,transparent 1px var(--day))}
-  .run{grid-row:1;height:3px;background:var(--edge);margin-inline:calc(var(--day)/2)}
-  .dot{grid-row:1;justify-self:center;width:1.3rem;height:1.3rem;border-radius:50%;background:var(--ink);z-index:1}
-  .t-now .dot{background:var(--now);width:1.75rem;height:1.75rem}
-  .t-soon .dot{background:#f0a81c;box-shadow:0 0 0 2px var(--soon)}
-  .beyond{margin-right:0;position:relative}
-  .beyond::after{content:"";position:absolute;right:0;top:50%;width:.55rem;height:.55rem;border:solid var(--edge);border-width:3px 3px 0 0;transform:translateY(-50%) rotate(45deg)}
-  .unknown{grid-row:1;grid-column:1/-1;height:0;border-top:3px dashed #9284bb;margin:0 calc(var(--day)/2)}
-}
-@container (min-width:65rem){.list>*{--day:4.6rem} .list .row,.list .cols{grid-template-columns:minmax(0,1fr) 5.5rem 16rem repeat(8,var(--day))}}
-.empty{padding:2.5rem 1.25rem;text-align:center}
-.empty p{margin-bottom:1rem;font-size:1.125rem}
+.list{min-width:0}
+.list:focus{outline:none}
+.group{margin-top:1.6rem}
+.group h2{font-size:1.125rem;font-weight:750;letter-spacing:-.015em;margin-bottom:.6rem}
+.group ul{display:grid;gap:.7rem;grid-template-columns:repeat(auto-fill,minmax(min(100%,9.4rem),1fr))}
+.row{position:relative;display:flex;flex-direction:column;height:100%;color:inherit;text-decoration:none;border-radius:16px;padding:.9rem;background:var(--card);box-shadow:0 1px 2px #10221c1f}
+.row:hover{box-shadow:0 0 0 2px var(--edge)}
+.row[aria-current],.row[aria-current]:hover{box-shadow:0 0 0 3px var(--ink)}
+.row:focus-visible{outline-offset:5px;border-radius:16px}
+.row .ico{width:3.4rem;height:3.4rem;color:var(--act);margin-bottom:.8rem}
+.name{font-weight:700;line-height:1.2;overflow-wrap:anywhere;hyphens:auto}
+.left{font-variant-numeric:tabular-nums;margin-top:.15rem}
+.ends{color:var(--soft);margin-top:auto;padding-top:.5rem}
+.week .ends{color:var(--ink);font-weight:700}
+.week .row{display:flex}
 
-.detail{background:var(--card);border-radius:18px;padding:1.5rem clamp(1.25rem,3vw,1.75rem) 1.75rem;min-width:0}
-.detail h2{font-size:1.85rem;line-height:1.1;letter-spacing:-.03em;font-weight:700;overflow-wrap:anywhere;hyphens:auto;margin:.9rem 0 .3rem}
+.today ul{grid-template-columns:repeat(auto-fit,minmax(min(100%,9.4rem),1fr))}
+.today .row{background:var(--now);color:#fff;padding:1.1rem;box-shadow:0 10px 24px -12px #c42d1799}
+.today .row .ico{--fill:#ff917b;color:#fff;width:5rem;height:5rem}
+.today .row[aria-current]{box-shadow:0 0 0 3px var(--page),0 0 0 6px var(--ink)}
+.today .name{font-size:clamp(1.25rem,1rem + 1.1vw,1.75rem);font-weight:800;letter-spacing:-.025em;line-height:1.08}
+.today .left{font-size:1.25rem;font-weight:600}
+.today .ends{color:#fff}
+
+.none .row{background:none;box-shadow:none;border:2px dashed var(--edge);padding:calc(.9rem - 2px)}
+.none .row .ico{--fill:#bccac3;color:var(--soft)}
+.none .row[aria-current]{box-shadow:0 0 0 3px var(--ink);border-color:transparent}
+
+.later ul,.gone ul{grid-template-columns:repeat(auto-fill,minmax(min(100%,15rem),1fr));gap:.3rem .7rem}
+.later .row,.gone .row{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:0 .8rem;align-items:center;background:none;box-shadow:none;padding:.5rem .6rem}
+.later .row[aria-current],.gone .row[aria-current]{box-shadow:0 0 0 3px var(--ink)}
+.later .row .ico,.gone .row .ico{--fill:#bccac3;width:2rem;height:2rem;margin:0;grid-row:1/3;color:var(--soft)}
+.later .name,.gone .name{font-weight:550}
+.later .left,.gone .left{grid-column:3;grid-row:1/3;margin:0;color:var(--soft)}
+.later .ends,.gone .ends{grid-column:2;margin:0;padding:0;font-size:.9rem}
+.later h2{color:var(--soft);font-weight:600}
+.group summary{cursor:pointer;color:var(--soft);font-weight:600;padding:.7rem 0}
+@media (min-width:56rem){.group:is(.week,.none) ul{grid-template-columns:repeat(auto-fill,minmax(8.9rem,1fr))}}
+.empty{padding:2.5rem 1rem;text-align:center}
+.empty p{margin-bottom:1rem;font-size:1.0625rem}
+
+.detail{background:var(--card);padding:.6rem 1rem 8rem;min-width:0;}
+.detail>*{max-width:26rem}
+.top{display:flex;align-items:center;gap:1.1rem;margin:.4rem 0 .2rem}
+.top .ico{width:7rem;height:7rem;color:var(--act)}
+.top.t-now .ico{--fill:#ff917b;color:var(--now)}
+.top.t-none .ico{--fill:#bccac3;color:var(--soft)}
+.top>div{min-width:0}
+.top .quiet{margin-top:.15rem}
+.detail h2{font-size:1.375rem;line-height:1.2;letter-spacing:-.015em;font-weight:700;overflow-wrap:anywhere;hyphens:auto;margin:.2rem 0 .1rem}
 .detail h2:focus{outline:none}
-.detail h3{font-size:1rem;font-weight:700;margin:1.75rem 0 .5rem}
-.big{font-size:3rem;line-height:1;font-weight:700;letter-spacing:-.04em;margin:1.1rem 0 .3rem;font-variant-numeric:tabular-nums}
-.big small{font-size:1.125rem;font-weight:500;letter-spacing:0;color:var(--soft)}
+.detail h3{font-size:.9375rem;font-weight:700;margin:1.4rem 0 .4rem}
+.big{font-size:1.75rem;line-height:1.1;font-weight:800;letter-spacing:-.03em;margin:.2rem 0 0;font-variant-numeric:tabular-nums}
+.big small{font-size:1rem;font-weight:500;letter-spacing:0;color:var(--soft)}
 .quiet{color:var(--soft)}
-.packs{border:0;margin:1.5rem 0 0;padding:0}
+.packs{min-width:0;border:0;margin:1.2rem 0 0;padding:0}
 .packs legend{font-weight:700;padding:0;margin-bottom:.5rem}
 .packs label{display:grid;grid-template-columns:auto 1fr auto;gap:.1rem .75rem;align-items:center;border:1px solid var(--edge);padding:.7rem .9rem;cursor:pointer}
 .packs label:first-of-type{border-radius:10px 10px 0 0}
 .packs label:last-of-type{border-radius:0 0 10px 10px;border-top:0}
-.packs label:has(:checked){background:#d9e8eb}
+.packs label:has(:checked){background:var(--sel)}
 .packs input{width:1.2rem;height:1.2rem;accent-color:var(--act);margin:0}
 .packs strong{font-weight:650;font-variant-numeric:tabular-nums}
-.use{margin-top:1.75rem}
+.use{margin-top:1.2rem}
 .use>label,.fix label{display:block;font-weight:700;margin-bottom:.5rem}
 .step{display:grid;grid-template-columns:52px minmax(0,1fr) 52px;max-width:20rem}
-.step button{border:1px solid var(--edge);background:var(--page);font-size:1.5rem;line-height:1;min-height:3.25rem}
-.step button:hover{background:#d3e0e4}
+.fix summary::-webkit-details-marker,.log summary::-webkit-details-marker{display:none}
+#back{display:inline-flex;align-items:center;gap:.4rem}
+.step button{display:grid;place-items:center;border:1px solid var(--edge);background:var(--page);font-size:1.5rem;line-height:1;min-height:2.9rem}
+.step button:hover{background:var(--sel)}
 .step button:first-child{border-radius:10px 0 0 10px}
 .step button:last-child{border-radius:0 10px 10px 0}
 .field{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:.4rem;border:solid var(--edge);border-width:1px 0;background:#fff;cursor:text}
@@ -119,51 +129,69 @@ ul{list-style:none}
 .link{background:none;border:0;text-decoration:underline;text-underline-offset:.2em;padding:.5rem .1rem;min-height:2.5rem;color:var(--act);font-weight:600}
 .link:hover{text-decoration-thickness:2px}
 .quick .link{margin-right:.9rem}
-.go{background:var(--act);color:#fff;border:0;border-radius:10px;font-weight:700;font-size:1.0625rem;padding:.9rem 1.5rem;min-height:3.25rem;width:100%;max-width:20rem}
+.go{background:var(--act);color:#fff;border:0;border-radius:10px;font-weight:700;padding:.7rem 1.5rem;min-height:2.9rem;width:100%;max-width:20rem}
 .go:hover{background:var(--act-2)}
-.err{color:#9d1e0b;font-weight:600;margin:.6rem 0 0}
+.err{color:var(--now);font-weight:600;margin:.6rem 0 0}
 .err:empty{display:none}
 .use .err{margin-bottom:.8rem}
-.fix{margin-top:1.75rem;border-top:1px solid var(--line);padding-top:.6rem}
-.fix summary{cursor:pointer;font-weight:600;color:var(--act);padding:.6rem 0}
+.fix,.log{border-top:1px solid var(--line)}
+.fix{margin-top:1.75rem}
+.leaves{margin:.1rem 0 .8rem;font-weight:600}
+.fix summary .ui,.log summary .ui{vertical-align:-.3rem;margin-right:.55rem}
+.fix summary,.log summary{list-style:none;cursor:pointer;font-weight:550;color:var(--soft);padding:.7rem 0;min-height:2.75rem}
 .fix .in{padding:.6rem 0 0}
 .fix .one{margin-bottom:1rem}
 .fix input{width:7rem;border:1px solid var(--edge);border-radius:10px;background:#fff;min-height:2.75rem;padding:.4rem .8rem;margin-right:.4rem}
 .second{background:none;border:2px solid var(--act);color:var(--act);border-radius:10px;font-weight:700;padding:.6rem 1.2rem;min-height:2.75rem}
-.second:hover{background:#d9e8eb}
-.log li{display:flex;justify-content:space-between;gap:1rem;padding:.55rem 0;border-top:1px solid var(--line)}
+.second:hover{background:var(--sel)}
+.log li+li{border-top:1px solid var(--line)}
+.log li{display:flex;justify-content:space-between;gap:1rem;padding:.45rem 0}
 .log .link{padding:.1rem 0;min-height:1.75rem;margin-left:.6rem}
-.log time{color:var(--soft);white-space:nowrap}
+.log time{color:var(--soft);text-align:right}
 
 .said{position:fixed;inset:auto 0 0;display:flex;justify-content:center;pointer-events:none;padding:1rem;z-index:5}
-.said>div{pointer-events:auto;background:var(--ink);color:#fff;border-radius:14px;padding:.7rem .8rem .7rem 1.25rem;display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1rem;max-width:44rem;max-height:60vh;overflow:auto;box-shadow:0 10px 30px #0f283055}
+.said>div{pointer-events:auto;background:var(--ink);color:#fff;border-radius:14px;padding:.7rem .8rem .7rem 1.25rem;display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1rem;max-width:44rem;max-height:60vh;overflow:auto;box-shadow:0 10px 30px #1b211e55}
 .said>div:focus{outline:none}
 .said p{flex:1 1 11rem;overflow-wrap:anywhere}
 .acts{display:flex;flex-wrap:wrap;gap:.5rem}
-.said button{background:none;border:1px solid #b9ccd2;color:#fff;border-radius:9px;min-height:2.75rem;padding:.4rem .9rem;font-weight:650;white-space:nowrap}
-.said button:hover{background:#24444e}
+.said button{background:none;border:1px solid #aab5af;color:#fff;border-radius:9px;min-height:2.75rem;padding:.4rem .9rem;font-weight:650;white-space:nowrap}
+.said button:hover{background:#39433e}
 .said :focus-visible{outline-color:#fff}
 
+@media (max-width:74.99rem){body.reading .front,body.reading .places{display:none} body.reading .side{padding-bottom:.8rem} body.reading{background:var(--card)}}
+@media (max-width:26rem){.places .ui{display:none}}
+@media (min-width:56rem){
+  .app{display:grid;grid-template-columns:12.5rem minmax(0,1fr)}
+  .side{position:sticky;top:0;height:100vh;overflow:auto;padding:1.35rem .75rem}
+  .id{padding:0 .7rem}
+  .id b{display:block;font-size:1.5rem}
+  .places,body.reading .places{display:grid;gap:.25rem;margin:1.6rem 0 0}
+  .places button{border:0;border-radius:11px;gap:.75rem;padding:.6rem .7rem;text-align:left}
+  .places button:hover{background:#1a4234}
+  .places button[aria-pressed=true]{background:#fff;color:var(--deep)}
+  .front{padding-inline:2rem}
+  .detail{padding-inline:2rem;min-height:100vh}
+}
 @media (min-width:75rem){
-  .split.open{grid-template-columns:minmax(0,1fr) 25rem}
-  .detail{position:sticky;top:1rem;margin-top:1.25rem;max-height:calc(100vh - 2rem);overflow:auto}
+  .work{display:grid;grid-template-columns:minmax(0,1fr) 23rem;align-items:start}
+  .detail{position:sticky;top:0;height:100vh;overflow:auto;padding:1.2rem 1.5rem 7rem}
+  #back{display:none}
 }
-@media (max-width:74.99rem){
-  body.reading .front{display:none}
-  body.reading .detail{max-width:40rem;margin-top:1.25rem}
-}
+@media (prefers-reduced-motion:reduce){.ico rect{transition:none}}
 </style>
 </head>
 <body>
 <a class="skip" href="#list">Skip to the food list</a>
-<div class="wrap">
-  <header class="bar"><b>Sooner</b><span>Lindenweg 9, Thu 15 October</span></header>
-  <main class="split" id="split">
+<div class="app">
+  <header class="side">
+    <p class="id"><b>Sooner</b><span>Lindenweg 9</span></p>
+    <div class="places" id="places" role="group" aria-label="Where it is kept"></div>
+  </header>
+  <main class="work">
     <div class="front">
-      <section class="answer"><h1 id="headline"></h1><p id="next"></p></section>
       <div class="tools" role="search" aria-label="Food">
-        <div class="places" id="places" role="group" aria-label="Where it is kept"></div>
-        <div class="search"><label class="vh" for="q">Find a food</label><input id="q" type="search" placeholder="Find a food" autocomplete="off"></div>
+        <h1 id="title">All food</h1>
+        <div class="search"><label class="vh" for="q">Find a food</label><svg class="ui" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg><input id="q" type="search" placeholder="Find a food" autocomplete="off"></div>
       </div>
       <p class="vh" role="status" id="count"></p>
       <section class="list" id="list" aria-label="Food list" tabindex="-1"></section>
@@ -175,6 +203,36 @@ ul{list-style:none}
 <p class="vh" role="status" id="live"></p>
 
 <script>
+// each food: silhouette that fills up, detail lines, amount when full
+const FOOD = {
+  chicken: ['M30 5c8 0 14 6 14 13 0 10-9 16-18 16-2 0-4 2-6 4 1 3-1 6-4 6-2 0-3-1-4-3-2-1-4-2-4-4 0-3 3-5 6-4 2-2 4-4 4-6C18 13 22 5 30 5z', 'M31 12c4 0 6 3 6 6', 600],
+  spinach: ['M24 3c12 7 16 16 14 24-2 7-7 11-14 11s-12-4-14-11C8 19 12 10 24 3z', 'M24 14v31M24 24l7-5M24 31l8-6M24 24l-7-5M24 31l-8-6', 300],
+  salmon: ['M3 24c6-10 19-14 29-6l12-8c-3 7-3 21 0 28l-12-8C22 38 9 34 3 24z', 'M12 22h.1M20 18c3 4 3 8 0 12', 2],
+  yogurt: ['M9 14h30l-3 26a4 4 0 0 1-4 4H16a4 4 0 0 1-4-4z', 'M6 14h36M11 14l2-6h22l2 6', 1000],
+  feta: ['M5 19 23 9l20 7v18L25 43 5 34z', 'M5 19l20 7 18-10M25 26v17M12 28h.1M18 34h.1M34 29h.1', 150],
+  wraps: ['M15 5h18a4 4 0 0 1 4 4l-4 31a4 4 0 0 1-4 4h-10a4 4 0 0 1-4-4L11 9a4 4 0 0 1 4-4z', 'M12 14l23 11M14 28l19 9', 8],
+  eggs: ['M24 4c8 0 15 13 15 23a15 15 0 0 1-30 0C9 17 16 4 24 4z', 'M17 21c1-4 3-6 5-7', 10],
+  stew: ['M7 20h34v14a9 9 0 0 1-9 9H16a9 9 0 0 1-9-9z', 'M3 20h42M17 13c0-3 3-3 3-7M27 13c0-3 3-3 3-7', 3],
+  carrots: ['M31 16c5 5 4 10-2 14L9 43c-3 2-6-1-4-4l14-20c4-5 8-7 12-3z', 'M31 16l2-11M32 17l11-2M32 16l9-9M20 24l4 4M14 32l4 4', 800],
+  rolls: ['M4 31c0-12 9-19 20-19s20 7 20 19c0 4-3 6-6 6H10c-3 0-6-2-6-6z', 'M16 18l4 7M25 17l4 7', 6],
+  rice: ['M14 13h20c6 7 9 14 9 20 0 7-4 11-10 11H15C9 44 5 40 5 33c0-6 3-13 9-20z', 'M14 13l-3-8h26l-3 8M19 28h.1M26 26h.1M24 34h.1M31 33h.1', 1200],
+  peas: ['M4 31C9 14 25 5 44 7c0 19-14 34-31 34-6 0-10-4-9-10z', 'M17 31a4 4 0 1 0 .1 0M25 23a4 4 0 1 0 .1 0M33 14a4 4 0 1 0 .1 0', 750],
+  chickpeas: ['M9 10c0-3 7-5 15-5s15 2 15 5v28c0 3-7 5-15 5S9 41 9 38z', 'M9 10c0 3 7 5 15 5s15-2 15-5M9 20c0 3 7 5 15 5s15-2 15-5', 3],
+  oat: ['M11 19l7-10h12l7 10v25H11z', 'M11 19h26M18 9V4h12v5M18 28h12', 1]
+};
+const icon = (id, now, then = now, key = 'l') => {
+  const [shape, lines, full] = FOOD[id], y = n => 48 - 44 * Math.min(1, n / full);
+  return `<svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><clipPath id="${key}-${id}"><path d="${shape}"/></clipPath><g clip-path="url(#${key}-${id})"><rect class="now" width="48" height="48" y="${now ? y(now) : 48}"/><rect class="then" width="48" height="48" y="${then ? y(then) : 48}"/></g><path class="o" d="${shape}"/><path class="o" d="${lines}"/></svg>`;
+};
+const UI = {
+  All: '<path d="M4 9h16l-1.5 10a2 2 0 0 1-2 1.7h-9a2 2 0 0 1-2-1.7zM8 9l3-6M16 9l-3-6M10 13v4M14 13v4"/>',
+  Fridge: '<rect x="5.5" y="2.5" width="13" height="19" rx="2.5"/><path d="M5.5 9.5h13M9 5.5v1.5M9 12.5v3"/>',
+  Freezer: '<path d="M12 2.5v19M3.8 7.2l16.4 9.6M20.200 7.200 3.800 16.800M9.500 4.500 12 7l2.500-2.500M9.500 19.500 12 17l2.500 2.500"/>',
+  Cupboard: '<rect x="3.500" y="3.500" width="17" height="17" rx="2"/><path d="M12 3.500v17M9 10.500v3M15 10.500v3"/>',
+  back: '<path d="M19 12H5M11 6l-6 6 6 6"/>', less: '<path d="M5 12h14"/>', more: '<path d="M5 12h14M12 5v14"/>',
+  fix: '<path d="M4 20l1-4.500L16 4.500l3.500 3.500L8.500 19z"/>', log: '<circle cx="12" cy="12" r="8.500"/><path d="M12 7v5l3.500 2"/>'
+};
+const ui = k => `<svg class="ui" viewBox="0 0 24 24" aria-hidden="true">${UI[k]}</svg>`;
 const DAY = 864e5, TODAY = Date.UTC(2026, 9, 15), YOU = 'You';
 const d = (day, month = 10, year = 2026) => Date.UTC(year, month - 1, day);
 const START = {
@@ -223,54 +281,39 @@ const bucket = it => {
   const n = away(e);
   return n <= 0 ? 'today' : n <= 7 ? 'week' : 'later';
 };
-const GROUPS = [['today','Use today'],['week','Use in the next 7 days'],['none','No date: look before you use it'],['later','Keeps for longer'],['gone','Used up']];
-const and = a => a.length < 2 ? a.join('') : a.slice(0, -1).join(', ') + ' and ' + a.at(-1);
+const GROUPS = [['today','Use today'],['week','Next 7 days'],['none','No date: check first'],['later','Keeps for longer'],['gone','Used up']];
 const byEnd = (a, b) => (first(a[1]) ?? 0) - (first(b[1]) ?? 0);
 
 function drawFront() {
-  const all = Object.entries(S.items), due = all.filter(([, i]) => bucket(i) === 'today').sort(byEnd);
-  const soon = all.filter(([, i]) => bucket(i) === 'week' && away(first(i)) === 1);
-  const link = ([id, i]) => `<a href="#${id}">${i.name.toLowerCase()}</a>`;
-  $('headline').innerHTML = due.length ? `Use ${and(due.map(link))} today.` : 'Nothing has to be used today.';
-  $('next').textContent = soon.length ? `Tomorrow is the last day for ${and(soon.map(([, i]) => i.packs.filter(p => p.n).length > 1 ? `one pack of ${i.name.toLowerCase()}` : i.name.toLowerCase()))}.` : 'Nothing ends tomorrow.';
-  const inPlace = p => all.filter(([, i]) => total(i) && (p === 'All' || i.at === p)).length;
-  $('places').innerHTML = ['All','Fridge','Freezer','Cupboard'].map(p => `<button type="button" data-place="${p}" aria-pressed="${S.place === p}">${p}<span>${inPlace(p)}</span></button>`).join('');
+  $('title').textContent = S.place === 'All' ? 'All food' : S.place;
+  $('places').innerHTML = ['All','Fridge','Freezer','Cupboard'].map(p => `<button type="button" data-place="${p}" aria-pressed="${S.place === p}">${ui(p)}${p === 'All' ? 'All food' : p}</button>`).join('');
   $('q').value = S.q;
 }
+const cap = s => s[0].toUpperCase() + s.slice(1);
 function row([id, it]) {
-  const b = bucket(it), e = first(it), n = e === null ? 0 : away(e);
-  const tone = b === 'today' ? 't-now' : b === 'week' && n <= 3 ? 't-soon' : b === 'none' ? 't-none' : '';
-  const who = it.log[0];
-  const several = open(it).length > 1;
-  const words = b === 'gone' ? `${esc(who[0])} ${esc(who[1])}, ${esc(who[2].replace('Today', 'today'))}`
-    : b === 'none' ? `<span class="tag">No date</span> ${it.known}`
-    : `<span class="tag">${several ? `${qty(open(it).find(p => p.end === e).n, it.unit)} ${it.kind.toLowerCase()}` : it.kind} ${when(e)}</span>`;
-  const rule = b === 'gone' ? '' : b === 'none' ? '<i class="unknown"></i>'
-    : n > 7 ? '<i class="run beyond" style="grid-column:1/-1"></i>'
-    : `${n ? `<i class="run" style="grid-column:1/${n + 2}"></i>` : ''}<i class="dot" style="grid-column:${n + 1}"></i>`;
-  return `<li><a class="row ${tone}" href="#${id}" data-id="${id}"${location.hash === '#' + id ? ' aria-current="true"' : ''}>
-    <span class="name">${named(it)}<span class="place">${it.at}${several ? `, ${open(it).length} packs` : ''}</span></span>
-    <span class="left">${b === 'gone' ? 'None left' : qty(total(it), it.unit)}</span>
-    <span class="ends">${words}</span><span class="ruler" aria-hidden="true">${rule}</span></a></li>`;
+  const b = bucket(it), e = first(it), who = it.log[0], packs = open(it);
+  const words = b === 'gone' ? `${esc(who[0])}, ${esc(who[2].replace('Today', 'today'))}`
+    : b === 'none' ? cap(it.known)
+    : `${b === 'today' ? `${it.kind} today` : cap(when(e))}${packs.length > 1 ? `, ${qty(packs.find(p => p.end === e).n, it.unit).replace(' ', '\u00a0')}` : ''}`;
+  return `<li><a class="row" href="#${id}" data-id="${id}"${current() === id ? ' aria-current="true"' : ''}>
+    ${icon(id, total(it))}<span class="name">${named(it)}</span><span class="left">${b === 'gone' ? 'None left' : qty(total(it), it.unit)}</span><span class="ends">${words}</span></a></li>`;
 }
 function drawList() {
   const q = S.q.trim().toLowerCase();
   const hits = Object.entries(S.items).filter(([, i]) => (S.place === 'All' || i.at === S.place) && i.name.toLowerCase().includes(q));
-  const days = Array.from({length: 8}, (_, i) => TODAY + i * DAY).map(t => `<span class="day">${fmt(t, {weekday:'short'})}<b>${fmt(t, {day:'numeric'})}</b></span>`).join('');
-  $('list').innerHTML = hits.length ? `<div class="cols" aria-hidden="true"><span>Food</span><span class="r">Left</span><span class="e">Date</span>${days}</div>` +
-    GROUPS.map(([k, t]) => {
-      const g = hits.filter(([, i]) => bucket(i) === k).sort(byEnd);
-      return g.length ? `<div class="group ${k}"><h2>${t}</h2><ul>${g.map(row).join('')}</ul></div>` : '';
+  $('list').innerHTML = hits.length ? GROUPS.map(([k, title]) => {
+      const g = hits.filter(([, i]) => bucket(i) === k).sort(byEnd), rows = `<ul>${g.map(row).join('')}</ul>`;
+      return !g.length ? '' : k === 'gone' ? `<details class="group gone"${S.used || g.length === hits.length ? ' open' : ''}><summary>${title} (${g.length})</summary>${rows}</details>` : `<div class="group ${k}"><h2>${title}</h2>${rows}</div>`;
     }).join('')
     : `<div class="empty"><p>${q ? `No food matches “${esc(S.q.trim())}”${S.place === 'All' ? '' : ` in the ${S.place.toLowerCase()}`}.` : `Nothing in the ${S.place.toLowerCase()}.`}</p><button type="button" class="second" id="clear">Show all food</button></div>`;
   const used = hits.filter(([, i]) => !total(i)).length, n = hits.length - used;
   return `${n} ${n === 1 ? 'food' : 'foods'} shown${used ? `, ${used} used up` : ''}`;
 }
-function current() { const id = location.hash.slice(1); return S.items[id] ? id : null; }
+const chosen = () => { const id = location.hash.slice(1); return S.items[id] ? id : null; };
+const current = () => chosen() || (wide.matches ? Object.entries(S.items).filter(([, i]) => first(i) !== null).sort(byEnd)[0]?.[0] ?? null : null);
 function drawDetail() {
   const id = current(), box = $('detail');
   document.body.classList.toggle('reading', !!id);
-  $('split').classList.toggle('open', !!id);
   box.hidden = !id;
   if (!id) { box.innerHTML = ''; return; }
   const it = S.items[id], b = bucket(it), packs = it.packs.map((p, i) => ({...p, i})).filter(p => p.n > 0).sort((a, z) => a.end - z.end);
@@ -278,28 +321,29 @@ function drawDetail() {
   if (!packs.some(p => p.i === dr.pack)) dr.pack = packs[0]?.i;
   dr.n ??= String(Math.min(it.step, it.packs[dr.pack]?.n ?? it.step));
   const date = p => p.end === null ? 'No date' : `${it.kind} ${when(p.end)}`;
-  const tone = b === 'today' ? 't-now' : b === 'none' ? 't-none' : b === 'week' && away(first(it)) <= 3 ? 't-soon' : '';
   const last = it.log[0], unit = it.unit === 'g' ? 'g' : it.unit + 's';
-  const lead = b === 'gone' ? `${esc(last[0])} ${esc(last[1])}, ${esc(last[2].replace('Today', 'today'))}. That was the last of it.`
-    : b === 'none' ? `<span class="tag">No date</span> ${it.note} Look and smell before you use it.` : `<span class="tag">${date(packs[0])}</span>${packs.length > 1 ? ' for the first pack' : ''}`;
+  const lead = b === 'gone' ? `${esc(last[0])} ${esc(last[1])}, ${esc(last[2].replace('Today', 'today'))}.`
+    : b === 'none' ? `No date. ${it.note}` : packs.length > 1 ? '' : date(packs[0]);
   box.innerHTML = `
-    <button type="button" class="link" id="back">Back to the list</button>
-    <h2 id="d-name" tabindex="-1" aria-level="${wide.matches ? 2 : 1}">${named(it)}</h2><p class="quiet">${it.at}</p>
-    <p class="big">${b === 'gone' ? 'None left' : `${qty(total(it), it.unit)} <small>left</small>`}</p>
-    <p class="ends ${tone}" style="padding:0">${lead}</p>
+    <button type="button" class="link" id="back">${ui('back')}Back to the list</button>
+    <div class="top ${b === 'today' ? 't-now' : b === 'none' ? 't-none' : ''}">${icon(id, total(it), total(it), 'd')}<div>
+      <h2 id="d-name" tabindex="-1" aria-level="${wide.matches ? 2 : 1}">${named(it)}</h2>
+      <p class="big">${b === 'gone' ? 'None left' : `${qty(total(it), it.unit)} <small>left</small>`}</p>
+      <p class="quiet">${lead ? `${lead}${/[.]$/.test(lead) ? '' : '.'} ` : ''}In the ${it.at.toLowerCase()}.</p></div></div>
     ${b === 'gone' ? '' : `<form class="use" id="use" novalidate>
       ${packs.length > 1 ? `<fieldset class="packs"><legend>Which pack?</legend>${packs.map(p => `<label><input type="radio" name="pack" value="${p.i}"${p.i === dr.pack ? ' checked' : ''}><span>${date(p)}</span><strong>${qty(p.n, it.unit)}</strong></label>`).join('')}</fieldset><br>` : ''}
       <label for="n">How much did you use?</label>
-      <div class="step"><button type="button" data-by="-1" aria-label="Less">−</button>
-        <div class="field"><input id="n" inputmode="numeric" autocomplete="off" value="${esc(dr.n)}" aria-describedby="n-unit n-err"><span id="n-unit">${unit}</span></div>
-        <button type="button" data-by="1" aria-label="More">+</button></div>
-      <div class="quick"><button type="button" class="link" data-part="half">Half</button><button type="button" class="link" data-part="all">All of it</button></div>
-      <p class="err" id="n-err" role="alert"></p>
+      <div class="step"><button type="button" data-by="-1" aria-label="Less">${ui('less')}</button>
+        <div class="field"><input id="n" inputmode="numeric" autocomplete="off" value="${esc(dr.n)}" aria-describedby="n-unit n-err"><span id="n-unit">${it.unit !== 'g' && dr.n === '1' ? it.unit : unit}</span></div>
+        <button type="button" data-by="1" aria-label="More">${ui('more')}</button></div>
+      <div class="quick"><button type="button" class="link" data-part="all">All of it</button></div>
+      <p class="leaves" id="leaves"></p><p class="err" id="n-err" role="alert"></p>
       <button class="go">Record use</button></form>`}
-    <details class="fix"${dr.fix ? ' open' : ''}><summary>Amount wrong? Correct it</summary><form class="in" id="fix" novalidate>
-      ${it.packs.map((p, i) => `<div class="one"><label for="f${i}">Left${it.packs.length > 1 ? `, ${date(p).toLowerCase()}` : ''}</label><input id="f${i}" data-pack="${i}" inputmode="numeric" autocomplete="off" value="${esc(dr['f' + i] ?? p.n)}" aria-describedby="f-err">${unit}</div>`).join('')}
+    <details class="fix"${dr.fix ? ' open' : ''}><summary>${ui('fix')}Correct the amount</summary><form class="in" id="fix" novalidate>
+      ${it.packs.map((p, i) => `<div class="one"><label for="f${i}">Amount left${it.packs.length > 1 ? `, ${date(p)[0].toLowerCase()}${date(p).slice(1)}` : ''}</label><input id="f${i}" data-pack="${i}" inputmode="numeric" autocomplete="off" value="${esc(dr['f' + i] ?? p.n)}" aria-describedby="f-err">${unit}</div>`).join('')}
       <p class="err" id="f-err" role="alert"></p><button class="second">Save amount</button></form></details>
-    <h3 aria-level="${wide.matches ? 3 : 2}">What happened</h3><ul class="log">${it.log.map(l => `<li><span>${esc(l[0])} ${esc(l[1])}${l[3] ? `<button type="button" class="link" data-undo="${l[3]}" aria-label="Undo: ${esc(l[1])}">Undo</button>` : ''}</span><time>${esc(l[2])}</time></li>`).join('')}</ul>`;
+    <details class="log"${dr.log ? " open" : ""}><summary>${ui('log')}History</summary><ul>${it.log.map(l => `<li><span>${esc(l[0])} ${esc(l[1])}${l[3] ? `<button type="button" class="link" data-undo="${l[3]}" aria-label="Undo: ${esc(l[1])}">Undo</button>` : ''}</span><time>${esc(l[2])}</time></li>`).join('')}</ul></details>`;
+  preview();
 }
 function say(text, undoable) {
   $('said-text').textContent = text;
@@ -307,20 +351,33 @@ function say(text, undoable) {
 }
 function draw() { drawFront(); drawList(); drawDetail(); }
 
-function change(id, packs, words, text) {
+// amounts always follow from the start values and the changes that still stand
+const replay = (id, log) => log.filter(l => l[4]).reduceRight((packs, l) => packs.map((p, i) => ({...p, n: l[4].set ? l[4].set[i] : Math.max(0, p.n - l[4].use[i])})), START[id].packs);
+function change(id, step, words, text) {
   const it = S.items[id], key = Date.now();
-  it.log.unshift([YOU, words, 'just now', key, packs.map((p, i) => p.n - it.packs[i].n)]);
-  it.packs = packs;
-  S.drafts[id] = {};
+  it.log.unshift([YOU, words, 'just now', key, step]);
+  it.packs = replay(id, it.log);
+  const {pack, n, ...rest} = S.drafts[id];
+  S.drafts[id] = step.use ? rest : {};
   S.last = [id, key];
+  history.replaceState(null, '', '#' + id);
+  history.replaceState(null, '', '#' + id);
   save(); draw(); say(text, true);
 }
 function undo(id, key) {
   const it = S.items[id], entry = it.log.find(l => l[3] === key);
-  it.packs = it.packs.map((p, i) => ({...p, n: Math.max(0, p.n - entry[4][i])}));
   it.log = it.log.filter(l => l !== entry);
+  it.packs = replay(id, it.log);
   S.drafts[id] = {};
   save(); draw(); say(`Undone. ${it.name}: ${total(it) ? qty(total(it), it.unit) : 'none'} left.`);
+}
+const hush = () => { $('said-box').hidden = true; };
+const units = () => { const it = S.items[current()]; if (it.unit !== 'g') $('n-unit').textContent = it.unit + (whole($('n').value) === 1 ? '' : 's'); };
+function preview() {
+  const id = current(), it = S.items[id], line = $('leaves'); if (!line) return;
+  const n = whole($('n').value), ok = n > 0 && n <= it.packs[S.drafts[id].pack].n, rest = total(it) - (ok ? n : 0);
+  line.textContent = ok ? (rest ? `Leaves ${qty(rest, it.unit)}` : 'Uses it up') : '';
+  const [, , full] = FOOD[id]; document.querySelector('.top .then').setAttribute('y', rest ? 48 - 44 * Math.min(1, rest / full) : 48);
 }
 const whole = s => /^\d+$/.test(s.trim()) ? Number(s) : NaN;
 
@@ -333,7 +390,7 @@ document.addEventListener('submit', e => {
     $('n-err').textContent = bad; $('n').setAttribute('aria-invalid', !!bad);
     if (bad) return $('n').focus();
     const packs = it.packs.map((p, i) => i === dr.pack ? {...p, n: p.n - n} : p), rest = packs.reduce((s, p) => s + p.n, 0);
-    change(id, packs, `used ${qty(n, it.unit)}`, `${it.name}: ${qty(n, it.unit)} used, ${rest ? qty(rest, it.unit) : 'none'} left.`);
+    change(id, {use: it.packs.map((p, i) => i === dr.pack ? n : 0)}, `used ${qty(n, it.unit)}`, `${it.name}: ${qty(n, it.unit)} used, ${rest ? qty(rest, it.unit) : 'none'} left.`);
   } else {
     const ins = [...e.target.querySelectorAll('input')], vals = ins.map(i => whole(i.value)), bad = vals.findIndex(Number.isNaN);
     ins.forEach((i, k) => i.setAttribute('aria-invalid', k === bad));
@@ -341,27 +398,34 @@ document.addEventListener('submit', e => {
     if (bad >= 0) return ins[bad].focus();
     const packs = it.packs.map((p, i) => ({...p, n: vals[i]})), sum = vals.reduce((a, b) => a + b, 0);
     if (vals.every((v, i) => v === it.packs[i].n)) { S.drafts[id] = {}; save(); drawDetail(); say(`${it.name}: the amount was already right.`); return; }
-    change(id, packs, `corrected it to ${qty(sum, it.unit)}`, `${it.name}: corrected to ${qty(sum, it.unit)}.`);
+    change(id, {set: vals}, `corrected it to ${qty(sum, it.unit)}`, `${it.name}: corrected to ${qty(sum, it.unit)}.`);
   }
 });
 document.addEventListener('input', e => {
   const id = current();
+  hush();
   if (e.target.id === 'q') { S.q = e.target.value; $('count').textContent = drawList(); }
-  else if (e.target.id === 'n') S.drafts[id].n = e.target.value;
-  else if (e.target.name === 'pack') S.drafts[id].pack = Number(e.target.value);
+  else if (e.target.id === 'n') { S.drafts[id].n = e.target.value; units(); preview(); }
+  else if (e.target.name === 'pack') { S.drafts[id].pack = Number(e.target.value); preview(); }
   else if (e.target.dataset.pack) S.drafts[id]['f' + e.target.dataset.pack] = e.target.value;
   save();
 });
-document.addEventListener('toggle', e => { const id = current(); if (id && e.target.matches?.('.fix')) { S.drafts[id].fix = e.target.open; save(); } }, true);
+document.addEventListener('toggle', e => {
+  const id = current(), box = e.target;
+  if (box.matches?.('.gone')) S.used = box.open;
+  else if (id && box.matches?.('.fix, .log')) S.drafts[id][box.matches('.fix') ? 'fix' : 'log'] = box.open;
+  if (box.matches?.('.fix') && box.open && !$('said-box').contains(document.activeElement)) hush();
+  save();
+}, true);
 document.addEventListener('click', e => {
   const t = e.target.closest('button, .field'); if (!t) return;
   const id = current(), it = S.items[id];
-  const set = v => { $('n').value = S.drafts[id].n = String(v); $('n-err').textContent = ''; $('n').removeAttribute('aria-invalid'); $('live').textContent = qty(v, it.unit); save(); };
+  const set = v => { $('n').value = S.drafts[id].n = String(v); hush(); units(); preview(); $('n-err').textContent = ''; $('n').removeAttribute('aria-invalid'); $('live').textContent = qty(v, it.unit); save(); };
   if (t.matches('.field')) $('n').focus();
   else if (t.dataset.place) { S.place = t.dataset.place; save(); drawFront(); $('count').textContent = drawList(); document.querySelector(`[data-place="${S.place}"]`).focus(); }
   else if (t.id === 'clear') { S.place = 'All'; S.q = ''; save(); drawFront(); drawList(); $('q').focus(); }
   else if (t.dataset.by) { const max = it.packs[S.drafts[id].pack].n, low = Math.min(it.step, max), now = whole($('n').value) || 0; set(t.dataset.by > 0 ? Math.min(max, now + it.step) : now - it.step >= low ? now - it.step : Math.min(now || low, low)); }
-  else if (t.dataset.part) { const max = it.packs[S.drafts[id].pack].n; set(t.dataset.part === 'all' ? max : Math.max(1, Math.round(max / 2))); }
+  else if (t.dataset.part) { const max = it.packs[S.drafts[id].pack].n; set(max); }
   else if (t.id === 'back') leave();
   else if (t.id === 'said-close') { $('said-box').hidden = true; ($('d-name') || $('list')).focus({preventScroll: true}); }
   else if (t.id === 'said-undo') undo(...S.last);
@@ -371,18 +435,18 @@ document.addEventListener('click', e => {
 let spot = 0, from = null, cameFromList = false;
 history.scrollRestoration = 'manual';
 function leave() { if (cameFromList) history.back(); else { history.replaceState(null, '', location.pathname + location.search); route(); } }
-document.addEventListener('click', e => { if (e.target.closest('a[href^="#"]:not(.skip)')) { if (!current()) { spot = scrollY; cameFromList = true; } else cameFromList = false; } }, true);
+document.addEventListener('click', e => { if (e.target.closest('a[href^="#"]:not(.skip)')) { if (!chosen()) { spot = scrollY; cameFromList = true; } else cameFromList = false; } }, true);
 document.querySelector('.skip').addEventListener('click', e => { e.preventDefault(); $('list').focus(); $('list').scrollIntoView(); });
 function route() {
-  const id = current(), seen = () => document.querySelector(`.row[data-id="${id || from}"]`)?.getBoundingClientRect().top;
-  const before = seen();
+  const id = chosen();
+  hush();
   draw();
-  if (wide.matches && before > 0 && before < innerHeight) scrollBy(0, seen() - before);
   if (id) { from = id; if (!wide.matches) scrollTo(0, 0); $('d-name').focus({preventScroll: true}); }
   else { if (!wide.matches) scrollTo(0, spot); document.querySelector(`.row[data-id="${from}"]`)?.focus({preventScroll: true}); cameFromList = false; }
 }
+wide.addEventListener('change', draw);
 addEventListener('hashchange', route);
-document.addEventListener('keydown', e => { if (e.key === 'Escape' && current()) leave(); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && !wide.matches && chosen()) leave(); });
 draw();
 </script>
 </body>
