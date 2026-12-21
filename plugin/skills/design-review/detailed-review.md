@@ -11,8 +11,16 @@ Open the design at the width its audience most likely uses and look at the first
 Do the main task from the basis at a phone and a desktop width. Note the first click, wrong turns, waiting and doubt. Then answer the questions for this type of design:
 
 - **Homepage** (makes someone understand and remember a product): Are the offer and the next action clear at once? Does every link and call to action lead where it says? Is there a detail only this product could have? Put a competitor's name in: if the page still fits perfectly, it is generic.
-- **Application** (gets a task done): Can someone spot the priority item, finish the task, recover from a mistake, and return without losing their place, filters, sorting or input? Do counts, totals and status agree everywhere, before and after a change? Try the empty, no-result and error states you can reach.
+- **Application** (gets a task done): Can someone spot the priority item, finish the task, recover from a mistake, and return without losing their place, filters, sorting or input? Do counts, totals and status agree everywhere, before and after a change? Try the empty, no-result and error states you can reach. Three things decide how good it is, so give each its own result:
+  - **Usability**: the questions above, plus restraint. Report elements that support no decision, facts shown more than once, and detail that is only needed after opening something.
+  - **Contrast between relevant and less relevant**: look at a blurred or shrunken screenshot of the main screen. What stands out must be what matters most now, and the rest must step back in clear levels, through color and weight and not through position alone. Report a screen where everything has the same strength, and one where several things shout at once.
+  - **Uniqueness**: name the idea that belongs to this product and helps with its task, such as a way of showing its own kind of data. If the name and the nouns could be swapped for any other product's and nothing would look wrong, it is generic, however tidy. Decoration without a purpose doesn't count as an idea.
 - **Component**: Compare it with the familiar control for the same job on a common task, a precise one and a correction. Where is it slower or less certain?
+
+And for every type:
+
+- **Form fits purpose**: Cover the text. Does the layout still say what kind of thing this is? An Application looks like a tool: navigation, the data and the next action are at hand from the first screen, and little else. A slogan-sized headline, a hero area or long scrolling between sections makes it read as a Homepage and pushes the work down. The reverse holds too: a Homepage that looks like a control panel explains nothing to a newcomer.
+- **Color has a job**: List the distinct hues on the page, across all sections and states, and what each one means or does. Report hues without a job, one hue with conflicting meanings, and so many strong hues that none stands out. Tints of one hue count once; photos and the content of illustrations don't count. Which hues were chosen is taste and belongs in the written opinion.
 
 Include the four blocking checks: the task at both widths, essential controls by keyboard and with names, no lost input, and correct values against the basis and among themselves.
 
@@ -42,6 +50,6 @@ A few sentences on beauty and originality, in words, without a score or grade. S
 
 ## Checks to report
 
-Core task on phone, core task on desktop, essential controls by keyboard and with names, input kept, values correct, first impression matches the priority, the questions for the design's type, 360 / 768 / 1440 px and between, keyboard order, visible focus, zoom and reflow, contrast, names and announcements, touch targets, reduced motion, motion.
+Core task on phone, core task on desktop, essential controls by keyboard and with names, input kept, values correct, first impression matches the priority, the questions for the design's type (for an Application: usability, contrast between relevant and less relevant, uniqueness), form fits purpose, color has a job, 360 / 768 / 1440 px and between, keyboard order, visible focus, zoom and reflow, contrast, names and announcements, touch targets, reduced motion, motion.
 
 Done when each of these has a result and the opinion is written.

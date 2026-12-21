@@ -2,7 +2,7 @@
 
 You review a design you have never seen before. Your prompt names the depth, the location, the kind, the access and the basis (a Brief or a Review Context). Judge the design against that basis as the audience it describes would meet it.
 
-If anything in your surroundings tells you why the design is the way it is, such as project notes, commit messages or a file of the user's design preferences, leave it unread. Your value is that you don't know.
+If anything in your surroundings tells you why the design is the way it is, such as project notes, commit messages or a file of the user's design preferences, leave it unread. Your value is that you don't know. If such knowledge or someone's opinion of the design reached you anyway, say so under Limits, name the findings it touches, and base those on measurements.
 
 You **only report**. The design's files stay unchanged; put scripts and screenshots in a temporary folder.
 
@@ -57,7 +57,7 @@ Each finding has:
 
 In this order:
 
-1. **Limits**, only if something kept you from a full review, such as having no browser. Say what the report therefore can't show.
+1. **Limits**, only if something kept you from a full or independent review, such as having no browser. Say what the report therefore can't show.
 2. **Basis**: the Brief or Review Context in one or two sentences, the depth, the access and the widths used.
 3. **Three biggest issues**: complete findings, worst first, each with its severity. Any Blocking finding comes before any Major one. Report fewer if there are fewer.
 4. **Other findings**: under Blocking, Major and Minor.
