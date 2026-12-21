@@ -62,11 +62,11 @@ Run one when a skill changes significantly, not after every edit.
 - **Creating Skills:** the same fixed Brief goes to the old version, the new version and the Baseline, each in a fresh session with the same model and materials. The user compares the results blind. Keep the change only if the new version wins.
 - **`design-review`:** give it screens with known, planted defects. Count missed defects and false alarms, and check that severe ones rank first.
 
-Each skill's own session writes its test Briefs. Keep one unfamiliar Brief back to catch a skill that has only learned its test cases. The `frontend-design` plugin was not installed on 2026-12-21, so install it for Baseline runs.
+Each skill's own session writes its test Briefs. Keep one unfamiliar Brief back to catch a skill that has only learned its test cases. Before a Baseline run, check that the `frontend-design` plugin is installed.
 
 ## Repo
 
-One plugin with all four skills, public, MIT license. The GitHub repo is created only after the user has read the drafts.
+One plugin with all four skills, public, MIT license.
 
 ## Source
 
