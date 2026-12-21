@@ -1,0 +1,47 @@
+# Detailed Review
+
+Work in this order. What you know from a later step colors an earlier one, so write each step's notes down before you start the next.
+
+## 1. First impression
+
+Open the design at the width its audience most likely uses and look at the first screen only. Write down what it seems to be, what looks most important, and what you would click. Then compare: does that match what the basis says matters most? For an Application, look at the actual data too, because the thing that looks most urgent must be the thing that is.
+
+## 2. The task
+
+Do the main task from the basis at a phone and a desktop width. Note the first click, wrong turns, waiting and doubt. Then answer the questions for this type of design:
+
+- **Homepage** (makes someone understand and remember a product): Are the offer and the next action clear at once? Does every link and call to action lead where it says? Is there a detail only this product could have? Put a competitor's name in: if the page still fits perfectly, it is generic.
+- **Application** (gets a task done): Can someone spot the priority item, finish the task, recover from a mistake, and return without losing their place, filters, sorting or input? Do counts, totals and status agree everywhere, before and after a change? Try the empty, no-result and error states you can reach.
+- **Component**: Compare it with the familiar control for the same job on a common task, a precise one and a correction. Where is it slower or less certain?
+
+Include the four blocking checks: the task at both widths, essential controls by keyboard and with names, no lost input, and correct values against the basis and among themselves.
+
+## 3. Technical checks
+
+Look at about 360, 768 and 1440 px, then drag through the widths between them and stop wherever the layout breaks. Go through the whole page and every state you can open, not only the first screen.
+
+Accessibility follows [WCAG 2.2](https://www.w3.org/TR/WCAG22/) AA:
+
+- **Keyboard**: everything a pointer can do works by keyboard, in an order that follows the meaning. Focus moves into a dialog and back to where it came from, and is never trapped.
+- **Visible focus**: every stop shows it, and nothing covers the focused element entirely.
+- **Zoom**: text at 200% loses nothing, and content reflows at 320 px wide without scrolling in two directions, except for things like maps and data tables.
+- **Contrast**: text 4.5:1, large text 3:1, and 3:1 for control boundaries, states and meaningful graphics. Measure, and measure text over images, gradients or moving backgrounds where it is worst.
+- **Names and announcements**: controls, images and form fields have names that make sense out of context, headings form an outline, and status messages are announced. Color is never the only signal.
+- **Touch targets**: at least 24 × 24 CSS px, or spaced so that a 24 px circle centered on each touches no neighbor. Inline links are exempt. Everything that needs dragging also works without it.
+
+Beyond AA:
+
+- **Reduced motion**: with the system setting on, large movement stops and all content is still there.
+- **Motion**: scroll and interact at a normal pace. Report stutter you can see and content that jumps. Movement that starts by itself and lasts over five seconds can be paused.
+
+Leave out LCP, INP and CLS: their thresholds need data from real visitors.
+
+## 4. Written opinion
+
+A few sentences on beauty and originality, in words, without a score or grade. Say what is memorable, what is ordinary and what weakens the impression, and point to places on the page. It is your own view, and it may disagree with everyone else's.
+
+## Checks to report
+
+Core task on phone, core task on desktop, essential controls by keyboard and with names, input kept, values correct, first impression matches the priority, the questions for the design's type, 360 / 768 / 1440 px and between, keyboard order, visible focus, zoom and reflow, contrast, names and announcements, touch targets, reduced motion, motion.
+
+Done when each of these has a result and the opinion is written.
