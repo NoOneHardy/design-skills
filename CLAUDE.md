@@ -2,8 +2,6 @@
 
 Four agent skills for designing homepages, applications and components, and for reviewing the results. Read `docs/foundation.md` before working on any of them.
 
-Read `CODING_STANDARDS.md` before writing or reviewing a skill, a script or a doc in this repo.
-
 ## Workflow
 
 Before starting an implementation, read `docs/agents/workflow.md` and follow it through to the cleanup after the merge. In short:
