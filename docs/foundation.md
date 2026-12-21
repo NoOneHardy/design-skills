@@ -60,7 +60,10 @@ The user wants to start these skills by hand and also have other skills call the
 Run one when a skill changes significantly, not after every edit.
 
 - **Creating Skills:** the same fixed Brief goes to the old version, the new version and the Baseline, each in a fresh session with the same model and materials. The user compares the results blind. Keep the change only if the new version wins.
-- **`design-review`:** give it screens with known, planted defects. Count missed defects and false alarms, and check that severe ones rank first.
+- **`design-review`:** give it screens with known, planted defects. Count missed defects and false alarms, and check that severe ones rank first. It passes when, over three fresh runs per screen:
+  - every planted Blocking Failure is found in all three runs,
+  - at least 80% of the other planted defects are found on average,
+  - there is no false Blocking Failure and at most two other false alarms per clean screen. Check a finding outside the answer key by hand before counting it, since it may be a real defect.
 
 Each skill's own session writes its test Briefs. Keep one unfamiliar Brief back to catch a skill that has only learned its test cases. Before a Baseline run, check that the `frontend-design` plugin is installed.
 
