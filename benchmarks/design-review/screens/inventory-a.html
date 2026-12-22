@@ -93,11 +93,11 @@ ul{list-style:none}
 
 .detail{background:var(--card);padding:.6rem 1rem 8rem;min-width:0;}
 .detail>*{max-width:26rem}
-.top{display:flex;align-items:center;gap:1.1rem;margin:.4rem 0 .2rem}
+.top{display:flex;flex-wrap:wrap;align-items:center;gap:1.1rem;margin:.4rem 0 .2rem}
 .top .ico{width:7rem;height:7rem;color:var(--act)}
 .top.t-now .ico{--fill:#ff917b;color:var(--now)}
 .top.t-none .ico{--fill:#bccac3;color:var(--soft)}
-.top>div{min-width:0}
+.top>div{min-width:0;flex:1 1 9rem}
 .top .quiet{margin-top:.15rem}
 .detail h2{font-size:1.375rem;line-height:1.2;letter-spacing:-.015em;font-weight:700;overflow-wrap:anywhere;hyphens:auto;margin:.2rem 0 .1rem}
 .detail h2:focus{outline:none}
@@ -421,7 +421,7 @@ document.addEventListener('click', e => {
   const id = current(), it = S.items[id];
   const set = v => { $('n').value = S.drafts[id].n = String(v); hush(); units(); preview(); $('n-err').textContent = ''; $('n').removeAttribute('aria-invalid'); $('live').textContent = qty(v, it.unit); save(); };
   if (t.matches('.field')) $('n').focus();
-  else if (t.dataset.place) { S.place = t.dataset.place; save(); drawFront(); $('count').textContent = drawList(); document.querySelector(`[data-place="${S.place}"]`).focus(); }
+  else if (t.dataset.place) { if (chosen() && !wide.matches) { spot = 0; history.replaceState(null, '', location.pathname + location.search); route(); } S.place = t.dataset.place; save(); drawFront(); $('count').textContent = drawList(); document.querySelector(`[data-place="${S.place}"]`).focus(); }
   else if (t.id === 'clear') { S.place = 'All'; S.q = ''; save(); drawFront(); drawList(); $('q').focus(); }
   else if (t.dataset.by) { const max = it.packs[S.drafts[id].pack].n, low = Math.min(it.step, max), now = whole($('n').value) || 0; set(t.dataset.by > 0 ? Math.min(max, now + it.step) : now - it.step >= low ? now - it.step : Math.min(now || low, low)); }
   else if (t.dataset.part) { const max = it.packs[S.drafts[id].pack].n; set(max); }
