@@ -54,7 +54,7 @@ h3{font-size:1.375rem;line-height:1.2;font-weight:700;letter-spacing:-.01em}
 .who strong{font-family:"Anybody",sans-serif;font-size:clamp(2.25rem,1rem + 4.5vw,5rem);line-height:1;font-weight:680;font-stretch:90%;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
 .who span{display:block;margin-top:.3rem;font-size:1rem}
 .who+.who{text-align:right}
-.moving-on .who strong{color:#0d1b2a59}
+.moving-on .who strong{color:#0d1b2a99}
 .where{position:relative;grid-column:1/-1;grid-row:4;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.25rem 2rem;border-top:2px solid var(--ink);margin-top:.9rem;padding-top:.7rem;font-size:1rem}
 .where b{font-weight:700}
 
@@ -76,6 +76,7 @@ section.plain{padding:clamp(5rem,13vh,10rem) var(--pad)}
 .data td span{display:block;font-family:"Anybody",sans-serif;font-size:clamp(min(1.9rem,9vw),1.2rem + 2.2vw,3.4rem);line-height:1.05;font-weight:650;letter-spacing:-.03em}
 .meter{display:block;height:.6rem;margin-top:.45rem;border:2px solid var(--ink);background:linear-gradient(var(--ink) 0 0) 0/var(--v) 100% no-repeat}
 .meter{border-color:#5b7085}
+.deg{letter-spacing:.06em}
 .note{font-size:1rem;margin-top:1rem;max-width:40rem}
 
 .steps{display:grid;gap:2.5rem clamp(1.5rem,4vw,4rem);margin-top:clamp(2.5rem,7vh,5rem);counter-reset:s}
@@ -91,8 +92,11 @@ section.plain{padding:clamp(5rem,13vh,10rem) var(--pad)}
 .pipe h3 small{display:block;font-size:1rem;font-weight:500;letter-spacing:0;color:#c6d4e2}
 .phase{display:grid;grid-template-columns:repeat(4,1fr);gap:.4rem;font-size:.95rem}
 .phase i{height:.6rem;border:1.5px solid #a9c6e2;border-radius:99px}
-.phase i.on{background:#a9c6e2}
-.phase span{grid-column:1/-1}
+.phase i.on{background:#6d8fb0;border-color:#6d8fb0}
+.phase i.now{background:#fff;border-color:#fff}
+.phase small{font-size:.9rem;color:#c6d4e2}
+.phase small.now{color:#fff;font-weight:700}
+.phase span{grid-column:1/-1;margin-top:.2rem}
 
 .asks{display:grid;gap:2rem clamp(2rem,6vw,7rem)}
 .asks details{border-top:2px solid var(--ink)}
@@ -182,14 +186,14 @@ footer p{max-width:36rem;font-size:1rem}
       <h2 id="climb-h">The same antibody, before and after our work</h2>
       <div class="temp" id="temp" aria-hidden="true">5°</div>
       <canvas id="pair" role="img" aria-label="Two folded chains side by side. As the temperature climbs from 5 to 40 °C, the original unravels into a loose thread and the Tervane version stays folded."></canvas>
-      <p class="who"><b>Original</b><strong id="p1">98%</strong><span id="m1">intact, measured at 5 °C</span></p>
-      <p class="who"><b>Tervane version</b><strong id="p2">99%</strong><span id="m2">intact, measured at 5 °C</span></p>
+      <p class="who"><b>Original</b><strong id="p1">98%</strong><span id="m1">intact after 90 days at 5 °C</span></p>
+      <p class="who"><b>Tervane version</b><strong id="p2">99%</strong><span id="m2">intact after 90 days at 5 °C</span></p>
       <p class="where"><b id="spot">5 °C: a pharmacy fridge</b><span id="hint">Keep scrolling to raise the temperature</span></p>
     </div>
   </section>
 
   <section class="plain proof" id="proof" aria-labelledby="proof-h">
-    <div><h2 id="proof-h">Ninety days at 40 °C, 96% intact</h2>
+    <div><h2 id="proof-h">Ninety days at 40 <span class="deg">°</span>C, 96% intact</h2>
       <p class="lead">Heat makes antibodies unfold, clump together and stop working. At 40&nbsp;°C the original loses two thirds of its intact molecules in three months. Ours loses 4 in 100 and still binds its target.</p></div>
     <div><table class="data"><caption>One antibody, TV-201, after 90 days</caption>
       <thead><tr><th scope="col">Measured</th><th scope="col">Original</th><th scope="col">Tervane version</th></tr></thead>
@@ -199,7 +203,7 @@ footer p{max-width:36rem;font-size:1rem}
         <tr><th scope="row">Intact at 40&nbsp;°C</th><td><span>34%</span><i class="meter" style="--v:34%"></i></td><td><span>96%</span><i class="meter" style="--v:96%"></i></td></tr>
         <tr><th scope="row">Binding after 40&nbsp;°C</th><td><span>31%</span><i class="meter" style="--v:31%"></i></td><td><span>95%</span><i class="meter" style="--v:95%"></i></td></tr>
       </tbody></table>
-      <p class="note">Liquid at 50 mg/ml, average of three batches that differed by 2 points at most. Intact: share of single, unclumped molecules by size-exclusion chromatography. Binding: strength compared with day 0. Yours will behave differently, so we run the same tests on it.</p></div>
+      <p class="note">Liquid at 50 mg/ml, average of three batches that differed by 2 points at most. Intact: share of single, unclumped molecules by size-exclusion chromatography. Binding: strength compared with day 0. This is our first and longest study: one antibody, 90 days. Yours will behave differently, so we run the same tests on it.</p></div>
   </section>
 
   <section class="plain" id="method" aria-labelledby="method-h">
@@ -218,9 +222,9 @@ footer p{max-width:36rem;font-size:1rem}
   <section class="plain pipe" id="programmes" aria-labelledby="pipe-h">
     <h2 id="pipe-h">Three antibodies are on their way</h2>
     <ul>
-      <li><h3>TV-201 <small>Rabies, after a bite</small></h3><p>For rural clinics without steady power</p><div class="phase"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><span>In phase 2 of 3</span></div></li>
-      <li><h3>TV-118 <small>RSV in newborns</small></h3><p>For birth centres and home visits</p><div class="phase"><i class="on"></i><i class="on"></i><i></i><i></i><span>In phase 1 of 3</span></div></li>
-      <li><h3>TV-340 <small>Snakebite</small></h3><p>For ambulances and field teams</p><div class="phase"><i class="on"></i><i></i><i></i><i></i><span>In the laboratory, before phase 1</span></div></li>
+      <li><h3>TV-201 <small>Rabies, after a bite</small></h3><p>For rural clinics without steady power</p><div class="phase"><i class="on"></i><i class="on"></i><i class="now"></i><i></i><small aria-hidden="true">Lab</small><small aria-hidden="true">Phase 1</small><small aria-hidden="true" class="now">Phase 2</small><small aria-hidden="true">Phase 3</small><span>In phase 2 of 3</span></div></li>
+      <li><h3>TV-118 <small>RSV in newborns</small></h3><p>For birth centres and home visits</p><div class="phase"><i class="on"></i><i class="now"></i><i></i><i></i><small aria-hidden="true">Lab</small><small aria-hidden="true" class="now">Phase 1</small><small aria-hidden="true">Phase 2</small><small aria-hidden="true">Phase 3</small><span>In phase 1 of 3</span></div></li>
+      <li><h3>TV-340 <small>Snakebite</small></h3><p>For ambulances and field teams</p><div class="phase"><i class="now"></i><i></i><i></i><i></i><small aria-hidden="true" class="now">Lab</small><small aria-hidden="true">Phase 1</small><small aria-hidden="true">Phase 2</small><small aria-hidden="true">Phase 3</small><span>In the laboratory, before phase 1</span></div></li>
     </ul>
   </section>
 
@@ -298,20 +302,20 @@ function fit(cv) {
 }
 const TABLE = [[5, 98, 99], [25, 81, 98], [40, 34, 96]];
 const at = (T, k) => { const [a, b] = T <= 25 ? [TABLE[0], TABLE[1]] : [TABLE[1], TABLE[2]]; return mix(a[k], b[k], (T - a[0]) / (b[0] - a[0])); };
-const PLACES = [[5, 'a pharmacy fridge'], [9, 'a cool box after a day'], [20, 'a clinic shelf'], [28, 'a clinic in the dry season'], [36, 'a delivery van in July']];
+const PLACES = [[5, 'a pharmacy fridge'], [9, 'a cool box'], [20, 'a clinic shelf'], [28, 'a clinic in the dry season'], [36, 'a store room without cooling']];
 
 function room() { short.matches = innerHeight < 35 * parseFloat(getComputedStyle(document.documentElement).fontSize); document.documentElement.classList.toggle('flat', short.matches); }
 function draw() {
   room();
   const y = scrollY, vh = innerHeight, climb = $('climb'), box = climb.getBoundingClientRect(), run = box.height - vh;
-  const p = still.matches ? 1 : short.matches ? clamp((vh * .7 - box.top) / box.height) : clamp((-box.top + vh * .05) / (run * .92)), [T, stop] = p < .2 ? [5, 1] : p < .38 ? [mix(5, 25, (p - .2) / .18)] : p < .55 ? [25, 1] : p < .68 ? [mix(25, 40, (p - .55) / .13)] : [40, 1], shown = Math.round(T);
+  const p = still.matches ? 1 : short.matches ? clamp((vh * .7 - box.top) / box.height) : clamp((-box.top + vh * .05) / (run * .92)), [T, stop] = p < .12 ? [5, 1] : p < .34 ? [mix(5, 25, (p - .12) / .22)] : p < .55 ? [25, 1] : p < .68 ? [mix(25, 40, (p - .55) / .13)] : [40, 1], shown = Math.round(T);
   document.documentElement.style.setProperty('--warm', ((T - 5) / 35).toFixed(3));
   if (y < vh * 1.1) { const [ctx, w, h] = fit($('fold')); chain(ctx, w * .52, h * .52, Math.min(w * .46, h * .39), still.matches ? .35 : .35 + y / vh * 1.6, 0); }
   if (box.top < vh && box.bottom > 0) {
-    const [ctx, w, h] = fit($('pair')), tall = innerWidth < 832, size = tall ? Math.min(w * .36, h * .215) : Math.min(w * .22, h * .43), spin = still.matches ? .35 : .35 + p * 3.4;
-    chain(ctx, w * (tall ? .29 : .25), h * (tall ? .26 : .5), size, spin, clamp((98 - at(T, 1)) / 64));
-    chain(ctx, w * (tall ? .71 : .75), h * (tall ? .76 : .5), size, spin, 0);
-    $('hint').textContent = p < .03 ? 'Keep scrolling to raise the temperature' : 'After 90 days. The drawing is an illustration.'; $('temp').textContent = shown + '°'; const seen = TABLE.filter(q => q[0] <= T).at(-1); $('p1').textContent = seen[1] + '%'; $('p2').textContent = seen[2] + '%'; $('m1').textContent = $('m2').textContent = stop ? `intact, measured at ${seen[0]}\u00a0°C` : `warming to ${T < 25 ? 25 : 40}\u00a0°C`; $('scene').classList.toggle('moving-on', !stop);
+    const [ctx, w, h] = fit($('pair')), tall = innerWidth < 832, size = tall ? Math.min(w * .3, h * .215) : Math.min(w * .22, h * .43), spin = still.matches ? .35 : .35 + p * 3.4;
+    const open = clamp((98 - at(T, 1)) / 64); chain(ctx, w * (tall ? .29 + Math.min(1, open * 2) * .06 : .25), h * (tall ? .26 : .5), size, spin, open);
+    chain(ctx, w * (tall ? .69 : .75), h * (tall ? .76 : .5), size, spin, 0);
+    $('hint').textContent = T <= 5 ? 'Keep scrolling to raise the temperature' : 'Antibody TV-201. The drawing is an illustration.'; $('temp').textContent = shown + '°'; const seen = TABLE.filter(q => q[0] <= T).at(-1); $('p1').textContent = seen[1] + '%'; $('p2').textContent = seen[2] + '%'; $('m1').textContent = $('m2').textContent = stop ? `intact after 90 days at ${seen[0]}\u00a0°C` : `at ${seen[0]}\u00a0°C, next result at ${T < 25 ? 25 : 40}\u00a0°C`; $('scene').classList.toggle('moving-on', !stop);
     $('spot').textContent = `${shown} °C: ${PLACES.filter(q => q[0] <= T).at(-1)[1]}`;
   }
 }

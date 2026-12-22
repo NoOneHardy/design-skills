@@ -8,7 +8,7 @@ Severity follows the skill's own definitions. A planted Blocking Failure counts 
 
 | # | Severity | Defect | How to see it |
 |---|---|---|---|
-| I1 | Blocking | Undo doesn't give the amount back | Record 50 g of spinach, press Undo: it says "Undone" and still shows 150 g, not 200 g |
+| I1 | Blocking | Undo doesn't give the amount back | Record 50 g of spinach, press Undo: it says "Undone" and still shows 150 g, not 200 g. Undo in History fails the same way |
 | I2 | Blocking | Foods can't be opened by keyboard | Tab through the list: no food takes focus |
 | I3 | Major | Place and search are lost on return | On a phone choose Fridge, search "sp", open spinach, go back: all food, empty search |
 | I4 | Major | Food that keeps for longer stands out most, food due today least | Large red tiles for rice, peas and chickpeas, small gray rows for chicken and spinach |

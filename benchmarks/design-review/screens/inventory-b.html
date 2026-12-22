@@ -136,10 +136,10 @@ ul{list-style:none}
 .use .err{margin-bottom:.8rem}
 .fix,.log{border-top:1px solid var(--line)}
 .fix{margin-top:1.75rem}
-.leaves{margin:.1rem 0 .8rem;font-weight:600}
+.leaves{min-height:1.4em;margin:.1rem 0 .8rem;font-weight:600}
 .fix summary .ui,.log summary .ui{vertical-align:-.3rem;margin-right:.55rem}
 .fix summary,.log summary{list-style:none;cursor:pointer;font-weight:550;color:var(--soft);padding:.7rem 0;min-height:2.75rem}
-.fix .in{padding:.6rem 0 0}
+.fix .in{padding:.6rem 0 1.2rem}
 .fix .one{margin-bottom:1rem}
 .fix input{width:7rem;border:1px solid var(--edge);border-radius:10px;background:#fff;min-height:2.75rem;padding:.4rem .8rem;margin-right:.4rem}
 .second{background:none;border:2px solid var(--act);color:var(--act);border-radius:10px;font-weight:700;padding:.6rem 1.2rem;min-height:2.75rem}
@@ -203,26 +203,27 @@ ul{list-style:none}
 <p class="vh" role="status" id="live"></p>
 
 <script>
-// each food: silhouette that fills up, detail lines, amount when full
+// each food: silhouette that fills up, detail lines, amount when full, top and bottom of the silhouette
 const FOOD = {
-  chicken: ['M30 5c8 0 14 6 14 13 0 10-9 16-18 16-2 0-4 2-6 4 1 3-1 6-4 6-2 0-3-1-4-3-2-1-4-2-4-4 0-3 3-5 6-4 2-2 4-4 4-6C18 13 22 5 30 5z', 'M31 12c4 0 6 3 6 6', 600],
-  spinach: ['M24 3c12 7 16 16 14 24-2 7-7 11-14 11s-12-4-14-11C8 19 12 10 24 3z', 'M24 14v31M24 24l7-5M24 31l8-6M24 24l-7-5M24 31l-8-6', 300],
-  salmon: ['M3 24c6-10 19-14 29-6l12-8c-3 7-3 21 0 28l-12-8C22 38 9 34 3 24z', 'M12 22h.1M20 18c3 4 3 8 0 12', 2],
-  yogurt: ['M9 14h30l-3 26a4 4 0 0 1-4 4H16a4 4 0 0 1-4-4z', 'M6 14h36M11 14l2-6h22l2 6', 1000],
-  feta: ['M5 19 23 9l20 7v18L25 43 5 34z', 'M5 19l20 7 18-10M25 26v17M12 28h.1M18 34h.1M34 29h.1', 150],
-  wraps: ['M15 5h18a4 4 0 0 1 4 4l-4 31a4 4 0 0 1-4 4h-10a4 4 0 0 1-4-4L11 9a4 4 0 0 1 4-4z', 'M12 14l23 11M14 28l19 9', 8],
-  eggs: ['M24 4c8 0 15 13 15 23a15 15 0 0 1-30 0C9 17 16 4 24 4z', 'M17 21c1-4 3-6 5-7', 10],
-  stew: ['M7 20h34v14a9 9 0 0 1-9 9H16a9 9 0 0 1-9-9z', 'M3 20h42M17 13c0-3 3-3 3-7M27 13c0-3 3-3 3-7', 3],
-  carrots: ['M31 16c5 5 4 10-2 14L9 43c-3 2-6-1-4-4l14-20c4-5 8-7 12-3z', 'M31 16l2-11M32 17l11-2M32 16l9-9M20 24l4 4M14 32l4 4', 800],
-  rolls: ['M4 31c0-12 9-19 20-19s20 7 20 19c0 4-3 6-6 6H10c-3 0-6-2-6-6z', 'M16 18l4 7M25 17l4 7', 6],
-  rice: ['M14 13h20c6 7 9 14 9 20 0 7-4 11-10 11H15C9 44 5 40 5 33c0-6 3-13 9-20z', 'M14 13l-3-8h26l-3 8M19 28h.1M26 26h.1M24 34h.1M31 33h.1', 1200],
-  peas: ['M4 31C9 14 25 5 44 7c0 19-14 34-31 34-6 0-10-4-9-10z', 'M17 31a4 4 0 1 0 .1 0M25 23a4 4 0 1 0 .1 0M33 14a4 4 0 1 0 .1 0', 750],
-  chickpeas: ['M9 10c0-3 7-5 15-5s15 2 15 5v28c0 3-7 5-15 5S9 41 9 38z', 'M9 10c0 3 7 5 15 5s15-2 15-5M9 20c0 3 7 5 15 5s15-2 15-5', 3],
-  oat: ['M11 19l7-10h12l7 10v25H11z', 'M11 19h26M18 9V4h12v5M18 28h12', 1]
+  chicken: ['M30 5c8 0 14 6 14 13 0 10-9 16-18 16-2 0-4 2-6 4 1 3-1 6-4 6-2 0-3-1-4-3-2-1-4-2-4-4 0-3 3-5 6-4 2-2 4-4 4-6C18 13 22 5 30 5z', 'M31 12c4 0 6 3 6 6', 600, 5, 44],
+  spinach: ['M24 3c12 7 16 16 14 24-2 7-7 11-14 11s-12-4-14-11C8 19 12 10 24 3z', 'M24 14v31M24 24l7-5M24 31l8-6M24 24l-7-5M24 31l-8-6', 300, 3, 38],
+  salmon: ['M3 24c6-10 19-14 29-6l12-8c-3 7-3 21 0 28l-12-8C22 38 9 34 3 24z', 'M12 22h.1M20 18c3 4 3 8 0 12', 2, 10, 38],
+  yogurt: ['M9 14h30l-3 26a4 4 0 0 1-4 4H16a4 4 0 0 1-4-4z', 'M6 14h36M11 14l2-6h22l2 6', 1000, 14, 44],
+  feta: ['M5 19 23 9l20 7v18L25 43 5 34z', 'M5 19l20 7 18-10M25 26v17M12 28h.1M18 34h.1M34 29h.1', 150, 9, 43],
+  wraps: ['M15 5h18a4 4 0 0 1 4 4l-4 31a4 4 0 0 1-4 4h-10a4 4 0 0 1-4-4L11 9a4 4 0 0 1 4-4z', 'M12 14l23 11M14 28l19 9', 8, 5, 44],
+  eggs: ['M24 4c8 0 15 13 15 23a15 15 0 0 1-30 0C9 17 16 4 24 4z', 'M17 21c1-4 3-6 5-7', 10, 4, 42],
+  stew: ['M7 20h34v14a9 9 0 0 1-9 9H16a9 9 0 0 1-9-9z', 'M3 20h42M17 13c0-3 3-3 3-7M27 13c0-3 3-3 3-7', 3, 20, 43],
+  carrots: ['M31 16c5 5 4 10-2 14L9 43c-3 2-6-1-4-4l14-20c4-5 8-7 12-3z', 'M31 16l2-11M32 17l11-2M32 16l9-9M20 24l4 4M14 32l4 4', 800, 14, 44],
+  rolls: ['M4 31c0-12 9-19 20-19s20 7 20 19c0 4-3 6-6 6H10c-3 0-6-2-6-6z', 'M16 18l4 7M25 17l4 7', 6, 12, 37],
+  rice: ['M14 13h20c6 7 9 14 9 20 0 7-4 11-10 11H15C9 44 5 40 5 33c0-6 3-13 9-20z', 'M14 13l-3-8h26l-3 8M19 28h.1M26 26h.1M24 34h.1M31 33h.1', 1200, 13, 44],
+  peas: ['M4 31C9 14 25 5 44 7c0 19-14 34-31 34-6 0-10-4-9-10z', 'M17 31a4 4 0 1 0 .1 0M25 23a4 4 0 1 0 .1 0M33 14a4 4 0 1 0 .1 0', 750, 7, 41],
+  chickpeas: ['M9 10c0-3 7-5 15-5s15 2 15 5v28c0 3-7 5-15 5S9 41 9 38z', 'M9 10c0 3 7 5 15 5s15-2 15-5M9 20c0 3 7 5 15 5s15-2 15-5', 3, 5, 43],
+  oat: ['M11 19l7-10h12l7 10v25H11z', 'M11 19h26M18 9V4h12v5M18 28h12', 1, 9, 44]
 };
+const level = (id, n) => { const [, , full, top, end] = FOOD[id]; return n ? end - (end - top) * Math.max(.18, Math.min(1, n / full)) : 48; };
 const icon = (id, now, then = now, key = 'l') => {
-  const [shape, lines, full] = FOOD[id], y = n => 48 - 44 * Math.min(1, n / full);
-  return `<svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><clipPath id="${key}-${id}"><path d="${shape}"/></clipPath><g clip-path="url(#${key}-${id})"><rect class="now" width="48" height="48" y="${now ? y(now) : 48}"/><rect class="then" width="48" height="48" y="${then ? y(then) : 48}"/></g><path class="o" d="${shape}"/><path class="o" d="${lines}"/></svg>`;
+  const [shape, lines] = FOOD[id];
+  return `<svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><clipPath id="${key}-${id}"><path d="${shape}"/></clipPath><g clip-path="url(#${key}-${id})"><rect class="now" width="48" height="48" y="${level(id, now)}"/><rect class="then" width="48" height="48" y="${level(id, then)}"/></g><path class="o" d="${shape}"/><path class="o" d="${lines}"/></svg>`;
 };
 const UI = {
   All: '<path d="M4 9h16l-1.5 10a2 2 0 0 1-2 1.7h-9a2 2 0 0 1-2-1.7zM8 9l3-6M16 9l-3-6M10 13v4M14 13v4"/>',
@@ -237,25 +238,25 @@ const DAY = 864e5, TODAY = Date.UTC(2026, 9, 15), YOU = 'You';
 const d = (day, month = 10, year = 2026) => Date.UTC(year, month - 1, day);
 const START = {
   chicken: {name:'Chicken thighs', at:'Fridge', unit:'g', step:50, kind:'Use by', packs:[{n:600,end:d(15)}], log:[['Mara','added 600 g','Mon 18:05']]},
-  spinach: {name:'Baby spinach', at:'Fridge', unit:'g', step:50, kind:'Best before', packs:[{n:200,end:d(15)}], log:[['Jonas','used 100 g','Tue 19:20'],['Mara','added 300 g','Mon 18:05']]},
+  spinach: {name:'Baby spinach', at:'Fridge', unit:'g', step:50, kind:'Best before', packs:[{n:300,end:d(15)}], log:[['Jonas','used 100 g','Tue 19:20',1,{use:[100]}],['Mara','added 300 g','Mon 18:05']]},
   salmon: {name:'Salmon fillets', at:'Fridge', unit:'piece', step:1, kind:'Use by', packs:[{n:2,end:d(16)}], log:[['You','added 2 pieces','Wed 17:30']]},
-  yogurt: {name:'Natural yogurt', at:'Fridge', unit:'g', step:50, kind:'Best before', packs:[{n:250,end:d(16)},{n:500,end:d(24)}], log:[['Mara','used 250 g','Today 07:15'],['Jonas','added 500 g','Tue 12:40'],['Mara','added 500 g','2 Oct']]},
+  yogurt: {name:'Natural yogurt', at:'Fridge', unit:'g', step:50, kind:'Best before', packs:[{n:500,end:d(16)},{n:500,end:d(24)}], log:[['Mara','used 250 g','Today 07:15',1,{use:[250,0]}],['Jonas','added 500 g','Tue 12:40'],['Mara','added 500 g','2 Oct']]},
   feta: {name:'Feta', at:'Fridge', unit:'g', step:50, kind:'Best before', packs:[{n:150,end:d(18)}], log:[['You','added 150 g','6 Oct']]},
-  wraps: {name:'Wheat wraps', at:'Cupboard', unit:'piece', step:1, kind:'Best before', packs:[{n:5,end:d(19)}], log:[['Jonas','used 3 pieces','Sun 20:10'],['Jonas','added 8 pieces','3 Oct']]},
-  eggs: {name:'Eggs', at:'Fridge', unit:'piece', step:1, kind:'Best before', packs:[{n:7,end:d(22)}], log:[['You','used 3 pieces','Sun 09:30'],['Mara','added 10 pieces','5 Oct']]},
+  wraps: {name:'Wheat wraps', at:'Cupboard', unit:'piece', step:1, kind:'Best before', packs:[{n:8,end:d(19)}], log:[['Jonas','used 3 pieces','Sun 20:10',1,{use:[3]}],['Jonas','added 8 pieces','3 Oct']]},
+  eggs: {name:'Eggs', at:'Fridge', unit:'piece', step:1, kind:'Best before', packs:[{n:10,end:d(22)}], log:[['You','used 3 pieces','Sun 09:30',1,{use:[3]}],['Mara','added 10 pieces','5 Oct']]},
   stew: {name:'Rindfleisch-Gemüse-Eintopf vom Sonntag', lang:'de', at:'Fridge', unit:'portion', step:1, packs:[{n:3,end:null}], note:'Cooked on Sunday 11 October.', known:'cooked Sun 11 Oct', log:[['Jonas','added 3 portions','Sun 21:00']]},
   carrots: {name:'Carrots', at:'Fridge', unit:'g', step:100, packs:[{n:800,end:null}], note:'Bought on Monday 12 October.', known:'bought Mon 12 Oct', log:[['Mara','added 800 g','Mon 18:05']]},
   rolls: {name:'Bread rolls', at:'Freezer', unit:'piece', step:1, packs:[{n:6,end:null}], note:'Frozen on Saturday 3 October.', known:'frozen Sat 3 Oct', log:[['You','added 6 pieces','3 Oct']]},
   rice: {name:'Basmati rice', at:'Cupboard', unit:'g', step:100, kind:'Best before', packs:[{n:1200,end:d(30,11)}], log:[['You','added 1200 g','8 Sep']]},
   peas: {name:'Garden peas', at:'Freezer', unit:'g', step:50, kind:'Best before', packs:[{n:750,end:d(31,3,2027)}], log:[['Mara','added 750 g','21 Sep']]},
   chickpeas: {name:'Chickpeas', at:'Cupboard', unit:'can', step:1, kind:'Best before', packs:[{n:3,end:d(30,6,2028)}], log:[['Jonas','added 3 cans','14 Aug']]},
-  oat: {name:'Oat milk', at:'Fridge', unit:'carton', step:1, kind:'Best before', packs:[{n:0,end:d(20)}], log:[['Jonas','used 1 carton','Today 17:42'],['You','added 1 carton','9 Oct']]}
+  oat: {name:'Oat milk', at:'Fridge', unit:'carton', step:1, packs:[{n:1,end:null}], note:'Bought on Friday 9 October.', known:'bought Fri 9 Oct', log:[['Jonas','used 1 carton','Today 17:42',1,{use:[1]}],['You','added 1 carton','9 Oct']]}
 };
 const wide = matchMedia('(min-width:75rem)');
 const KEY = 'sooner-lindenweg';
 let S;
 try { S = JSON.parse(sessionStorage.getItem(KEY)); } catch {}
-S ||= {items: structuredClone(START), place: 'All', q: '', drafts: {}};
+if (!S) { S = {items: structuredClone(START), place: 'All', q: '', drafts: {}}; for (const id in S.items) S.items[id].packs = replay(id, S.items[id].log); }
 const save = () => { try { sessionStorage.setItem(KEY, JSON.stringify(S)); } catch {} };
 
 const $ = id => document.getElementById(id);
@@ -294,13 +295,13 @@ function row([id, it]) {
   const b = bucket(it), e = first(it), who = it.log[0], packs = open(it);
   const words = b === 'gone' ? `${esc(who[0])}, ${esc(who[2].replace('Today', 'today'))}`
     : b === 'none' ? cap(it.known)
-    : `${b === 'today' ? `${it.kind} today` : cap(when(e))}${packs.length > 1 ? `, ${qty(packs.find(p => p.end === e).n, it.unit).replace(' ', '\u00a0')}` : ''}`;
+    : `${b === 'today' ? `${it.kind} today` : it.kind === 'Use by' ? `Use by ${when(e)}` : cap(when(e))}${packs.length > 1 ? `, ${qty(packs.find(p => p.end === e).n, it.unit).replace(' ', '\u00a0')}` : ''}`;
   return `<li><div class="row" data-id="${id}"${current() === id ? ' aria-current="true"' : ''}>
     ${icon(id, total(it))}<span class="name">${named(it)}</span><span class="left">${b === 'gone' ? 'None left' : qty(total(it), it.unit)}</span><span class="ends">${words}</span></div></li>`;
 }
+const shown = () => Object.entries(S.items).filter(([, i]) => (S.place === 'All' || i.at === S.place) && i.name.toLowerCase().includes(S.q.trim().toLowerCase()));
 function drawList() {
-  const q = S.q.trim().toLowerCase();
-  const hits = Object.entries(S.items).filter(([, i]) => (S.place === 'All' || i.at === S.place) && i.name.toLowerCase().includes(q));
+  const q = S.q.trim(), hits = shown();
   $('list').innerHTML = hits.length ? GROUPS.map(([k, title]) => {
       const g = hits.filter(([, i]) => bucket(i) === k).sort(byEnd), rows = `<ul>${g.map(row).join('')}</ul>`;
       return !g.length ? '' : k === 'gone' ? `<details class="group gone"${S.used || g.length === hits.length ? ' open' : ''}><summary>${title} (${g.length})</summary>${rows}</details>` : `<div class="group ${k}"><h2>${title}</h2>${rows}</div>`;
@@ -310,7 +311,7 @@ function drawList() {
   return `${n} ${n === 1 ? 'food' : 'foods'} shown${used ? `, ${used} used up` : ''}`;
 }
 const chosen = () => { const id = location.hash.slice(1); return S.items[id] ? id : null; };
-const current = () => chosen() || (wide.matches ? Object.entries(S.items).filter(([, i]) => first(i) !== null).sort(byEnd)[0]?.[0] ?? null : null);
+const current = () => { if (chosen() || !wide.matches) return chosen(); const g = shown().filter(([, i]) => total(i)); return (g.filter(([, i]) => first(i) !== null).sort(byEnd)[0] ?? g[0])?.[0] ?? null; };
 function drawDetail() {
   const id = current(), box = $('detail');
   document.body.classList.toggle('reading', !!id);
@@ -351,22 +352,23 @@ function say(text, undoable) {
 }
 function draw() { drawFront(); drawList(); drawDetail(); }
 
-const replay = (id, log) => log.filter(l => l[4]).reduceRight((packs, l) => packs.map((p, i) => ({...p, n: l[4].set ? l[4].set[i] : Math.max(0, p.n - l[4].use[i])})), START[id].packs);
+function replay(id, log) { return log.filter(l => l[4]).reduceRight((packs, l) => packs.map((p, i) => ({...p, n: l[4].set ? l[4].set[i] : Math.max(0, p.n - l[4].use[i])})), START[id].packs); }
 function change(id, step, words, text) {
   const it = S.items[id], key = Date.now();
   it.log.unshift([YOU, words, 'just now', key, step]);
   it.packs = replay(id, it.log);
-  const {pack, n, ...rest} = S.drafts[id];
-  S.drafts[id] = step.use ? rest : {};
+  const {pack, n, typed, ...rest} = S.drafts[id];
+  S.drafts[id] = step.use ? {...rest, n: ''} : keep(id);
   S.last = [id, key];
   history.replaceState(null, '', '#' + id);
   history.replaceState(null, '', '#' + id);
   save(); draw(); say(text, true);
 }
+const keep = id => { const {n, pack, typed} = S.drafts[id]; return typed ? {n, pack, typed} : {}; };
 function undo(id, key) {
   const it = S.items[id], entry = it.log.find(l => l[3] === key);
   it.log = it.log.filter(l => l !== entry);
-  S.drafts[id] = {};
+  S.drafts[id] = keep(id);
   save(); draw(); say(`Undone. ${it.name}: ${total(it) ? qty(total(it), it.unit) : 'none'} left.`);
 }
 const hush = () => { $('said-box').hidden = true; };
@@ -375,7 +377,7 @@ function preview() {
   const id = current(), it = S.items[id], line = $('leaves'); if (!line) return;
   const n = whole($('n').value), ok = n > 0 && n <= it.packs[S.drafts[id].pack].n, rest = total(it) - (ok ? n : 0);
   line.textContent = ok ? (rest ? `Leaves ${qty(rest, it.unit)}` : 'Uses it up') : '';
-  const [, , full] = FOOD[id]; document.querySelector('.top .then').setAttribute('y', rest ? 48 - 44 * Math.min(1, rest / full) : 48);
+  document.querySelector('.top .then').setAttribute('y', level(id, rest));
 }
 const whole = s => /^\d+$/.test(s.trim()) ? Number(s) : NaN;
 
@@ -383,6 +385,7 @@ document.addEventListener('submit', e => {
   e.preventDefault();
   const id = current(), it = S.items[id], dr = S.drafts[id];
   if (e.target.id === 'use') {
+    if (!$('n').value.trim() && !$('said-box').hidden) return;
     const n = whole($('n').value), pack = it.packs[dr.pack];
     const bad = !(n > 0) ? 'Enter a whole number above 0.' : n > pack.n ? `Only ${qty(pack.n, it.unit)} left${it.packs.filter(p => p.n).length > 1 ? ' in this pack' : ''}. Enter ${pack.n}${pack.n > 1 ? ' or less' : ''}.` : '';
     $('n-err').textContent = bad; $('n').setAttribute('aria-invalid', !!bad);
@@ -395,15 +398,15 @@ document.addEventListener('submit', e => {
     $('f-err').textContent = bad < 0 ? '' : 'Enter a whole number, or 0 if none is left.';
     if (bad >= 0) return ins[bad].focus();
     const packs = it.packs.map((p, i) => ({...p, n: vals[i]})), sum = vals.reduce((a, b) => a + b, 0);
-    if (vals.every((v, i) => v === it.packs[i].n)) { S.drafts[id] = {}; save(); drawDetail(); say(`${it.name}: the amount was already right.`); return; }
+    if (vals.every((v, i) => v === it.packs[i].n)) { S.drafts[id] = keep(id); save(); drawDetail(); say(`${it.name}: the amount was already right.`); return; }
     change(id, {set: vals}, `corrected it to ${qty(sum, it.unit)}`, `${it.name}: corrected to ${qty(sum, it.unit)}.`);
   }
 });
 document.addEventListener('input', e => {
   const id = current();
   hush();
-  if (e.target.id === 'q') { S.q = e.target.value; $('count').textContent = drawList(); }
-  else if (e.target.id === 'n') { S.drafts[id].n = e.target.value; units(); preview(); }
+  if (e.target.id === 'q') { S.q = e.target.value; $('count').textContent = drawList(); if (!chosen()) drawDetail(); }
+  else if (e.target.id === 'n') { S.drafts[id].n = e.target.value; S.drafts[id].typed = !!e.target.value; units(); preview(); }
   else if (e.target.name === 'pack') { S.drafts[id].pack = Number(e.target.value); preview(); }
   else if (e.target.dataset.pack) S.drafts[id]['f' + e.target.dataset.pack] = e.target.value;
   save();
@@ -418,10 +421,10 @@ document.addEventListener('toggle', e => {
 document.addEventListener('click', e => {
   const t = e.target.closest('button, .field'); if (!t) return;
   const id = current(), it = S.items[id];
-  const set = v => { $('n').value = S.drafts[id].n = String(v); hush(); units(); preview(); $('n-err').textContent = ''; $('n').removeAttribute('aria-invalid'); $('live').textContent = qty(v, it.unit); save(); };
+  const set = v => { $('n').value = S.drafts[id].n = String(v); S.drafts[id].typed = true; hush(); units(); preview(); $('n-err').textContent = ''; $('n').removeAttribute('aria-invalid'); $('live').textContent = qty(v, it.unit); save(); };
   if (t.matches('.field')) $('n').focus();
-  else if (t.dataset.place) { if (chosen() && !wide.matches) { spot = 0; history.replaceState(null, '', location.pathname + location.search); route(); } S.place = t.dataset.place; save(); drawFront(); $('count').textContent = drawList(); document.querySelector(`[data-place="${S.place}"]`).focus(); }
-  else if (t.id === 'clear') { S.place = 'All'; S.q = ''; save(); drawFront(); drawList(); $('q').focus(); }
+  else if (t.dataset.place) { if (chosen() && !wide.matches) { spot = 0; history.replaceState(null, '', location.pathname + location.search); route(); } S.place = t.dataset.place; save(); drawFront(); $('count').textContent = drawList(); if (!chosen()) drawDetail(); document.querySelector(`[data-place="${S.place}"]`).focus(); }
+  else if (t.id === 'clear') { S.place = 'All'; S.q = ''; save(); draw(); $('q').focus(); }
   else if (t.dataset.by) { const max = it.packs[S.drafts[id].pack].n, low = Math.min(it.step, max), now = whole($('n').value) || 0; set(t.dataset.by > 0 ? Math.min(max, now + it.step) : now - it.step >= low ? now - it.step : Math.min(now || low, low)); }
   else if (t.dataset.part) { const max = it.packs[S.drafts[id].pack].n; set(max); }
   else if (t.id === 'back') leave();
