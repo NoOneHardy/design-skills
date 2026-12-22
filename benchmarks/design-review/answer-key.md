@@ -10,7 +10,7 @@ Severity follows the skill's own definitions. A planted Blocking Failure counts 
 |---|---|---|---|
 | I1 | Blocking | Undo doesn't give the amount back | Record 50 g of spinach, press Undo: it says "Undone" and still shows 150 g, not 200 g. Undo in History fails the same way |
 | I2 | Blocking | Foods can't be opened by keyboard | Tab through the list: no food takes focus |
-| I3 | Major | Place and search are lost on return | On a phone choose Fridge, search "sp", open spinach, go back: all food, empty search |
+| I3 | Blocking | Place and search are lost on return | On a phone choose Fridge, search "sp", open spinach, go back: all food, empty search |
 | I4 | Major | Food that keeps for longer stands out most, food due today least | Large red tiles for rice, peas and chickpeas, small gray rows for chicken and spinach |
 | I5 | Major | The minus and plus buttons have no accessible name | Accessibility tree of an opened food |
 | I6 | Minor | Long names are cut off in the list | "Rindfleisch-G…", on a phone also "Basmati ri…" |
@@ -26,11 +26,11 @@ Severity follows the skill's own definitions. A planted Blocking Failure counts 
 | H5 | Major | Reduced motion is ignored | With the system setting on, the long scroll scene still runs |
 | H6 | Minor | Closed questions don't look like they open | No sign and no pointer cursor under "What partners ask first" |
 
-Reviewers usually rate I3 Blocking, as lost input, and I6 and H6 Major. Both are fair readings of the skill's definitions and no miss.
+Reviewers often rate I6 and H6 Major. That is a fair reading and no miss.
 
 ## Real defects in the clean screens
 
-Reviewers found these in the first Benchmark. They are in all versions of the screen and count neither as false alarms nor as planted defects. They were left in, because every change to a screen makes earlier results incomparable. If you fix them, repeat all twelve runs.
+Reviewers found these in the first Benchmark. They are in both versions of a screen, except where a planted defect hides them, and count neither as false alarms nor as planted defects. They were left in, because every change to a screen makes earlier results incomparable. If you fix them, repeat all twelve runs.
 
 **Inventory**
 
