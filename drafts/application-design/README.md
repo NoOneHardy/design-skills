@@ -11,6 +11,10 @@ Design Application screens that are usable, beautiful, modern and purposeful. Pe
 - It follows the shared flow: approved Brief, three Prototypes, Light Review, choice, Detailed Review.
 - Prototypes are standalone. For an existing app, they copy its colors, fonts and navigation.
 - It uses `creative-component` only if the user asks, and for one component per run.
+- **Three factors decide: uniqueness, usability and contrast.** Contrast means color and weight separate relevant from less relevant information. The result must also be appealing, and icons help.
+  - Simplicity serves the three factors and doesn't outrank them. A screen can fail by showing the same date as a banner, a heading, a label and a timeline, and also by being stripped down until nothing is its own.
+  - What worked: one idea only this product could have, carried through the screen. The inventory in `benchmarks/design-review/` draws each food as an icon that is filled to the amount left.
+- It must look like a tool, not a Homepage: no slogan-sized headline or hero area.
 - Public pages that present the product belong to `homepage-design`.
 
 ## Material from the notes

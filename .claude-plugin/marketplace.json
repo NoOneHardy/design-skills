@@ -1,0 +1,16 @@
+{
+  "name": "design-skills",
+  "owner": {
+    "name": "NoOneHardy",
+    "url": "https://github.com/NoOneHardy"
+  },
+  "description": "Agent skills for designing homepages, applications and components, and for reviewing the results.",
+  "plugins": [
+    {
+      "name": "design-skills",
+      "source": "./plugin",
+      "description": "Agent skills for designing homepages, applications and components, and for reviewing the results.",
+      "category": "design"
+    }
+  ]
+}

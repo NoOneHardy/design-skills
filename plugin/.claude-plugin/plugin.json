@@ -1,0 +1,12 @@
+{
+  "name": "design-skills",
+  "version": "0.1.0",
+  "description": "Agent skills for designing homepages, applications and components, and for reviewing the results.",
+  "author": {
+    "name": "NoOneHardy",
+    "url": "https://github.com/NoOneHardy"
+  },
+  "repository": "https://github.com/NoOneHardy/design-skills",
+  "license": "MIT",
+  "keywords": ["design", "review", "accessibility", "prototype"]
+}
