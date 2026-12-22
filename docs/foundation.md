@@ -38,7 +38,7 @@ The same agent writes the Brief, builds and fixes. Only reviews run in a separat
 ## Rules
 
 - **The Brief contains goals only**, no design choices, so it cannot steer the reviewer. Design Wishes are kept apart from it, and the reviewer never sees them.
-- **Which rule wins:** the Brief, then Design Wishes, then `DESIGN.md`, then Personal Taste.
+- **Which rule wins:** the Brief, then Design Wishes, then `DESIGN.md`, then Personal Taste, and last the skills' own advice on color, type and look. Contrast, readability and a working task are never traded for any of them.
 - **The mode says how much may change.** New leaves everything open, Extend keeps look and navigation, Redesign opens both except for what the Brief lists. An existing product gets Extend unless the user says otherwise.
 - **Sample data is invented.** Only its structure comes from the project, never from databases, exports or logs.
 - **Prototypes are standalone** and open in any browser. They may use whatever technology suits them, whatever the project uses.

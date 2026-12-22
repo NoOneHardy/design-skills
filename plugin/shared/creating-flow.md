@@ -8,7 +8,7 @@ A run changes only its own files and the project's `DESIGN.md`. Production code 
 
 `creative-component` is used only if the user asks for it, for one component per run. If it isn't installed, say so.
 
-**Which rule wins**, strongest first: the Brief, the Design Wishes, the project's `DESIGN.md`, Personal Taste. In a Redesign, `DESIGN.md` describes the old look and doesn't restrict the new one.
+**Which rule wins**, strongest first: the Brief, the Design Wishes, the project's `DESIGN.md`, Personal Taste, and last the skills' own advice on color, type and look. Contrast, readability and a working task are never traded for any of them. In a Redesign, `DESIGN.md` describes the old look and doesn't restrict the new one.
 
 ## 1. Brief and Design Wishes
 
