@@ -23,7 +23,6 @@ One run designs **one main task with every screen it needs**, phone apps include
 
 - Asked for a whole app: name its tasks, recommend the one that matters most, and let the user pick.
 - Asked for a public page that presents a product: that is a Homepage and belongs to `homepage-design`. If that skill isn't installed, say so.
-- `creative-component` is used only if the user asks for it, for one component per run. If it isn't installed, say so.
 
 ## Step 1: the Brief
 
@@ -38,7 +37,7 @@ Plan all three on paper before you build one.
 
 ### The unique idea
 
-Start from what the product's data is in the real world: its material, how people hold, measure, sort or mark it, the tools and paper forms of the trade, the words used on site. Look for a property people estimate or compare during the task and let the interface show it in that form. Collect at least eight candidates, drop the first ones that would occur to anybody, and give each Prototype a different one.
+Start from what the product's data is in the real world: its material, how people hold, measure, sort or mark it, the tools and paper forms of the trade, the words used on site. The idea can lie in how something is shown, ordered, named, grouped or operated. Write down at least eight candidates, strike those another product in the field already uses or could take over unchanged, and give each Prototype a different one.
 
 It earns its place when
 
@@ -66,7 +65,7 @@ Three different structures come from three answers to: what is the main object o
 
 ### Contrast
 
-Rank everything on the screen in three levels: what needs attention now, what the task works with, and what is only context. Give the strongest color and weight to the first level alone, and few enough items that it stays an exception. Group with space and alignment first; add a line or a surface where [space alone isn't enough](https://www.nngroup.com/articles/visual-hierarchy-ux-definition/). Color always has a second signal beside it.
+Rank everything on the screen in three levels: what needs attention now, what the task works with, and what is only context. The current scope, the status, the exceptions and the next action stay visible; what explains them is one step away. Give the strongest color and weight to the first level alone, and few enough items that it stays an exception. Group with space and alignment first; add a line or a surface where [space alone isn't enough](https://www.nngroup.com/articles/visual-hierarchy-ux-definition/). Color always has a second signal beside it.
 
 Every element supports a decision, and every fact appears once: a tile that repeats a count, or a date shown as badge and text and heading, goes.
 
@@ -84,6 +83,7 @@ Each Prototype works, for the whole task:
 - **Agreement.** Totals, counts and status come from the same data as the rows, so they are right after every change.
 - **Nothing to remember.** What someone needs for a decision is on the screen where they decide.
 - **Keyboard and names.** Native controls where one exists, visible focus, a name for every control, changes announced.
+- **Pending and failed.** An action that takes time shows that it is running; one that fails says so where it was started.
 - **Sizes.** From 320 px up without sideways scrolling, except inside a table that needs it. Text at 200% loses nothing.
 
 Try each with a goal that [doesn't hint at the way](https://www.gov.uk/service-manual/user-research/using-moderated-usability-testing), taken from the Brief: a situation and a wanted result, followed by a mistake to correct. Follow only what the screen tells you.
@@ -94,4 +94,4 @@ Step 3 is done when the flow's own condition is met and each Prototype passes th
 
 Go through this list and design each state that can occur in this task: first use, loading, empty, no results for a filter or search, partial failure, outdated data, a change by someone else, missing permission, very long text. Each one says what happened and offers the next step; a failed action keeps the input and can be retried.
 
-Done when every state on the list is reachable, by use or by the switch, or noted in the record as impossible here with the reason.
+Done when every state on the list is reachable, by use or by the switch, or listed as impossible here with the reason, for the record in step 7.

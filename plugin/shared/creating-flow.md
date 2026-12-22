@@ -2,11 +2,13 @@
 
 The order every Creating Skill works in. The skill that sent you here says what each step means for its kind of design; keep both in view.
 
-You write the Brief, build the Prototypes and fix them yourself. Reviews go through the `design-review` skill, which starts a fresh reviewer, because you know too much about the design to see its defects.
+You write the Brief, build the Prototypes and fix them yourself. Reviews go through the `design-review` skill, which starts a fresh reviewer, because you know too much about the design to see its defects. Give it a copy in a new folder with nothing else in it, since a Brief draft, Design Wishes or an old record lying beside the design would tell the reviewer your reasons.
 
 A run changes only its own files and the project's `DESIGN.md`. Production code stays as it is; implementing the design is separate work the user starts later.
 
-**Which rule wins**, strongest first: the Brief, the Design Wishes, the project's `DESIGN.md`, Personal Taste.
+`creative-component` is used only if the user asks for it, for one component per run. If it isn't installed, say so.
+
+**Which rule wins**, strongest first: the Brief, the Design Wishes, the project's `DESIGN.md`, Personal Taste. In a Redesign, `DESIGN.md` describes the old look and doesn't restrict the new one.
 
 ## 1. Brief and Design Wishes
 
@@ -37,6 +39,8 @@ Keep the working files in a new temporary folder outside the project.
 
 Now read `~/.claude/design-taste.md`, if it exists. It comes after the approval so that it can't leak into the Brief.
 
+Done when you have read the file or know that there is none.
+
 ## 3. Three Prototypes
 
 Build three with a finished look: the surface as well as the structure, since the user judges both.
@@ -46,7 +50,7 @@ Build three with a finished look: the surface as well as the structure, since th
 - **One HTML file each**, with scripts, styles, fonts and icons embedded, that works offline. Embed only fonts and icons whose license allows it. Name the files `a.html`, `b.html` and `c.html`.
 - In New and Redesign, each also has **its own look**. In Extend, all three wear the existing one, read from `DESIGN.md` or, without that file, from the code and design documents.
 
-Use each one yourself before the review: do the main task at 360 and 1440 px, look at the screenshots, and rework what you would be embarrassed to show.
+Use each one yourself before the review: do the main task at 360 and 1440 px, look at the screenshots, and rework what breaks, overlaps, is cut off or looks unfinished.
 
 Then call `design-review` for a **Light Review** of all three together, with the Brief. Fix every Blocking Failure and repeat its retest steps.
 
