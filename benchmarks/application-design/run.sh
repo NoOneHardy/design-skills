@@ -3,6 +3,7 @@
 #   run.sh <skill|baseline> <inventory|repair-planning|path to a Brief> <new output folder>
 # Needs bwrap, PLAYWRIGHT_DIR (a folder with node_modules/playwright and its browser installed)
 # and, for the Baseline, FRONTEND_DESIGN_DIR (the folder of the frontend-design plugin).
+# HIDE names further folders the session must not see, separated by colons, such as the one with your other projects.
 set -euo pipefail
 fail() { echo "run.sh: $1" >&2; exit 1; }
 
@@ -21,6 +22,8 @@ if [[ $side == skill ]]; then plugin=$repo/plugin; else plugin=${FRONTEND_DESIGN
 
 mkdir -p "$out/work" "$out/plugin"
 out=$(cd "$out" && pwd)
+parent=$(dirname "$out")
+[[ $parent != / && $parent != "$HOME" ]] || fail "put $out into a folder of its own, because everything beside it gets hidden"
 cp -r "$plugin/." "$out/plugin/"
 case $brief in
   inventory) text=$(cat "$here/../design-review/inventory-basis.md"; echo; cat "$here/briefs/inventory-additions.md") ;;
@@ -32,7 +35,7 @@ tools="Playwright is ready: load it in Node with require('/tmp/playwright/node_m
 if [[ $side == skill ]]; then
   prompt="Use the design-skills:application-design skill for the Brief below.
 
-$tools The Brief is approved as it stands and there are no Design Wishes. At the stop where the user chooses, start a new general-purpose agent, give it only the Brief and the three files, let it use them in the browser, and have it choose one by uniqueness, usability and contrast. Every DESIGN.md entry you propose counts as approved. At the end, save a copy of the finished Prototype without the switch for its states as design.html in the current folder.
+$tools There are no Design Wishes. The Brief is fixed: at the stop where the user approves it, have a new general-purpose agent approve it. At the stop where the user chooses, start another one, give it only the Brief and the three files, let it use them in the browser, and have it choose one by uniqueness, usability and contrast. Every DESIGN.md entry you propose counts as approved. At the end, save a copy of the finished Prototype without the switch for its states as design.html in the current folder.
 
 $text"
 else
@@ -44,12 +47,16 @@ $text"
 fi
 printf '%s\n' "$prompt" > "$out/prompt.txt"
 
-# The session sees no other project, no installed plugin, no earlier session and no personal instructions.
+# The session sees neither this repo, other results, installed plugins, earlier sessions nor personal instructions.
+main=$(dirname "$(git -C "$repo" rev-parse --path-format=absolute --git-common-dir)")
+IFS=: read -ra extra <<< "${HIDE:-}"
 hide=()
-for d in "$HOME/coding" "$HOME/.claude/plugins" "$HOME/.claude/projects" "$HOME/.claude/skills" "$HOME/.claude/commands" "$HOME/.claude/file-history" "$HOME/.claude/plans"; do
+for d in "${extra[@]}" "$main" "$repo" "$parent" "$HOME/.claude/plugins" "$HOME/.claude/projects" "$HOME/.claude/skills" "$HOME/.claude/commands" "$HOME/.claude/file-history" "$HOME/.claude/plans"; do
   [[ -d $d ]] && hide+=(--tmpfs "$d")
 done
-[[ -f $HOME/.claude/CLAUDE.md ]] && hide+=(--ro-bind /dev/null "$HOME/.claude/CLAUDE.md")
+for f in "$HOME/.claude/CLAUDE.md" "$HOME/.claude/design-taste.md"; do
+  [[ -f $f ]] && hide+=(--ro-bind /dev/null "$f")
+done
 
 env -u CLAUDECODE -u CLAUDE_CODE_ENTRYPOINT -u CLAUDE_CODE_SESSION_ID \
 bwrap --ro-bind / / --dev-bind /dev /dev --proc /proc --bind "$HOME/.claude" "$HOME/.claude" --bind "$HOME/.claude.json" "$HOME/.claude.json" \

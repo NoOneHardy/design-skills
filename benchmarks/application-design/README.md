@@ -12,7 +12,7 @@ While tuning, the inventory alone is enough. All three run before the skill coun
 
 ## Run
 
-`run.sh` starts one side in a session that sees neither this repo nor other plugins, projects or personal instructions. Both sides get the same Brief, app, model and effort (`MODEL` and `EFFORT` change them). An agent chooses the Prototype on the skill's side, so nobody recognizes the result later.
+`run.sh` starts one side in a session that sees neither this repo, other results, installed plugins nor personal instructions. Name other folders it must not see in `HIDE`, such as the one with your projects. Both sides get the same Brief, app, model and effort (`MODEL` and `EFFORT` change them). Fresh agents approve the Brief and choose the Prototype on the skill's side, so nobody recognizes the result later.
 
 ```bash
 export PLAYWRIGHT_DIR=<folder with node_modules/playwright>
