@@ -8,7 +8,7 @@ Design a Homepage that is beautiful, impressive and memorable, and that visitors
 
 ## Decided
 
-- It follows the shared flow: approved Brief, three Prototypes, Light Review, choice, Detailed Review.
+- It follows the shared flow in [creating-flow.md](../../plugin/shared/creating-flow.md), which already exists, and adds only what is specific to Homepages.
 - It uses `creative-component` only if the user asks, and for one component per run.
 - Application screens belong to `application-design`, even for the same product.
 

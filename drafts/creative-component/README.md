@@ -10,7 +10,7 @@ Design one input or display that is clearer or more enjoyable than the usual con
 
 - The normal use is after a page or app has been designed, to rework single components.
 - It starts from either a saved Prototype or an existing component in real code.
-  - Saved Prototype: update that Prototype.
+  - Saved Prototype: update that Prototype. It is a starting point only until it is implemented; after that, the real code is.
   - Real code: build a standalone Prototype of the component first. The user must approve it. The skill prepares the design and never edits the real code.
 - The other Creating Skills use it only if the user asks, and for one component per run. In that case it shares their Brief and adds no stops.
 

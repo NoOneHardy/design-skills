@@ -20,6 +20,22 @@ _Avoid_: Web app, dashboard, product UI
 The goals of one design, approved by the user before anything is designed: audience, task, real content, limits and how success is judged. It contains no design choices.
 _Avoid_: Specification, spec, requirements
 
+**Design Wishes**:
+What the user wants a design to look or feel like, or how its Prototypes should differ. They steer the design and stay out of the Brief, so the reviewer never sees them.
+_Avoid_: Preferences, style requirements
+
+**New**:
+The mode of a run in which look and navigation are entirely open.
+_Avoid_: Greenfield, from scratch
+
+**Extend**:
+The mode of a run that adds to an existing product and keeps its look and navigation.
+_Avoid_: Refresh, update
+
+**Redesign**:
+The mode of a run that opens an existing product's look and navigation, except for what the Brief says must stay.
+_Avoid_: Relaunch, overhaul
+
 **Review Context**:
 The audience and main task a Design Review judges against when no Brief exists, confirmed by the user before the review starts.
 _Avoid_: Mini brief, short brief, assumed brief
@@ -55,6 +71,10 @@ _Avoid_: Skipped, not applicable, assumed pass
 **Personal Taste**:
 What the user likes or rejects in any design, whatever the project. Each entry is added only with their explicit agreement; a project's own style is never part of it.
 _Avoid_: Preferences, brand, style guide
+
+**Design Guidelines**:
+The style one project's designs share, kept in that project's `DESIGN.md`. Each entry is approved by the user, and they outrank Personal Taste.
+_Avoid_: Design system, brand guide, style guide
 
 **Benchmark**:
 A repeatable test of whether a changed skill got better, run on fixed Briefs or, for Design Review, on screens with known defects. It tests the skill, not a single design.
