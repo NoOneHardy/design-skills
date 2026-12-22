@@ -58,7 +58,7 @@ Each finding has:
 In this order:
 
 1. **Limits**, only if something kept you from a full or independent review, such as having no browser. Say what the report therefore can't show.
-2. **Basis**: the Brief or Review Context in one or two sentences, the depth, the access and the widths used.
+2. **Basis**: the Brief or Review Context in one or two sentences, the depth, the access and the widths used. For a Detailed Review, add your first impression as you noted it: what the design seemed to be, what looked most important and what you would have clicked.
 3. **Three biggest issues**: complete findings, worst first, each with its severity. Any Blocking finding comes before any Major one. Report fewer if there are fewer.
 4. **Other findings**: under Blocking, Major and Minor.
 5. **Checks**: every check from your depth's file with its result.

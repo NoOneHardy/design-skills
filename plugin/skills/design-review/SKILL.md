@@ -79,3 +79,5 @@ Done when every old finding is marked fixed or still open, and every other findi
 An Unverified blocking check doesn't reject a design, and it isn't cleared either. Name these checks to the user before they choose a Prototype.
 
 If you disagree with a finding, pass it on unchanged and add your view, marked as yours.
+
+Done when whoever asked has the complete report and knows which blocking checks are Unverified.

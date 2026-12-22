@@ -6,6 +6,8 @@ Work in this order. What you know from a later step colors an earlier one, so wr
 
 Open the design at the width its audience most likely uses and look at the first screen only. Write down what it seems to be, what looks most important, and what you would click. Then compare: does that match what the basis says matters most? For an Application, look at the actual data too, because the thing that looks most urgent must be the thing that is.
 
+Done when the three answers and the comparison are written down. The answers go into the report.
+
 ## 2. The task
 
 Do the main task from the basis at a phone and a desktop width. Note the first click, wrong turns, waiting and doubt. Then answer the questions for this type of design:
@@ -22,7 +24,9 @@ And for every type:
 - **Form fits purpose**: Cover the text. Does the layout still say what kind of thing this is? An Application looks like a tool: navigation, the data and the next action are at hand from the first screen, and little else. A slogan-sized headline, a hero area or long scrolling between sections makes it read as a Homepage and pushes the work down. The reverse holds too: a Homepage that looks like a control panel explains nothing to a newcomer.
 - **Color has a job**: List the distinct hues on the page, across all sections and states, and what each one means or does. Report hues without a job, one hue with conflicting meanings, and so many strong hues that none stands out. Tints of one hue count once; photos and the content of illustrations don't count. Which hues were chosen is taste and belongs in the written opinion.
 
-Include the four blocking checks: the task at both widths, essential controls by keyboard and with names, no lost input, and correct values against the basis and among themselves.
+Include the four blocking checks, done as [light-review.md](light-review.md) describes them. Its limit to Blocking Failures doesn't apply here.
+
+Done when the task was tried at both widths, and every question for this type and every blocking check has a result.
 
 ## 3. Technical checks
 
@@ -36,13 +40,16 @@ Accessibility follows [WCAG 2.2](https://www.w3.org/TR/WCAG22/) AA:
 - **Contrast**: text 4.5:1, large text 3:1, and 3:1 for control boundaries, states and meaningful graphics. Measure, and measure text over images, gradients or moving backgrounds where it is worst.
 - **Names and announcements**: controls, images and form fields have names that make sense out of context, headings form an outline, and status messages are announced. Color is never the only signal.
 - **Touch targets**: at least 24 × 24 CSS px, or spaced so that a 24 px circle centered on each touches no neighbor. Inline links are exempt. Everything that needs dragging also works without it.
+- **Self-starting movement**: what moves by itself for over five seconds can be paused.
 
 Beyond AA:
 
 - **Reduced motion**: with the system setting on, large movement stops and all content is still there.
-- **Motion**: scroll and interact at a normal pace. Report stutter you can see and content that jumps. Movement that starts by itself and lasts over five seconds can be paused.
+- **Motion**: scroll and interact at a normal pace. Report stutter you can see and content that jumps.
 
-Leave out LCP, INP and CLS: their thresholds need data from real visitors.
+Leave out LCP, INP and CLS: their thresholds apply to the [75th percentile of real page loads](https://web.dev/articles/vitals), which one reviewer can't measure.
+
+Done when every point above has a result at each width or state it concerns.
 
 ## 4. Written opinion
 
@@ -50,6 +57,6 @@ A few sentences on beauty and originality, in words, without a score or grade. S
 
 ## Checks to report
 
-Core task on phone, core task on desktop, essential controls by keyboard and with names, input kept, values correct, first impression matches the priority, the questions for the design's type (for an Application: usability, contrast between relevant and less relevant, uniqueness), form fits purpose, color has a job, 360 / 768 / 1440 px and between, keyboard order, visible focus, zoom and reflow, contrast, names and announcements, touch targets, reduced motion, motion.
+Core task on phone, core task on desktop, essential controls by keyboard and with names, input kept, values correct, first impression matches the priority, the questions for the design's type (for an Application: usability, contrast between relevant and less relevant, uniqueness), form fits purpose, color has a job, 360 / 768 / 1440 px and between, keyboard order, visible focus, zoom and reflow, contrast, names and announcements, touch targets, self-starting movement, reduced motion, motion.
 
 Done when each of these has a result and the opinion is written.
