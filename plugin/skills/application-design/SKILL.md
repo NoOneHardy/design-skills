@@ -45,6 +45,8 @@ It earns its place when
 - it carries through the task, and is loud in one place only: where the decision or the change happens. Elsewhere it is a quiet echo or absent, because an idea drawn in full on every row turns into a pattern people have to look past;
 - swapping in another product's nouns would make it nonsense.
 
+**Put it beside the plain version.** Where the idea shows an amount, a share or a status, render the ordinary form too, such as a simple bar or the bare number, at real size and as often as it repeats on the screen. If the plain one is read as fast, use it there and let the idea work elsewhere in the task.
+
 ### Structure
 
 Structure follows the operation at the heart of the task:
@@ -67,7 +69,7 @@ Three different structures come from three answers to: what is the main object o
 
 ### Contrast
 
-Rank everything on the screen in three levels: what needs attention now, what the task works with, and what is only context. The current scope, the status, the exceptions and the next action stay visible; what explains them is one step away. Give the strongest color and weight to the first level alone, and few enough items that it stays an exception. Group with space and alignment first; add a line or a surface where [space alone isn't enough](https://www.nngroup.com/articles/visual-hierarchy-ux-definition/). Color always has a second signal beside it.
+Rank everything on the screen in three levels: what needs attention now, what the task works with, and what is only context. The current scope, the status, the exceptions and the next action stay visible; what explains them is one step away. Give the strongest color and weight to the first level alone, and few enough items that it stays an exception. Group with space and alignment first; add a line or a surface where [space alone isn't enough](https://www.nngroup.com/articles/visual-hierarchy-ux-definition/). Stacked items of several lines are such a place: a subtle divider shows where one ends and the next begins. Color always has a second signal beside it.
 
 Every element supports a decision, and every fact appears once: a tile that repeats a count, or a date shown as badge and text and heading, goes.
 
