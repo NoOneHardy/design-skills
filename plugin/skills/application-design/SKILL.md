@@ -45,7 +45,7 @@ It earns its place when
 - it carries through the task, and is loud in one place only: where the decision or the change happens. Elsewhere it is a quiet echo or absent, because an idea drawn in full on every row turns into a pattern people have to look past;
 - swapping in another product's nouns would make it nonsense.
 
-**Put it beside the plain version.** Where the idea shows an amount, a share or a status, render the ordinary form too, such as a simple bar or the bare number, at real size and as often as it repeats on the screen. If the plain one is read as fast, use it there and let the idea work elsewhere in the task.
+**Put it beside the plain version.** Where the idea shows an amount, a share or a status, render the ordinary form too, such as a simple bar or the bare number, at real size and as often as it repeats on the screen. If the plain one is read as fast, use it there and let the idea work elsewhere in the task. One idea is enough for a design: everything around it stays calm and plain, and a part borrowed from another Prototype brings its function along, not a second drawing.
 
 ### Structure
 
@@ -90,6 +90,7 @@ Give it the finish of a product people like to open: a pairing of color and type
 Each Prototype works, for the whole task:
 
 - **Finishing, correcting, resuming.** Reversible changes happen at once and [can be undone](https://www.nngroup.com/articles/ten-usability-heuristics/); a wrong entry can also be corrected later. Going into a detail and back, also with the browser's back button, keeps place, filters, sorting and input.
+- **No accidental commitment.** A button that finalizes something doesn't appear where the button that led to it was, and a double tap triggers one step only.
 - **Agreement.** Totals, counts and status come from the same data as the rows, so they are right after every change.
 - **Nothing to remember.** What someone needs for a decision is on the screen where they decide.
 - **Keyboard and names.** Native controls where one exists, visible focus, a name for every control, changes announced.
