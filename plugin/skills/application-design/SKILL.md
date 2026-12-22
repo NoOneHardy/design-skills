@@ -13,7 +13,7 @@ Three factors decide, and the result must also be appealing:
 - **Usability**: the task is quick, safe to get wrong and easy to resume.
 - **Contrast**: color and weight separate what matters now from what doesn't.
 
-They pull against each other. A stripped-down screen is usable and forgettable; one where everything is special has no contrast. Hold all three.
+They pull against each other. A stripped-down screen is usable and forgettable; one where everything is special has no contrast. When they conflict, **overview wins**: someone who opens the screen grasps its order at a glance. [Appeal at first sight falls as visual complexity rises](https://kgajos.seas.harvard.edu/papers/reinecke13aesthetics.pdf), more than color can make up for.
 
 **Read [../../shared/creating-flow.md](../../shared/creating-flow.md) now and follow it from its step 1 to its step 7.** The sections below add what is specific to Applications, under the step they belong to.
 
@@ -42,7 +42,7 @@ Start from what the product's data is in the real world: its material, how peopl
 It earns its place when
 
 - someone reads something from it faster or more surely than from text alone, with the exact value still at hand;
-- it carries through the task: overview, detail, the moment something changes, the empty screen;
+- it carries through the task, and is loud in one place only: where the decision or the change happens. Elsewhere it is a quiet echo or absent, because an idea drawn in full on every row turns into a pattern people have to look past;
 - swapping in another product's nouns would make it nonsense.
 
 ### Structure
@@ -57,11 +57,13 @@ Structure follows the operation at the heart of the task:
 
 Three different structures come from three answers to: what is the main object on the first screen, what is it ordered by, and where does the action happen? The same list in three skins is one structure.
 
+**Overview comes first.** The first screen has one lead item, then a few clearly named groups, then calm, uniform rows. A row holds what identifies the item and what the decision needs, usually three or four facts in at most two lines; everything else waits until the item is opened. Count the facts and graphics on one row and justify each. If you can't, it goes.
+
 **Density follows the pattern of use.** Frequent use with comparison gets dense, aligned rows. Occasional use gets more room and guidance.
 
 **It looks like a tool.** The data and the next action are on the first screen, headings are sized to label the work instead of announcing it, and what is used together is reachable without scrolling through sections.
 
-**Each main device gets its own layout.** On the phone, the main action lies within thumb reach and each row leads with what identifies and what decides. On the desktop, the added width shows more of what people compare, or detail beside the list.
+**Each device gets its own layout.** Design the main device named in the Brief first and give it the most care. The other one gets a sound layout for the whole task, not a stretched or squeezed copy. On the phone, the main action lies within thumb reach and each row leads with what identifies and what decides. On the desktop, the added width shows more of what people compare, or detail beside the list.
 
 ### Contrast
 
@@ -69,11 +71,11 @@ Rank everything on the screen in three levels: what needs attention now, what th
 
 Every element supports a decision, and every fact appears once: a tile that repeats a count, or a date shown as badge and text and heading, goes.
 
-Test: blur a screenshot until the text is unreadable. What stands out must be the answer to the first question in the Brief, going by the data and not by its place on the page.
+Test: blur a screenshot until the text is unreadable. What stands out must be the answer to the first question in the Brief, going by the data and not by its place on the page. The groups must still be recognizable as groups. Then show the sharp screenshot for a moment and name what you saw: if you list more than about five things, take something away.
 
 ### Appeal
 
-Give it the finish of a product people like to open: a typeface with character that stays readable in small sizes and has figures that align, one family of icons, a palette with a reason in the subject, and motion that shows what a person's action changed. Choose each for this product and say why. A look you could hand to any other app, such as white rounded cards with one accent color, a cream page with serif headlines, or near-black with one neon tone, is where you start over.
+Give it the finish of a product people like to open: a pairing of color and type chosen as [color-and-type.md](../../shared/color-and-type.md) describes, one family of icons where a picture is found faster than a word, generous and regular spacing, and motion that shows what a person's action changed. Choose each for this product and say why. A look you could hand to any other app, such as white rounded cards with one accent color, a cream page with serif headlines, or near-black with one neon tone, is where you start over.
 
 ### Behavior
 
