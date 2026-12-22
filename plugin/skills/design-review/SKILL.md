@@ -71,7 +71,17 @@ Skip this step on a first review.
 
 Done when every old finding is marked fixed or still open, and every other finding new.
 
-## 6. Pass the report on
+## 6. Design Guidelines, after the report
+
+Do this only in a Detailed Review, and only if whoever asked for it named the project's `DESIGN.md`. In a second round it comes after the old findings are retested. The order matters: a reviewer who knows the guidelines earlier reads defects as intentions.
+
+Send the same agent: "Your report is complete and stays as it is. Now read <absolute path of DESIGN.md> and check one thing: does the design follow it? Return only a part titled *Design Guidelines* that lists each guideline that applies as followed, not followed or Unverified, with where and what you observed for the last two." If the agent can't be continued, give a new one the template, the finished report and the same request.
+
+Add the answer to the end of the report as its own part. It removes and softens no finding: a defect the guidelines ask for is still a defect.
+
+Done when every guideline that applies to this design has a result.
+
+## 7. Pass the report on
 
 - **The user asked for the review**: give the report in the chat, complete and in its own order. Write it to a file only if they ask.
 - **A skill called it**: return the report to that skill, which decides on the fixes. The usual rule is to fix Blocking and Major findings, fix a Minor one when that is simple, and list the rest for the user.
