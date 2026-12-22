@@ -35,7 +35,7 @@ tools="Playwright is ready: load it in Node with require('/tmp/playwright/node_m
 if [[ $side == skill ]]; then
   prompt="Use the design-skills:application-design skill for the Brief below.
 
-$tools There are no Design Wishes. The Brief is fixed: at the stop where the user approves it, have a new general-purpose agent approve it. At the stop where the user chooses, start another one, give it only the Brief and the three files, let it use them in the browser, and have it choose one by uniqueness, usability and contrast. Every DESIGN.md entry you propose counts as approved. At the end, save a copy of the finished Prototype without the switch for its states as design.html in the current folder.
+$tools There are no Design Wishes. The Brief is fixed: at the stop where the user approves it, have a new general-purpose agent approve it. At the stop where the user chooses, start another one, give it only the Brief and the three files, let it use them in the browser, and have it choose one by uniqueness, usability, contrast, and how clear and appealing it is at first glance. Every DESIGN.md entry you propose counts as approved. At the end, save a copy of the finished Prototype without the switch for its states as design.html in the current folder.
 
 $text"
 else

@@ -71,7 +71,7 @@ The user wants to start these skills by hand and also have other skills call the
 
 Run one when a skill changes significantly, not after every edit.
 
-- **Creating Skills:** the same fixed Brief goes to the old version, the new version and the Baseline, each in a fresh session with the same model and materials. The user compares the results blind. Keep the change only if the new version wins. A fresh agent approves the fixed Brief and chooses the Prototype during these runs, because the user would recognize a result they had picked.
+- **Creating Skills:** the same fixed Brief goes to the old version, the new version and the Baseline, each in a fresh session with the same model and materials. The user compares the results blind. Keep the change only if the new version wins. A fresh agent approves the fixed Brief and chooses the Prototype during these runs, by uniqueness, usability, contrast and its clarity and appeal at first glance, because the user would recognize a result they had picked.
 - **`design-review`:** give it screens with known, planted defects. Count missed defects and false alarms, and check that severe ones rank first. It passes when, over three fresh runs per screen:
   - every planted Blocking Failure is found in all three runs,
   - at least 80% of the other planted defects are found on average,
