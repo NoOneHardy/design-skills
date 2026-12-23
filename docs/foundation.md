@@ -47,7 +47,7 @@ The same agent writes the Brief, builds and fixes. Only reviews and the first-gl
 - **Sample data is invented.** Only its structure comes from the project, never from databases, exports or logs.
 - **Invented claims are marked.** On a Homepage, an invented quote, figure, customer or award is allowed only as a sample: worded as one, with a visible "Sample" tag, marked in the code and listed in the record under "Replace before launch". It never names a real company or person.
 - **On a Homepage, clarity is a threshold.** Once the offer is understood, the effort goes into memorability, which includes uniqueness, and beauty. If they conflict, clarity wins.
-- **Images:** the user's own material first, then artwork made in code, then photos with a free license, then generated images. Generated ones are stand-ins with "AI-generated" written in the image. The user approves the generator and a maximum spend at the Brief stop, and the exact list for the full pages together with the direction.
+- **Images:** the user's own material first, then artwork made in code, then photos with a free license, then generated images. Generated ones are stand-ins with "AI-generated" written in the image. The user approves the generator and a maximum spend at the Brief stop, and the exact list for the full pages together with the direction, or in Extend at the Brief stop.
 - **A Homepage for a product with an Application keeps the brand core** from its `DESIGN.md`: logo, main color, typeface and Unique Idea. The rest is open.
 - **Prototypes are standalone** and open in any browser. They may use whatever technology suits them, whatever the project uses.
 - **Visuals matter more than code.** Clean code and coding standards do not count in a Prototype.

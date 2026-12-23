@@ -1,6 +1,6 @@
 # Color, type and surface for a Homepage
 
-What a Homepage adds to [the shared guidance](../../shared/color-and-type.md), under the same headings. A tool has to stay quiet for eight hours; this page has a few seconds to be noticed.
+What a Homepage adds to [the shared guidance](../../shared/color-and-type.md), under the same headings. Where the two differ, this file holds. A tool has to stay quiet for eight hours; this page has a few seconds to be noticed.
 
 ## 2. Give each color a role
 
@@ -28,7 +28,7 @@ The excerpt is the opening itself: headline at full size, one sentence below it,
 
 ## Artwork
 
-A strong page needs something to look at. Plan it before the layout, at the size where it dominates a screen, and give it the largest share of your time.
+Plan the artwork before the layout, at the size where it dominates a screen, and give it the largest share of your time.
 
 - Draw it with whatever suits the subject: SVG, canvas, WebGL, CSS, type itself. Derive its form from real structure, such as a route, a cross-section, a measurement or a pattern of use, instead of blobs, floating shapes and glow.
 - Give it depth and finish: a consistent light, line weight and grain, detail that rewards a second look, and a clear shape from afar.

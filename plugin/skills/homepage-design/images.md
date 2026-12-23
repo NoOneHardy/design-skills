@@ -13,7 +13,7 @@ Real things need real pictures: a product, a customer, a place or a team is neve
 
 ## The generator, at the Brief stop
 
-If the page will probably need generated images, recommend a generator and let the user decide before the design starts. **Higgsfield** is the recommendation; any other generator the user has works too. In Claude, Higgsfield is enabled as a connector in the settings under Connectors; in Claude Code, `/mcp` shows whether it is connected.
+If the page will probably need generated images, recommend a generator and let the user decide before the design starts. **Higgsfield** is the recommendation; any other generator the user has works too. Tell them how to enable it where they work: it is added as a connector in the Claude settings, and `/mcp` in Claude Code shows whether it is connected.
 
 State the balance if the tool shows it, a price per image if it gives a quote, and propose a **maximum spend** for the run. The user approves tool and limit. The limit stays out of the Brief.
 
@@ -22,7 +22,7 @@ If they decline or have none, draw the stand-ins in code: the planned crop and l
 ## Spending
 
 - **Stage one**: at most one generated image per direction.
-- **Stage two**: exactly the list the user approved with the direction, with its cost.
+- **Stage two**: exactly the list the user approved with its cost: together with the direction, or in Extend at the Brief stop.
 - Get a quote before each request where the tool offers one. Reaching the limit ends generating; a stand-in in code takes over. A failed or ugly result counts toward the limit too.
 
 ## The label

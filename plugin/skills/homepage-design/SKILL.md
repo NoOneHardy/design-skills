@@ -15,7 +15,11 @@ Three factors decide:
 
 Clarity is a threshold. Once a visitor gets the offer, all remaining effort goes into the other two; most pages fail by being tidy and forgettable. If they conflict, clarity wins.
 
-**Read [../../shared/creating-flow.md](../../shared/creating-flow.md) now.** This skill follows it, with one departure: its steps 3 and 4 happen twice.
+**Read [../../shared/creating-flow.md](../../shared/creating-flow.md) now.** This skill follows it and departs in three places:
+
+- Its steps 3 and 4 happen twice, as the table shows.
+- In the second stage, the three pages share the opening, the look and the Unique Idea.
+- An Application's `DESIGN.md` binds the page only in its brand core (step 1 below).
 
 | Order | New and Redesign | Extend |
 |---|---|---|
@@ -47,12 +51,14 @@ Take facts only from the project and the user. If the product doesn't exist yet 
 
 In a **Redesign**, first take an inventory of the existing page: claims, sections, links, legal pages, forms, languages. Facts, link targets, legal links and the logo stay by default; look, order and wording are open. Show the list so the user can mark what else must stay.
 
-If the product has a `DESIGN.md` from its **Application**, a New Homepage keeps the brand core: logo, main color, typeface and Unique Idea. Scale, layout, artwork and further colors are open, because a page that has to be noticed can be louder than a tool.
+If the product has a `DESIGN.md` from its **Application**, a New or redesigned Homepage keeps the brand core: logo, main color, typeface and Unique Idea. Scale, layout, artwork and further colors are open, because a page that has to be noticed can be louder than a tool. The three directions then differ in how much of the page the main color covers, in the colors beside it, in how the typeface is set, and in the form the given idea takes.
 
 At the same stop, show beside the Brief, as things of their own:
 
 - the **Design Wishes**, and one question for pages or images the user likes, and what they like about them. No answer is fine.
-- the **image plan**: which own material you will use, and which generator you recommend, with a maximum spend. Read [images.md](images.md) for this now.
+- the **image plan**: which own material you will use, and which generator you recommend, with a maximum spend. In Extend, add the exact list of generated images and its cost, since no choice of direction follows. Read [images.md](images.md) for this now.
+
+Done when the user has approved the Brief, the Design Wishes and the image plan.
 
 ## Research, after step 2
 
@@ -68,7 +74,7 @@ A direction is a page from its **opening through its first proof section**, fini
 
 1. **Find the Unique Ideas** as described below and plan three directions. Write one sentence for each: its composition, how it tells the story, what the visitor does, its idea. If one sentence fits two of them, replace one.
 2. **Settle the three looks**, as the flow's step 3 says, with [look.md](look.md) as this skill's own file.
-3. **Build them** as `a.html`, `b.html` and `c.html`, with the same words in all three, following "The page" below.
+3. **Build them** as `a.html`, `b.html` and `c.html` in a folder `directions/`, with the same words in all three, following "The page" below.
 4. **Check them yourself**: use each at 360 and 1440 px, look at a screenshot of every screenful, and rework what breaks or looks unfinished. Then run the test of the swapped name: hide the logo and put a competitor's name in. If the page still fits, the idea isn't there yet.
 5. **Run the first-glance test** on each opening.
 
@@ -95,15 +101,15 @@ Then answer from memory, in one sentence each:
 4. What sticks in your mind?
 ```
 
-Answers 1 to 3 must match the Brief. If one doesn't, fix the opening and repeat with another new agent before the user sees it. Answer 4 tells you where the strength lies: if only the effect stuck, make it simpler or tie it closer to the promise; if only the offer stuck, make the idea bolder.
+Answers 1 to 3 must match the Brief. If one doesn't, fix the opening and repeat with another new agent before the user sees it. If the third agent still misreads it, the idea works against the promise: replace the idea. Answer 4 tells you where the strength lies: if only the effect stuck, make it simpler or tie it closer to the promise; if only the offer stuck, make the idea bolder.
 
 Tell the user that this is one agent's impression, not user research. Done when every opening passes.
 
 ## Stage two: three full pages
 
-Build three complete pages in the chosen direction. The **opening, the look and the Unique Idea stay**. What differs is how the story is told: the order of sections, their layouts, how proof is shown, how the idea returns further down. Write one sentence for each first, as in stage one, and give all three the same words.
+Build three complete pages in the chosen direction, in a folder `pages/` beside `directions/`. The **opening, the look and the Unique Idea stay**. What differs is how the story is told: the order of sections, their layouts, how proof is shown, how the idea returns further down. Write one sentence for each first, as in stage one, and give all three the same words.
 
-In Extend, all three wear the site's existing look and navigation. They also differ in their opening and each has a Unique Idea of its own that fits the site; run the first-glance test on them here.
+In Extend, all three wear the site's existing look and navigation. They also differ in their opening, so run the first-glance test on them here. If the site has a Unique Idea, all three keep it, and each finds a different way for it to carry this page's promise. Otherwise each has one of its own.
 
 Check them yourself as in stage one, along the whole page. Then follow the flow's step 3 for the **Light Review** and step 4 for the choice, with these differences:
 
@@ -114,7 +120,7 @@ Check them yourself as in stage one, along the whole page. Then follow the flow'
 
 ### The Unique Idea
 
-Look for **a truth about the product that can become a visual event**: something it does, changes, measures, is made of or stands for, that can be seen happening. Write down at least eight candidates. Strike those another product in the field already uses or could take over by changing the nouns, and those that decorate without explaining.
+Look for **a truth about the product that can become a visual event**: something it does, changes, measures, is made of or stands for, that can be seen happening. Strike candidates that decorate without explaining.
 
 The idea earns its place when the visitor understands the promise **through** it: they see, or better do, what the product does. It is loudest in the opening, and returns smaller where the story needs it: as a transition, a way of showing proof, a detail in the footer. Everything around it is calm enough to let it be the thing people describe later. One idea per page.
 
@@ -148,7 +154,7 @@ Use anything a browser can do, WebGL and shaders included, as long as
 - **reduced motion** gets a version designed for it, showing the same content and the idea in a still form;
 - it runs smoothly on an ordinary phone.
 
-A page has **at most one showpiece**, and it carries the Unique Idea. Every movement has a trigger, a purpose and an end. What the visitor does by pointer also works by touch and keyboard.
+A page has **at most one showpiece**, and it carries the Unique Idea. Every movement has a trigger, a purpose and an end. What the visitor does by pointer also works by touch and keyboard, with visible focus and a name for every control. Artwork that tells something has a text that tells the same, and the headings alone give the story.
 
 The page works like the real one: what is on it responds, and a form shows its result. A link that leaves the page opens a small note, marked as belonging to the Prototype, that names where it will lead.
 
@@ -165,7 +171,7 @@ The tags are on by default, and a control in the flow's switch outside the desig
 
 ## Step 5: Design Guidelines
 
-If the project also has an Application, label each entry that is meant for Homepages only, in its text and by a `homepage-` prefix on its token, so that it doesn't change the Application.
+Label each entry that is meant for Homepages only, in its text and by a `homepage-` prefix on its token, so that it changes no Application, now or later. Entries that belong to an existing Application stay as they are, in a Redesign too.
 
 ## Step 6: states and review
 

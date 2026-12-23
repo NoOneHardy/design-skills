@@ -46,7 +46,7 @@ Done when you have read the file or know that there is none.
 Build three with a finished look: the surface as well as the structure, since the user judges both.
 
 - **Same content and data** in all three, so only the design differs.
-- **A different structure and a unique idea of its own** in each. Before building, write one sentence per Prototype that says how it is organized and what its idea is. If one sentence would describe two of them, replace one.
+- **A different structure and a Unique Idea of its own** in each: the one idea only this product could have, doing a job in the design. Write down at least eight candidates and strike those another product in the field already uses or could take over unchanged. Before building, write one sentence per Prototype that says how it is organized and what its idea is. If one sentence would describe two of them, replace one.
 - **One HTML file each**, with scripts, styles, fonts and icons embedded, that works offline. Embed only fonts and icons whose license allows it. Name the files `a.html`, `b.html` and `c.html`.
 - In New and Redesign, each also has **its own look**. Read [color-and-type.md](color-and-type.md) with the file your skill adds to it, and settle the three pairings of color and type on its specimen first. In Extend, all three wear the existing one, read from `DESIGN.md` or, without that file, from the code and design documents.
 

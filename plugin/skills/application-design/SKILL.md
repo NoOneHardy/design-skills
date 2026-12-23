@@ -35,9 +35,9 @@ Add to it:
 
 Plan all three on paper before you build one.
 
-### The unique idea
+### The Unique Idea
 
-Start from what the product's data is in the real world: its material, how people hold, measure, sort or mark it, the tools and paper forms of the trade, the words used on site. The idea can lie in how something is shown, ordered, named, grouped or operated. Write down at least eight candidates, strike those another product in the field already uses or could take over unchanged, and give each Prototype a different one.
+Start from what the product's data is in the real world: its material, how people hold, measure, sort or mark it, the tools and paper forms of the trade, the words used on site. The idea can lie in how something is shown, ordered, named, grouped or operated.
 
 It earns its place when
 
