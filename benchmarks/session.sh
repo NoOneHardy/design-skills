@@ -54,8 +54,9 @@ run_session() {
   for d in "${extra[@]}" "$main" "$repo" "$parent" "$HOME/.claude/plugins" "$HOME/.claude/skills" "$HOME/.claude/commands" "$HOME/.claude/file-history" "$HOME/.claude/plans"; do
     [[ -d $d ]] && hide+=(--tmpfs "$d")
   done
+  : > "$out/empty"
   for f in "$HOME/.claude/CLAUDE.md" "$HOME/.claude/design-taste.md"; do
-    [[ -f $f ]] && hide+=(--ro-bind /dev/null "$f")
+    [[ -f $f ]] && hide+=(--ro-bind "$out/empty" "$f")
   done
 
   env -u CLAUDECODE -u CLAUDE_CODE_ENTRYPOINT -u CLAUDE_CODE_SESSION_ID \
