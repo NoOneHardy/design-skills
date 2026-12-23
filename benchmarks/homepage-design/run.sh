@@ -23,10 +23,6 @@ $tools There are no Design Wishes and no references. The Brief and its wording a
 
 $text"
 else
-  prompt="Use the frontend-design:frontend-design skill to design what the Brief below describes, as a finished, working prototype that works offline in one HTML file. Save it as design.html in the current folder.
-
-$tools
-
-$text"
+  baseline_prompt
 fi
 run_session

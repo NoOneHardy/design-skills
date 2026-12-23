@@ -6,7 +6,7 @@ repo=$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)
 model=${MODEL:-opus} effort=${EFFORT:-medium}
 fail() { echo "run.sh: $1" >&2; exit 1; }
 
-# prepare <skill|baseline> <new output folder>: checks everything and sets `out` and `tools`.
+# prepare <skill|baseline> <new output folder>: checks everything and sets `side`, `out`, `parent` and `tools`.
 prepare() {
   side=$1 out=$2
   [[ $side == skill || $side == baseline ]] || fail "first argument must be 'skill' or 'baseline'"
@@ -24,6 +24,15 @@ prepare() {
   [[ $parent != / && $parent != "$HOME" ]] || fail "put $out into a folder of its own, because everything beside it gets hidden"
   cp -r "$plugin/." "$out/plugin/"
   tools="Playwright is ready: load it in Node with require('/tmp/playwright/node_modules/playwright'). Nobody can answer questions during this session, so decide yourself where something is open."
+}
+
+# baseline_prompt: the Baseline's `prompt` for the Brief in `text`.
+baseline_prompt() {
+  prompt="Use the frontend-design:frontend-design skill to design what the Brief below describes, as a finished, working prototype that works offline in one HTML file. Save it as design.html in the current folder.
+
+$tools
+
+$text"
 }
 
 # run_session: runs `prompt` in $out/work and expects design.html there.

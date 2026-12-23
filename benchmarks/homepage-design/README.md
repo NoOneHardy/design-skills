@@ -26,7 +26,7 @@ wait
 ../blind.sh <new folder>/compare <new folder>/key.txt <new folder>/skill/work/design.html <new folder>/baseline/work/design.html
 ```
 
-The user compares the files in `compare/` on a phone and a desktop width and says which they prefer and how clearly, before anyone opens the key. The skill's "Sample" tags are hidden in these files, because they would reveal the side. A design made by the user is compared separately, since they would recognize it.
+The user compares the files in `compare/` on a phone and a desktop width and says which they prefer and how clearly, before anyone opens the key. The skill's "Sample" tags are hidden in these files, because they would reveal the side. Wording such as "Sample visitor" stays and can still give a hint. A design made by the user is compared separately, since they would recognize it.
 
 ## Pass
 
