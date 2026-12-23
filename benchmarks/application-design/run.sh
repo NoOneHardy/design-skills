@@ -11,7 +11,7 @@ case $brief in
   *) [[ -f $brief ]] || fail "no Brief at '$brief'"; text=$(cat "$brief") ;;
 esac
 prepare "${1:-}" "${3:-}"
-[[ $brief != repair-planning ]] || cp -r "$here/workshop-app/." "$out/work/"
+[[ $brief != repair-planning ]] || cp -r --update=none "$here/workshop-app/." "$out/work/"
 
 if [[ $side == skill ]]; then
   prompt="Use the design-skills:application-design skill for the Brief below.

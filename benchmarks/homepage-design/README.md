@@ -26,6 +26,8 @@ wait
 ../blind.sh <new folder>/compare <new folder>/key.txt <new folder>/skill/work/design.html <new folder>/baseline/work/design.html
 ```
 
+If a session stops early, for example at a usage limit, run the same command with `CONTINUE=1` in front of it.
+
 The user compares the files in `compare/` on a phone and a desktop width and says which they prefer and how clearly, before anyone opens the key. The skill's "Sample" tags are hidden in these files, because they would reveal the side. Wording such as "Sample visitor" stays and can still give a hint. A design made by the user is compared separately, since they would recognize it.
 
 ## Pass

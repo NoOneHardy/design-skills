@@ -13,7 +13,7 @@ if [[ -d $brief ]]; then material=$brief/material brief=$brief/brief.md; fi
 [[ -f $brief ]] || fail "no Brief at '$brief'"
 text=$(cat "$brief")
 prepare "${1:-}" "${3:-}"
-if [[ -d $material ]]; then cp -r "$material/." "$out/work/"; fi
+if [[ -d $material ]]; then cp -r --update=none "$material/." "$out/work/"; fi
 
 tools="$tools No image generator is available. Images in the folder images/, if there are any, belong to the user, who wants their \"AI-generated\" label to stay visible."
 if [[ $side == skill ]]; then
