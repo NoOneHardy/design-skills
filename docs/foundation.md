@@ -1,6 +1,6 @@
 # Foundation
 
-Decisions shared by all four skills, agreed with the user on 2026-12-21 and extended on 2026-12-22. Terms in capitals are defined in [GLOSSARY.md](../GLOSSARY.md).
+Decisions shared by all four skills, agreed with the user on 2026-12-21 and extended on 2026-12-22 and 2026-12-23. Terms in capitals are defined in [GLOSSARY.md](../GLOSSARY.md).
 
 ## Goal
 
@@ -33,7 +33,11 @@ The full text ships with the plugin in [creating-flow.md](../plugin/shared/creat
 6. **Detailed Review** of the chosen one, once its remaining states are built. Claude fixes the findings and requests a fresh review, for at most two rounds. Anything still open is shown to the user.
 7. **Handover.** The user judges the beauty and approves the result. Claude saves the record and may propose Personal Taste entries.
 
-The same agent writes the Brief, builds and fixes. Only reviews run in a separate, fresh agent. It receives the Brief and the design, never the designer's reasoning.
+**Homepages are chosen in two stages.** Three directions show the opening through the first proof section, and the user chooses one; three full pages in that direction follow, and the user chooses again. Steps 2 and 4 therefore happen twice, and the Light Review runs only on the full pages. A second rejection returns to the Brief from the first stage and to the choice of direction from the second. Extend skips the first stage, because the look is settled.
+
+**First-glance test, for Homepages.** A fresh agent sees only a phone and a desktop screenshot of an opening, without the Brief, and says what is offered, for whom, what to do next and what stuck. Claude fixes an opening that is misunderstood before the user sees it. The result is an approximation and is never reported as user research.
+
+The same agent writes the Brief, builds and fixes. Only reviews and the first-glance test run in separate, fresh agents. A reviewer receives the Brief and the design, never the designer's reasoning.
 
 ## Rules
 
@@ -41,6 +45,10 @@ The same agent writes the Brief, builds and fixes. Only reviews run in a separat
 - **Which rule wins:** the Brief, then Design Wishes, then `DESIGN.md`, then Personal Taste, and last the skills' own advice on color, type and look. Contrast, readability and a working task are never traded for any of them.
 - **The mode says how much may change.** New leaves everything open, Extend keeps look and navigation, Redesign opens both except for what the Brief lists. An existing product gets Extend unless the user says otherwise.
 - **Sample data is invented.** Only its structure comes from the project, never from databases, exports or logs.
+- **Invented claims are marked.** On a Homepage, an invented quote, figure, customer or award is allowed only as a sample: worded as one, with a visible "Sample" tag, marked in the code and listed in the record under "Replace before launch". It never names a real company or person.
+- **On a Homepage, clarity is a threshold.** Once the offer is understood, the effort goes into memorability, which includes uniqueness, and beauty. If they conflict, clarity wins.
+- **Images:** the user's own material first, then artwork made in code, then photos with a free license, then generated images. Generated ones are stand-ins with "AI-generated" written in the image. The user approves the generator and a maximum spend at the Brief stop, and the exact list for the full pages together with the direction.
+- **A Homepage for a product with an Application keeps the brand core** from its `DESIGN.md`: logo, main color, typeface and Unique Idea. The rest is open.
 - **Prototypes are standalone** and open in any browser. They may use whatever technology suits them, whatever the project uses.
 - **Visuals matter more than code.** Clean code and coding standards do not count in a Prototype.
 - **No skill edits production code.** Production work starts later, from `/to-spec` and `/implement`, which the user runs.
@@ -55,7 +63,7 @@ The Prototype stays only until it is implemented. Whoever implements it deletes 
 
 ## Design Guidelines
 
-A project's own style lives in a `DESIGN.md` in that project, versioned and shared with it. It follows the [open format from Google Labs](https://github.com/google-labs-code/design.md), which is still alpha, so the skills describe the parts they need and don't depend on its tool. Every entry needs the user's approval.
+A project's own style lives in a `DESIGN.md` in that project, versioned and shared with it. It follows the [open format from Google Labs](https://github.com/google-labs-code/design.md), which is still alpha, so the skills describe the parts they need and don't depend on its tool. Every entry needs the user's approval. An entry meant only for Homepages is labeled as such, so that it doesn't change the Application.
 
 In a Detailed Review, the reviewer sees `DESIGN.md` only after its report is complete, and then checks only whether the design follows it. The guidelines never excuse a defect.
 
@@ -71,7 +79,7 @@ The user wants to start these skills by hand and also have other skills call the
 
 Run one when a skill changes significantly, not after every edit.
 
-- **Creating Skills:** the same fixed Brief goes to the old version, the new version and the Baseline, each in a fresh session with the same model and materials. The user compares the results blind. Keep the change only if the new version wins. A fresh agent approves the fixed Brief and chooses the Prototype during these runs, by uniqueness, usability, contrast and its clarity and appeal at first glance, because the user would recognize a result they had picked.
+- **Creating Skills:** the same fixed Brief goes to the old version, the new version and the Baseline, each in a fresh session with the same model and materials. The user compares the results blind. Keep the change only if the new version wins. A fresh agent approves the fixed Brief and chooses the Prototype during these runs, for an Application by uniqueness, usability, contrast and its clarity and appeal at first glance, for a Homepage by clarity, memorability, beauty and first impression, because the user would recognize a result they had picked.
 - **`design-review`:** give it screens with known, planted defects. Count missed defects and false alarms, and check that severe ones rank first. It passes when, over three fresh runs per screen:
   - every planted Blocking Failure is found in all three runs,
   - at least 80% of the other planted defects are found on average,

@@ -9,7 +9,7 @@ A skill that produces a Prototype: homepage design, application design or creati
 _Avoid_: Generator, design skill
 
 **Homepage**:
-A public page that makes someone understand and remember a product.
+One public page that makes someone understand and remember a product, organization, person, event or place. A site's subpages are Homepages of their own.
 _Avoid_: Landing page, marketing site
 
 **Application**:
@@ -43,6 +43,10 @@ _Avoid_: Mini brief, short brief, assumed brief
 **Prototype**:
 A working, throwaway version of a design, made to be looked at and tried. It is judged by its visuals and interaction, never by its code.
 _Avoid_: Mockup, draft, implementation
+
+**Unique Idea**:
+The one idea in a design that only this product could have, and that does a job in it. On a Homepage it makes the promise understood and remembered.
+_Avoid_: Signature device, signature element, gimmick
 
 **Baseline**:
 What the same request produces without these skills, used as the comparison for a Creating Skill's result.
