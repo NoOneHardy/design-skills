@@ -1,6 +1,6 @@
 # Flow of a Creating Skill
 
-The order every Creating Skill works in. The skill that sent you here says what each step means for its kind of design; keep both in view.
+The order every Creating Skill works in. The skill that sent you here says what each step means for its kind of design; keep both in view. Where it departs from a step, it says so, and then the skill holds.
 
 You write the Brief, build the Prototypes and fix them yourself. Reviews go through the `design-review` skill, which starts a fresh reviewer, because you know too much about the design to see its defects. Give it a copy in a new folder with nothing else in it, since a Brief draft, Design Wishes or an old record lying beside the design would tell the reviewer your reasons.
 
@@ -48,7 +48,7 @@ Build three with a finished look: the surface as well as the structure, since th
 - **Same content and data** in all three, so only the design differs.
 - **A different structure and a unique idea of its own** in each. Before building, write one sentence per Prototype that says how it is organized and what its idea is. If one sentence would describe two of them, replace one.
 - **One HTML file each**, with scripts, styles, fonts and icons embedded, that works offline. Embed only fonts and icons whose license allows it. Name the files `a.html`, `b.html` and `c.html`.
-- In New and Redesign, each also has **its own look**. Read [color-and-type.md](color-and-type.md) and settle the three pairings of color and type on its specimen first. In Extend, all three wear the existing one, read from `DESIGN.md` or, without that file, from the code and design documents.
+- In New and Redesign, each also has **its own look**. Read [color-and-type.md](color-and-type.md) with the file your skill adds to it, and settle the three pairings of color and type on its specimen first. In Extend, all three wear the existing one, read from `DESIGN.md` or, without that file, from the code and design documents.
 
 Use each one yourself before the review: do the main task at 360 and 1440 px, look at the screenshots, and rework what breaks, overlaps, is cut off or looks unfinished.
 
