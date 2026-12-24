@@ -90,18 +90,19 @@ Keep all three directions until a full page is chosen. Done when one direction i
 
 ### The first-glance test
 
-Take one screenshot of the opening at 360 × 800 and one at 1440 × 900 px, give them neutral file names in a new empty folder, and start a **new general-purpose agent** with only this prompt:
+Take one screenshot of the opening at 360 × 800 and one at 1440 × 900 px, both at rest. If something moves by itself in the opening or directly below it, add a third image: 12 frames of that movement at even intervals, in order, beginning with the very first one. Give them neutral file names in a new empty folder, and start a **new general-purpose agent** with only this prompt:
 
 ```
-Look at these two screenshots once, a phone and a desktop view of the same page: <paths>. Open nothing else.
+Look at these images once: a phone and a desktop view of the same page<, and the frames of its movement in order>: <paths>. Open nothing else.
 Then answer from memory, in one sentence each:
 1. What is offered?
 2. For whom?
 3. What would you do next on this page?
 4. What sticks in your mind?
+<5. What happens in the movement, and which frames look messy, unnatural or unclear?>
 ```
 
-Answers 1 to 3 must match the Brief. If one doesn't, fix the opening and repeat with another new agent before the user sees it. If the third agent still misreads it, the idea works against the promise: replace the idea. Answer 4 tells you where the strength lies: if only the effect stuck, make it simpler or tie it closer to the promise; if only the offer stuck, make the idea bolder.
+Answers 1 to 3 must match the Brief. If one doesn't, fix the opening and repeat with another new agent before the user sees it. If the third agent still misreads it, the idea works against the promise: replace the idea. Answer 4 tells you where the strength lies: if only the effect stuck, make it simpler or tie it closer to the promise; if only the offer stuck, make the idea bolder. Answer 5 must describe the event you meant. Look at every frame it names: rework the movement until no frame needs an excuse, and if that fails, use a simpler one.
 
 Tell the user that this is one agent's impression, not user research. Done when every opening passes.
 
@@ -113,6 +114,7 @@ In Extend, all three wear the site's existing look and navigation. They also dif
 
 In New and Redesign, most of the page is new in this stage, and it deserves the care the opening got. Plan every scene and every join as [craft.md](craft.md) describes, then do its **craft pass** along the whole page and use each page at both widths. Then follow the flow's step 3 for the **Light Review** and step 4 for the choice, with these differences:
 
+- What the user, or whoever chooses for them, criticizes in the chosen page is a task even though the page won. Fix the cause before the Detailed Review; for a criticized movement or drawing that means redesigning it, not adjusting its speed or size.
 - After a second rejection, go back to the **choice of direction**, and from there on with the direction the user picks. In Extend, go back to the Brief.
 - Only the chosen page is copied into the project. Now delete the directions and the other pages.
 
@@ -126,7 +128,9 @@ The idea earns its place when the visitor understands the promise **through** it
 
 ### The story
 
-- **The opening** says the promise, shows the idea and offers the call to action, on the first screen of both devices. It shows the event **happening**, not the situation before it: something visibly changes in the first seconds, without being asked, and comes to rest in a picture that still tells it.
+- **The opening** says the promise, shows the idea and offers the call to action, on the first screen of both devices. Its words are the headline, one short sentence and the call to action; everything else waits.
+  - **A picture fills it, complete and inviting from the first frame.** A strong photo of the result does this as well as artwork; choose what makes a stranger feel good about the offer.
+  - The event is seen **happening** early: something visibly changes in the first seconds, without being asked, and comes to rest in a picture that still tells it. If the opening is stronger as a still, the showpiece follows directly below it and already shows at the edge of the first screen.
 - **Proof follows the promise directly.** The strongest proof is the product itself at work. If the opening has already let the visitor try it, that proof is given: the next section shows what it is worth to them.
 - **The biggest objection gets its answer** before the page asks for the action again.
 - **The page ends with one clear next step**, and with what a visitor expects down there, such as contact and legal links.

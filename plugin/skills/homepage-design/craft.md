@@ -9,6 +9,7 @@ A scene shows its core message happening, in the world of the Unique Idea. A vis
 - Write down for each section, before building it, **what is seen, what it tells, and whether it moves, reacts or stands still**. "A headline beside a photo" isn't an answer. If the message is that something lasts, show it lasting.
 - The opening has the showpiece. The scenes below are smaller, and each uses the idea in another way: another scale, another moment, seen from the other side. Repeating the opening's artwork doesn't count.
 - **One try-out per experience.** What the visitor could try in the opening is known from then on. A later scene about it builds on that: it says what it means, compares or explains, as a composed still.
+- **Size follows importance.** An illustration that supports a fact stays smaller than the scenes that carry the story, and the last scene before the footer is finished as carefully as the first.
 - A supplied photo becomes part of a scene: cropped hard, let into the artwork, continued by a drawing, lit and colored like the page. An untouched rectangle in a column is raw material.
 - Quiet areas are composed too. Emptiness points at something; an area that is only left over gets closed.
 
@@ -26,6 +27,7 @@ The page has an atmosphere: the material, light and depth everything in it share
 - Within a scene **one thing moves**. A zoom, a line drawing itself, a reveal and a label fading in are four movements for one sentence: keep the one that tells it, and let the rest be there from the start.
 - **Be brisk.** Outside the showpiece, a movement is over in about a second, and what it reveals can be read from the start. If the visitor would have to wait, it is too slow.
 - What surrounds everything, such as light, water or grain, either rests or moves at one slow, even pace. It doesn't speed up and stop again whenever something else happens.
+- **A transformation is told in a few clear stages**, and this holds for the showpiece above all. Each stage is a picture you could print, recognizable without the others, and one part after another finds its place the way it would in reality. Everything bending, turning and changing color at once reads as a glitch, however smoothly it runs. If the moments in between can't be made beautiful, go from finished stage to finished stage, or choose a simpler event.
 - Every movement behaves like the thing it shows: it has weight, speeds up, slows down, and overshoots or settles only if the real thing would. Constant speed is for machines and clocks.
 - Let causes lead effects: what moves arrives first, and what it touches follows a little later and more slowly. Parts of one change overlap instead of starting and stopping together.
 - Interrupting, reversing and replaying continue from the current position and speed, without a jump.

@@ -35,7 +35,7 @@ The full text ships with the plugin in [creating-flow.md](../plugin/shared/creat
 
 **Homepages are chosen in two stages.** Three directions show the opening through the first proof section, and the user chooses one; three full pages in that direction follow, and the user chooses again. Steps 2 and 4 therefore happen twice, and the Light Review runs only on the full pages. A second rejection returns to the Brief from the first stage and to the choice of direction from the second. Extend skips the first stage, because the look is settled.
 
-**First-glance test, for Homepages.** A fresh agent sees only a phone and a desktop screenshot of an opening, without the Brief, and says what is offered, for whom, what to do next and what stuck. Claude fixes an opening that is misunderstood before the user sees it. The result is an approximation and is never reported as user research.
+**First-glance test, for Homepages.** A fresh agent sees only a phone and a desktop screenshot of an opening and, if it moves, the frames of its movement, without the Brief, and says what is offered, for whom, what to do next, what stuck and which frames look wrong. Claude fixes an opening that is misunderstood before the user sees it. The result is an approximation and is never reported as user research.
 
 The same agent writes the Brief, builds and fixes. Only reviews and the first-glance test run in separate, fresh agents. A reviewer receives the Brief and the design, never the designer's reasoning.
 
