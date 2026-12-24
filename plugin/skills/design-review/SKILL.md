@@ -64,9 +64,9 @@ The template is complete. Your opinion of the design, its history, earlier revie
 
 Done when the reviewer has returned a report that names its basis and gives a result for every check. Ask the same reviewer to complete a report that doesn't.
 
-## 5. Second round, after fixes
+## 5. A repeated review, after fixes
 
-Skip this step on a first review.
+Only when whoever asked wants a fixed design reviewed again.
 
 1. Run step 4 again with a new agent and the unchanged template. It reviews the whole design and doesn't know that an earlier review exists.
 2. Once its report is back, send the same agent the old findings: "Here are findings from an earlier review. Retest each one, then return your report again. Mark every finding *fixed*, *still open* or *new*." If the agent can't be continued, give a new one the template plus both reports and the same request.
@@ -75,7 +75,7 @@ Done when every old finding is marked fixed or still open, and every other findi
 
 ## 6. Design Guidelines, after the report
 
-Do this only in a Detailed Review, and only if whoever asked for it named the project's `DESIGN.md`. In a second round it comes after the old findings are retested. The order matters: a reviewer who knows the guidelines earlier reads defects as intentions.
+Do this only in a Detailed Review, and only if whoever asked for it named the project's `DESIGN.md`. In a repeated review it comes after the old findings are retested. The order matters: a reviewer who knows the guidelines earlier reads defects as intentions.
 
 Send the same agent: "Your report is complete and stays as it is. Now read <absolute path of DESIGN.md> and check one thing: does the design follow it? Return only a part titled *Design Guidelines* that lists each guideline that applies as followed, not followed or Unverified, with where and what you observed for the last two." If the agent can't be continued, give a new one the template, the finished report and the same request.
 

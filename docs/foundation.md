@@ -30,7 +30,7 @@ The full text ships with the plugin in [creating-flow.md](../plugin/shared/creat
 3. **Light Review** of all three. Claude fixes the Blocking Failures before showing them.
 4. **Stop: the user chooses one**, may borrow a named part from another, or rejects all three. After a second rejection the run returns to the Brief.
 5. **`DESIGN.md`.** Claude proposes entries from the chosen Prototype and writes those the user approves.
-6. **Detailed Review** of the chosen one, once its remaining states are built. Claude fixes the findings and requests a fresh review, for at most two rounds. Anything still open is shown to the user.
+6. **Detailed Review** of the chosen one, once its remaining states are built. Claude fixes the findings once and retests them itself. Then the user reviews the result, with anything still open listed. Further reviews cost more time and tokens than their findings were worth.
 7. **Handover.** The user judges the beauty and approves the result. Claude saves the record and may propose Personal Taste entries.
 
 **Homepages are chosen in two stages.** Three directions show the opening through the first proof section, and the user chooses one; three full pages in that direction follow, and the user chooses again. Steps 2 and 4 therefore happen twice, and the Light Review runs only on the full pages. A second rejection returns to the Brief from the first stage and to the choice of direction from the second. Extend skips the first stage, because the look is settled.

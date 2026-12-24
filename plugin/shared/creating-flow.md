@@ -76,11 +76,14 @@ Done when the approved entries are written, or there was nothing to propose.
 
 1. Build the states that the chosen Prototype doesn't show yet. Those that normal use can't reach get a **switch outside the design**: a small, closed control at the edge of the page, labeled as belonging to the Prototype, covering nothing.
 2. Call `design-review` for a **Detailed Review** with the Brief. If `DESIGN.md` describes this design, name that file too, so that the reviewer checks conformity once its report is complete.
-3. Fix Blocking and Major findings, and Minor ones where that is simple. Fix by changing or removing something before you add something, and look at the whole screen after each round: several small additions can bury a clear design. Then get a fresh review of the fixed design as `design-review` describes. Do at most two rounds of fixes, each followed by its review.
+3. Fix Blocking and Major findings, and Minor ones where that is simple. Fix by changing or removing something before you add something, and look at the whole screen afterwards: several small additions can bury a clear design.
+4. Check the fixes yourself: repeat the retest steps of each fixed finding, then do the main task once more at 360 and 1440 px, in case a fix broke something else. A Blocking finding is fixed only when its retest passes.
+
+There is one review and one round of fixes; the user judges the result next. Another review happens only if they ask for it.
 
 Where the design departs from `DESIGN.md`, correct the design, or note the departure as a change to propose in step 7.
 
-Done when a review reports nothing Blocking or Major, or both rounds are used up.
+Done when every Blocking and Major finding passes its retest or, for a Major one that couldn't be fixed, is noted as open.
 
 ## 7. Handover
 
@@ -88,12 +91,12 @@ Write the approved Brief to `docs/design/<name>/brief.md` and the record to `rec
 
 - **Why this one won**, in the user's words where possible, and any borrowed part with its origin
 - **States and controls**, a table: each state, when it occurs and what it shows; each control, what it does, and what happens when that fails or is undone
-- **Open findings**, including Unverified checks
+- **Open findings**: everything from the review that wasn't fixed, including Unverified checks
 - **For the implementer**: "This Prototype shows look and behavior; its code is throwaway. Delete `prototype.html` as the last step of the implementation, and keep the Brief and this record."
 
 An older record in the folder is history. The running product and `DESIGN.md` are what count.
 
-Then **stop** and show the user the finished Prototype, everything still open, and, if there are any, changed `DESIGN.md` entries to approve. The user judges its beauty; if they want changes, make them and update the record.
+Then **stop** and show the user the finished Prototype, what the review found and you fixed, in a few lines, everything still open, and, if there are any, changed `DESIGN.md` entries to approve. The user judges its beauty; if they want changes, make them and update the record.
 
 You may also propose entries for Personal Taste: things the user liked or rejected that hold for any project, in the exact wording to be added. Add only what they approve.
 
