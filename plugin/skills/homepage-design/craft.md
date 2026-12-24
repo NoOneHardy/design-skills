@@ -6,7 +6,7 @@ What separates a page people remember from a good opening with filler below it. 
 
 A scene shows its core message happening, in the world of the Unique Idea. A visitor who can't read the language should still guess what each one is about.
 
-- Write down for each section, before building it, **what is seen, what changes, and what the visitor can do or notice**. "A headline beside a photo" isn't an answer. If the message is that something lasts, show it lasting.
+- Write down for each section, before building it, **what is seen, what it tells, and whether it moves, reacts or stands still**. "A headline beside a photo" isn't an answer. If the message is that something lasts, show it lasting.
 - The opening has the showpiece. The scenes below are smaller, and each uses the idea in another way: another scale, another moment, seen from the other side. Repeating the opening's artwork doesn't count.
 - A supplied photo becomes part of a scene: cropped hard, let into the artwork, continued by a drawing, lit and colored like the page. An untouched rectangle in a column is raw material.
 - Quiet areas are composed too. Emptiness points at something; an area that is only left over gets closed.
@@ -21,11 +21,16 @@ The page has an atmosphere: the material, light and depth everything in it share
 
 ## Motion
 
+- **Spend movement like money.** Beside the showpiece, one or two scenes move by themselves; the others are composed stills, or react only when the visitor acts. Two moving scenes never follow each other directly. A scene that tells its message as a still stays one.
+- Within a scene **one thing moves**. A zoom, a line drawing itself, a reveal and a label fading in are four movements for one sentence: keep the one that tells it, and let the rest be there from the start.
+- **Be brisk.** Outside the showpiece, a movement is over in about a second, and what it reveals can be read from the start. If the visitor would have to wait, it is too slow.
+- What surrounds everything, such as light, water or grain, either rests or moves at one slow, even pace. It doesn't speed up and stop again whenever something else happens.
 - Every movement behaves like the thing it shows: it has weight, speeds up, slows down, and overshoots or settles only if the real thing would. Constant speed is for machines and clocks.
 - Let causes lead effects: what moves arrives first, and what it touches follows a little later and more slowly. Parts of one change overlap instead of starting and stopping together.
 - Interrupting, reversing and replaying continue from the current position and speed, without a jump.
 - Scrolling to a scene, starting it and showing its result is one movement for the visitor, not three.
 - **Watch it move.** A still can't show bad motion. Take 8 to 12 frames of each movement at even intervals, put them side by side in one image, and compare the steps: they grow and shrink smoothly, no frame is ugly, nothing pops in. Look at the frames at both edges of a movement above all.
+- **Keep it smooth by drawing less**: 60 frames per second on an ordinary computer and phone. Reach that with smaller or simpler artwork, prepared pictures and pauses outside the screen. Lowering the resolution while something moves shows as flicker and jumps. Measure with a browser that draws on the graphics card; `design-review` says how.
 
 ## Controls
 
@@ -43,6 +48,7 @@ Controls on a Homepage are part of the artwork. Design them for this one interac
 The first complete version is a sketch. Do this pass on every direction and every full page before any test or review, and give it more time than building the sketch took.
 
 1. Look at each scene alone, in a screenshot at 360 and 1440 px, and answer: what is the one thing I look at? Would I stop scrolling here? Would this scene fit a competitor's page?
+   Then scroll through the whole page once without stopping: if you keep waiting for things or your eye is pulled about, take movement away.
 2. Look at each join, with the end of one scene and the start of the next in one screenshot.
 3. Look at the frames of each movement, and at each control enlarged and in every state.
 4. Name the **weakest scene, join, movement and control**, and redesign them; adjusting sizes and colors is not a redesign. Then look again.
