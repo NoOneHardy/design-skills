@@ -11,6 +11,7 @@ A scene shows its core message happening, in the world of the Unique Idea. A vis
 - The opening has the showpiece. The scenes below are smaller, and each uses the idea in another way: another scale, another moment, seen from the other side. Repeating the opening's artwork doesn't count.
 - **One try-out per experience.** What the visitor could try in the opening is known from then on. A later scene about it builds on that: it says what it means, compares or explains, as a composed still.
 - **Size follows importance.** An illustration that supports a fact stays smaller than the scenes that carry the story, and the last scene before the footer is finished as carefully as the first.
+- **Few of a kind.** Repeat a motif only as often as its message needs: "many" is told by a handful drawn well, and a field full of the same thing turns into wallpaper. Take copies away until the message would suffer.
 - A supplied photo becomes part of a scene: cropped hard, let into the artwork, continued by a drawing, lit and colored like the page. An untouched rectangle in a column is raw material.
 - Quiet areas are composed too. Emptiness points at something; an area that is only left over gets closed.
 
