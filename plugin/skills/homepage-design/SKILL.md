@@ -127,7 +127,7 @@ The idea earns its place when the visitor understands the promise **through** it
 ### The story
 
 - **The opening** says the promise, shows the idea and offers the call to action, on the first screen of both devices. It shows the event **happening**, not the situation before it: something visibly changes in the first seconds, without being asked, and comes to rest in a picture that still tells it.
-- **Proof follows the promise directly.** The strongest proof is the product itself at work.
+- **Proof follows the promise directly.** The strongest proof is the product itself at work. If the opening has already let the visitor try it, that proof is given: the next section shows what it is worth to them.
 - **The biggest objection gets its answer** before the page asks for the action again.
 - **The page ends with one clear next step**, and with what a visitor expects down there, such as contact and legal links.
 

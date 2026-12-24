@@ -8,6 +8,7 @@ A scene shows its core message happening, in the world of the Unique Idea. A vis
 
 - Write down for each section, before building it, **what is seen, what it tells, and whether it moves, reacts or stands still**. "A headline beside a photo" isn't an answer. If the message is that something lasts, show it lasting.
 - The opening has the showpiece. The scenes below are smaller, and each uses the idea in another way: another scale, another moment, seen from the other side. Repeating the opening's artwork doesn't count.
+- **One try-out per experience.** What the visitor could try in the opening is known from then on. A later scene about it builds on that: it says what it means, compares or explains, as a composed still.
 - A supplied photo becomes part of a scene: cropped hard, let into the artwork, continued by a drawing, lit and colored like the page. An untouched rectangle in a column is raw material.
 - Quiet areas are composed too. Emptiness points at something; an area that is only left over gets closed.
 
@@ -33,6 +34,8 @@ The page has an atmosphere: the material, light and depth everything in it share
 - **Keep it smooth by drawing less**: 60 frames per second on an ordinary computer and phone. Reach that with smaller or simpler artwork, prepared pictures and pauses outside the screen. Lowering the resolution while something moves shows as flicker and jumps. Measure with a browser that draws on the graphics card; `design-review` says how.
 
 ## Controls
+
+**A control earns its place** by telling the visitor something new about the offer, or by taking them a step further. A movement that has made its point plays once, with one good example chosen for the visitor, and rests; trying it with other values adds work and no answer.
 
 Controls on a Homepage are part of the artwork. Design them for this one interaction, at the same level of finish as the opening.
 
