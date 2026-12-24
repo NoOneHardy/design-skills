@@ -50,7 +50,7 @@ Build three with a finished look: the surface as well as the structure, since th
 - **One HTML file each**, with scripts, styles, fonts and icons embedded, that works offline. Embed only fonts and icons whose license allows it. Name the files `a.html`, `b.html` and `c.html`.
 - In New and Redesign, each also has **its own look**. Read [color-and-type.md](color-and-type.md) with the file your skill adds to it, and settle the three pairings of color and type on its specimen first. In Extend, all three wear the existing one, read from `DESIGN.md` or, without that file, from the code and design documents.
 
-Use each one yourself before the review: do the main task at 360 and 1440 px, look at the screenshots, and rework what breaks, overlaps, is cut off or looks unfinished.
+Use each one yourself before the review: do the main task at 360 and 1440 px, look at the screenshots, and rework what breaks, overlaps, is cut off or looks unfinished. Then put screenshots of the whole page at 320, 430, 500, 600, 768 and 1024 px side by side and do the same: layouts and drawings break most often just before the width where they change.
 
 Then call `design-review` for a **Light Review** of all three together, with the Brief. Fix every Blocking Failure and repeat its retest steps.
 
@@ -77,7 +77,7 @@ Done when the approved entries are written, or there was nothing to propose.
 1. Build the states that the chosen Prototype doesn't show yet. Those that normal use can't reach get a **switch outside the design**: a small, closed control at the edge of the page, labeled as belonging to the Prototype, covering nothing.
 2. Call `design-review` for a **Detailed Review** with the Brief. If `DESIGN.md` describes this design, name that file too, so that the reviewer checks conformity once its report is complete.
 3. Fix Blocking and Major findings, and Minor ones where that is simple. Fix by changing or removing something before you add something, and look at the whole screen afterwards: several small additions can bury a clear design.
-4. Check the fixes yourself: repeat the retest steps of each fixed finding, then do the main task once more at 360 and 1440 px, in case a fix broke something else. A Blocking finding is fixed only when its retest passes.
+4. Check the fixes yourself: repeat the retest steps of each fixed finding, then do the main task once more at 360 and 1440 px and look at the widths between them again, in case a fix broke something else. A Blocking finding is fixed only when its retest passes.
 
 There is one review and one round of fixes; the user judges the result next. Another review happens only if they ask for it.
 
