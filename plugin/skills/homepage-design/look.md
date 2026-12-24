@@ -31,6 +31,7 @@ The excerpt is the opening itself: headline at full size, one sentence below it,
 Plan the artwork before the layout, at the size where it dominates a screen, and give it the largest share of your time.
 
 - Draw it with whatever suits the subject: SVG, canvas, WebGL, CSS, type itself. Derive its form from real structure, such as a route, a cross-section, a measurement or a pattern of use, instead of blobs, floating shapes and glow.
+- **Then draw it; don't plot it.** Real data is the skeleton. Leave out most of it, exaggerate what matters, and give one element the strongest color and the most contrast, so that the eye lands there first and reads the story from it. If everything is there in equal weight, it is a texture.
 - Give it depth and finish: a consistent light, line weight and grain, detail that rewards a second look, and a clear shape from afar.
 - Look at it alone at full size. If it looks like clip art, a chart or a placeholder, simplify it to one strong form or choose another kind of artwork.
 - Large photos: crop for a clear subject and an empty area for the words, choose a separate crop for the phone, and treat all images of the page alike.

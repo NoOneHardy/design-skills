@@ -74,8 +74,8 @@ A direction is a page from its **opening through its first proof section**, fini
 
 1. **Find the Unique Ideas** as described below and plan three directions. Write one sentence for each: its composition, how it tells the story, what the visitor does, its idea. If one sentence fits two of them, replace one.
 2. **Settle the three looks**, as the flow's step 3 says, with [look.md](look.md) as this skill's own file.
-3. **Build them** as `a.html`, `b.html` and `c.html` in a folder `directions/`, with the same words in all three, following "The page" below.
-4. **Check them yourself**: use each at 360 and 1440 px, look at a screenshot of every screenful, and rework what breaks or looks unfinished. Then run the test of the swapped name: hide the logo and put a competitor's name in. If the page still fits, the idea isn't there yet.
+3. **Build them** as `a.html`, `b.html` and `c.html` in a folder `directions/`, with the same words in all three, following "The page" below and [craft.md](craft.md). Read that file now.
+4. **Do the craft pass** from craft.md on each, then use each at 360 and 1440 px and fix what breaks. Then run the test of the swapped name: hide the logo and put a competitor's name in. If the page still fits, the idea isn't there yet.
 5. **Run the first-glance test** on each opening.
 
 A Light Review isn't needed here; it comes in stage two.
@@ -111,7 +111,7 @@ Build three complete pages in the chosen direction, in a folder `pages/` beside 
 
 In Extend, all three wear the site's existing look and navigation. They also differ in their opening, so run the first-glance test on them here. If the site has a Unique Idea, all three keep it, and each finds a different way for it to carry this page's promise. Otherwise each has one of its own.
 
-Check them yourself as in stage one, along the whole page. Then follow the flow's step 3 for the **Light Review** and step 4 for the choice, with these differences:
+In New and Redesign, most of the page is new in this stage, and it deserves the care the opening got. Plan every scene and every join as [craft.md](craft.md) describes, then do its **craft pass** along the whole page and use each page at both widths. Then follow the flow's step 3 for the **Light Review** and step 4 for the choice, with these differences:
 
 - After a second rejection, go back to the **choice of direction**, and from there on with the direction the user picks. In Extend, go back to the Brief.
 - Only the chosen page is copied into the project. Now delete the directions and the other pages.
@@ -122,11 +122,11 @@ Check them yourself as in stage one, along the whole page. Then follow the flow'
 
 Look for **a truth about the product that can become a visual event**: something it does, changes, measures, is made of or stands for, that can be seen happening. Strike candidates that decorate without explaining.
 
-The idea earns its place when the visitor understands the promise **through** it: they see, or better do, what the product does. It is loudest in the opening, and returns smaller where the story needs it: as a transition, a way of showing proof, a detail in the footer. Everything around it is calm enough to let it be the thing people describe later. One idea per page.
+The idea earns its place when the visitor understands the promise **through** it: they see, or better do, what the product does. It is loudest in the opening, and returns smaller where the story needs it: as a transition, a way of showing proof, a detail in the footer. One idea per page, and every scene lives in its world; what competes with it goes.
 
 ### The story
 
-- **The opening** says the promise, shows the idea and offers the call to action, on the first screen of both devices.
+- **The opening** says the promise, shows the idea and offers the call to action, on the first screen of both devices. It shows the event **happening**, not the situation before it: something visibly changes in the first seconds, without being asked, and comes to rest in a picture that still tells it.
 - **Proof follows the promise directly.** The strongest proof is the product itself at work.
 - **The biggest objection gets its answer** before the page asks for the action again.
 - **The page ends with one clear next step**, and with what a visitor expects down there, such as contact and legal links.
@@ -154,7 +154,7 @@ Use anything a browser can do, WebGL and shaders included, as long as
 - **reduced motion** gets a version designed for it, showing the same content and the idea in a still form;
 - it runs smoothly on an ordinary phone.
 
-A page has **at most one showpiece**, and it carries the Unique Idea. Every movement has a trigger, a purpose and an end. What the visitor does by pointer also works by touch and keyboard, with visible focus and a name for every control. Artwork that tells something has a text that tells the same, and the headings alone give the story.
+A page has **at most one showpiece**, and it carries the Unique Idea. The other scenes have smaller moments of their own. Every movement has a trigger, a purpose and an end, and moves as craft.md describes. What the visitor does by pointer also works by touch and keyboard, with visible focus and a name for every control. Artwork that tells something has a text that tells the same, and the headings alone give the story.
 
 The page works like the real one: what is on it responds, and a form shows its result. A link that leaves the page opens a small note, marked as belonging to the Prototype, that names where it will lead.
 
