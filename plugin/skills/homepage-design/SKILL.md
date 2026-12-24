@@ -75,7 +75,7 @@ A direction is a page from its **opening through its first proof section**, fini
 1. **Find the Unique Ideas** as described below and plan three directions. Write one sentence for each: its composition, how it tells the story, what the visitor does, its idea. If one sentence fits two of them, replace one.
 2. **Settle the three looks**, as the flow's step 3 says, with [look.md](look.md) as this skill's own file.
 3. **Build them** as `a.html`, `b.html` and `c.html` in a folder `directions/`, with the same words in all three, following "The page" below and [craft.md](craft.md). Read that file now.
-4. **Do the craft pass** from craft.md on each, then use each at 360 and 1440 px and fix what breaks. Then run the test of the swapped name: hide the logo and put a competitor's name in. If the page still fits, the idea isn't there yet.
+4. **Do the craft pass** from craft.md on each, then use each at 360 and 1440 px, look at the widths between them as the flow's step 3 says, and fix what breaks. Then run the test of the swapped name: hide the logo and put a competitor's name in. If the page still fits, the idea isn't there yet.
 5. **Run the first-glance test** on each opening.
 
 A Light Review isn't needed here; it comes in stage two.
@@ -112,7 +112,7 @@ Build three complete pages in the chosen direction, in a folder `pages/` beside 
 
 In Extend, all three wear the site's existing look and navigation. They also differ in their opening, so run the first-glance test on them here. If the site has a Unique Idea, all three keep it, and each finds a different way for it to carry this page's promise. Otherwise each has one of its own.
 
-In New and Redesign, most of the page is new in this stage, and it deserves the care the opening got. Plan every scene and every join as [craft.md](craft.md) describes, then do its **craft pass** along the whole page and use each page at both widths. Then follow the flow's step 3 for the **Light Review** and step 4 for the choice, with these differences:
+In New and Redesign, most of the page is new in this stage, and it deserves the care the opening got. Plan every scene and every join as [craft.md](craft.md) describes, then do its **craft pass** along the whole page and use each page at both widths and look at those between. Then follow the flow's step 3 for the **Light Review** and step 4 for the choice, with these differences:
 
 - What the user, or whoever chooses for them, criticizes in the chosen page is a task even though the page won. Fix the cause before the Detailed Review; for a criticized movement or drawing that means redesigning it, not adjusting its speed or size.
 - After a second rejection, go back to the **choice of direction**, and from there on with the direction the user picks. In Extend, go back to the Brief.
@@ -133,6 +133,7 @@ The idea earns its place when the visitor understands the promise **through** it
   - The event is seen **happening** early: something visibly changes in the first seconds, without being asked, and comes to rest in a picture that still tells it. If the opening is stronger as a still, the showpiece follows directly below it and already shows at the edge of the first screen.
 - **Proof follows the promise directly.** The strongest proof is the product itself at work. If the opening has already let the visitor try it, that proof is given: the next section shows what it is worth to them.
 - **The biggest objection gets its answer** before the page asks for the action again.
+- **The call to action stays within reach.** On the phone, once the opening's has scrolled away, a slim one in the page's own style stays at the edge of the screen. It covers no content and leaves when the form or the last call to action appears.
 - **The page ends with one clear next step**, and with what a visitor expects down there, such as contact and legal links.
 
 Each section has one job and carries its core message. If a section could be removed without the visitor missing an answer, remove it, and let two messages share a section when one picture tells both.

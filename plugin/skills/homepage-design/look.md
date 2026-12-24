@@ -26,6 +26,8 @@ Name the place your palette comes from: a material, a landscape, a tool, a time 
 
 The excerpt is the opening itself: headline at full size, one sentence below it, the call to action, a rough block where the artwork goes, and three lines of running text on the page's second surface. Ask as well: would it be recognized as a thumbnail? Would you know it from the letters alone, with the color gone?
 
+**The style holds without the artwork.** Hide every picture on the specimen: color, type, spacing, lines, buttons and form fields alone should still look like a brand of its own, and like one the audience would trust with this offer. Artwork on top of an ordinary style makes a page people admire and don't choose.
+
 ## Artwork
 
 Plan the artwork before the layout, at the size where it dominates a screen, and give it the largest share of your time.
@@ -34,5 +36,6 @@ Plan the artwork before the layout, at the size where it dominates a screen, and
 - **Then draw it; don't plot it.** Real data is the skeleton. Leave out most of it, exaggerate what matters, and give one element the strongest color and the most contrast, so that the eye lands there first and reads the story from it. If everything is there in equal weight, it is a texture.
 - Give it depth and finish: a consistent light, line weight and grain, detail that rewards a second look, and a clear shape from afar.
 - **People know what real things look like.** Compare each drawing of an object, person or place with a photo of the real thing from the same angle: proportions, perspective, how the parts meet, how it stands or lies. A 3D model gives correct geometry and can still look wrong from an odd angle or with a wide lens. Whatever looks off gets a simpler view, a smaller size, or a photo in its place.
+- **Choose the manner of drawing for the audience.** Flat, simplified objects and furnished rooms put together from plain shapes look like a story game or a children's book, however well they are drawn. Unless that is the offer's world, show one object with real material and light, or go fully graphic with line, pattern and type, and leave out the scenery.
 - Look at it alone at full size. If it looks like clip art, a chart or a placeholder, simplify it to one strong form or choose another kind of artwork.
 - Large photos: crop for a clear subject and an empty area for the words, choose a separate crop for the phone, and treat all images of the page alike.

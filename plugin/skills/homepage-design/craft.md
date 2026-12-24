@@ -24,7 +24,7 @@ The page has an atmosphere: the material, light and depth everything in it share
 
 ## Motion
 
-- **Spend movement like money.** Beside the showpiece, one or two scenes move by themselves; the others are composed stills, or react only when the visitor acts. Two moving scenes never follow each other directly. A scene that tells its message as a still stays one.
+- **Spend movement like money.** Beside the showpiece, one or two scenes further down move by themselves, subtly and once: a page whose only movement is its opening seems to fall asleep. The others are composed stills, or react only when the visitor acts. Two moving scenes never follow each other directly. A scene that tells its message as a still stays one.
 - Within a scene **one thing moves**. A zoom, a line drawing itself, a reveal and a label fading in are four movements for one sentence: keep the one that tells it, and let the rest be there from the start.
 - **Be brisk.** Outside the showpiece, a movement is over in about a second, and what it reveals can be read from the start. If the visitor would have to wait, it is too slow.
 - What surrounds everything, such as light, water or grain, either rests or moves at one slow, even pace. It doesn't speed up and stop again whenever something else happens.
@@ -56,6 +56,7 @@ The first complete version is a sketch. Do this pass on every direction and ever
 
 1. Look at each scene alone, in a screenshot at 360 and 1440 px, and answer: what is the one thing I look at? Would I stop scrolling here? Would this scene fit a competitor's page?
    Then scroll through the whole page once without stopping: if you keep waiting for things or your eye is pulled about, take movement away. Measure the height of each scene in screens: one that is much taller than the others has to be worth it, or gets shorter.
+   Look at drawings with several parts or labels at the widths between as well. Parts that grow with the page inside a frame of fixed height run into each other: let the whole drawing scale as one, labels included.
 2. Look at each join, with the end of one scene and the start of the next in one screenshot.
 3. Look at the frames of each movement, and at each control enlarged and in every state.
 4. Name the **weakest scene, join, movement and control**, and redesign them; adjusting sizes and colors is not a redesign. Then look again.
