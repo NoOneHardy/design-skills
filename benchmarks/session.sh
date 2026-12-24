@@ -59,7 +59,8 @@ run_session() {
     [[ -f $f ]] && hide+=(--ro-bind "$out/empty" "$f")
   done
 
-  env -u CLAUDECODE -u CLAUDE_CODE_ENTRYPOINT -u CLAUDE_CODE_SESSION_ID \
+  # Without the ceiling of 0, claude -p stops a reviewer in the background 10 minutes after the last turn.
+  env -u CLAUDECODE -u CLAUDE_CODE_ENTRYPOINT -u CLAUDE_CODE_SESSION_ID CLAUDE_CODE_PRINT_BG_WAIT_CEILING_MS=0 \
   bwrap --ro-bind / / --dev-bind /dev /dev --proc /proc --bind "$HOME/.claude" "$HOME/.claude" --bind "$HOME/.claude.json" "$HOME/.claude.json" \
     "${hide[@]}" --bind "$out/projects" "$HOME/.claude/projects" --bind "$out/tmp" /tmp --bind "$out/work" /tmp/work --ro-bind "$out/plugin" /tmp/plugin \
     --ro-bind "$PLAYWRIGHT_DIR" /tmp/playwright --unshare-pid --die-with-parent --chdir /tmp/work \
