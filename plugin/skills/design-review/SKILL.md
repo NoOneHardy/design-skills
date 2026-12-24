@@ -32,6 +32,8 @@ Done when you hold a Brief or a Review Context the user has confirmed.
 Find the first of these that works, and prove it by opening the design with it:
 
 1. **Playwright with a throwaway profile**, the default. Look for it in the project, globally and as an MCP server; an MCP server counts only if it runs isolated from the user's own profile. An installed Chrome or Edge can serve as its browser. If Playwright is missing, ask before installing it, and offer a temporary folder outside the project as the place.
+
+   If the design animates or draws on a canvas, let the browser use the graphics card: headless browsers often draw in software, which makes every check slow and movement jerky. With Playwright's full Chromium, for example: `chromium.launch({channel: 'chromium', args: ['--enable-gpu', '--ignore-gpu-blocklist', '--use-angle=vulkan', '--enable-features=Vulkan']})`, or `--use-angle=metal` on a Mac and `--use-angle=d3d11` on Windows. The WebGL renderer's name shows whether it worked; "SwiftShader" and "llvmpipe" mean software. Put the options that worked into `Access`, and add "draws in software, smoothness can't be judged" if none did.
 2. **Claude in Chrome**, when the user chooses it or the design is behind a login. The user logs in themselves in a tab, then tells you it is ready. If they'd rather not, ask for screenshots. Passwords stay with the user: decline one that is offered.
 3. **Screenshots or source**, when no browser is available or the user declines the install. Every check that needs interaction will be Unverified.
 
