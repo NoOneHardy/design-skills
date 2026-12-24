@@ -135,7 +135,7 @@ The idea earns its place when the visitor understands the promise **through** it
 - **The biggest objection gets its answer** before the page asks for the action again.
 - **The page ends with one clear next step**, and with what a visitor expects down there, such as contact and legal links.
 
-Each section has one job and carries its core message. If a section could be removed without the visitor missing an answer, remove it.
+Each section has one job and carries its core message. If a section could be removed without the visitor missing an answer, remove it, and let two messages share a section when one picture tells both.
 
 ### The composition
 

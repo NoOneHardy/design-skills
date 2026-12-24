@@ -7,6 +7,7 @@ What separates a page people remember from a good opening with filler below it. 
 A scene shows its core message happening, in the world of the Unique Idea. A visitor who can't read the language should still guess what each one is about.
 
 - Write down for each section, before building it, **what is seen, what it tells, and whether it moves, reacts or stands still**. "A headline beside a photo" isn't an answer. If the message is that something lasts, show it lasting.
+- **A picture tells more than its words.** Cover the text: the picture still says something about the offer. Cover the picture: something is missing. Drawing the number or the object that the headline names, once or in rows, adds nothing. A message without such a picture gets no scene of its own; its words go into the neighboring scene that already shows it.
 - The opening has the showpiece. The scenes below are smaller, and each uses the idea in another way: another scale, another moment, seen from the other side. Repeating the opening's artwork doesn't count.
 - **One try-out per experience.** What the visitor could try in the opening is known from then on. A later scene about it builds on that: it says what it means, compares or explains, as a composed still.
 - **Size follows importance.** An illustration that supports a fact stays smaller than the scenes that carry the story, and the last scene before the footer is finished as carefully as the first.
@@ -32,6 +33,7 @@ The page has an atmosphere: the material, light and depth everything in it share
 - Let causes lead effects: what moves arrives first, and what it touches follows a little later and more slowly. Parts of one change overlap instead of starting and stopping together.
 - Interrupting, reversing and replaying continue from the current position and speed, without a jump.
 - Scrolling to a scene, starting it and showing its result is one movement for the visitor, not three.
+- **Scrolling is the visitor's time.** A scene that holds the page still while scrolling drives it takes at most two extra screen heights from start to end, on both devices, and there is at most one on a page. Fit the story to that length: three to five stages, with similar steps joined into one and small steps left to the text. Reaching a stage starts its movement, which then plays at its own natural pace.
 - **Watch it move.** A still can't show bad motion. Take 8 to 12 frames of each movement at even intervals, put them side by side in one image, and compare the steps: they grow and shrink smoothly, no frame is ugly, nothing pops in. Look at the frames at both edges of a movement above all.
 - **Keep it smooth by drawing less**: 60 frames per second on an ordinary computer and phone. Reach that with smaller or simpler artwork, prepared pictures and pauses outside the screen. Lowering the resolution while something moves shows as flicker and jumps. Measure with a browser that draws on the graphics card; `design-review` says how.
 
@@ -53,7 +55,7 @@ Controls on a Homepage are part of the artwork. Design them for this one interac
 The first complete version is a sketch. Do this pass on every direction and every full page before any test or review, and give it more time than building the sketch took.
 
 1. Look at each scene alone, in a screenshot at 360 and 1440 px, and answer: what is the one thing I look at? Would I stop scrolling here? Would this scene fit a competitor's page?
-   Then scroll through the whole page once without stopping: if you keep waiting for things or your eye is pulled about, take movement away.
+   Then scroll through the whole page once without stopping: if you keep waiting for things or your eye is pulled about, take movement away. Measure the height of each scene in screens: one that is much taller than the others has to be worth it, or gets shorter.
 2. Look at each join, with the end of one scene and the start of the next in one screenshot.
 3. Look at the frames of each movement, and at each control enlarged and in every state.
 4. Name the **weakest scene, join, movement and control**, and redesign them; adjusting sizes and colors is not a redesign. Then look again.
