@@ -37,6 +37,19 @@ The user compares the files in `compare/` on a phone and a desktop width and say
 
 Judge only the finished page, never how the session got there.
 
+## Result, December 2026
+
+| Brief | The user preferred |
+|---|---|
+| The private Brief, `listening-tunnel`, `boat-course` | the skill; `boat-course` only on its second run |
+| Two unfamiliar Briefs | the Baseline, both times narrowly |
+
+No Detailed Review of the skill's pages found a Blocking Failure.
+
+**The first pass criterion isn't met.** The skill was tuned between these runs, so the three wins say less than the two losses. Fresh agents made both choices in every run, and style was a main reason for both losses.
+
+The maintainer accepted the skill after a run by hand instead: a page for a real product, where they approved the Brief and made both choices. They preferred that page to the Baseline's, which they found overloaded with interaction. That was one page, not blind, and compared before its Detailed Review.
+
 ## Limits
 
 - `homepage-design` must not contain anything taken from a result for these Briefs, since that would give away an answer.
