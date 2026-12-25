@@ -19,7 +19,7 @@ Use the design **through its interface**: real clicks, taps and key presses, and
 
 ## Limits by kind
 
-- **Prototype**: use everything. Its data is fake and its code quality is irrelevant.
+- **Prototype**: use everything. Its data is fake and its code quality is irrelevant. A "Sample" tag or an "AI-generated" label marks a stand-in for something real, and a link may open a note that names its target instead of leaving the page; none of these is a defect.
 - **Live interface**: navigate, filter and open forms. Stop before any control that submits, saves, deletes, sends or buys. If you can't tell what a control does, treat it as one of those. The part of the task behind it is Unverified.
 - **Behind a login**: the user has logged in; use the tab you were given. If the session ends, stop and say so. Never ask for or enter a password.
 - **Screenshots or source**: every check that needs interaction is Unverified.

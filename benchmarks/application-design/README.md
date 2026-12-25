@@ -20,8 +20,10 @@ export FRONTEND_DESIGN_DIR=<folder of the frontend-design plugin>
 ./run.sh skill inventory <new folder>/skill &
 ./run.sh baseline inventory <new folder>/baseline &
 wait
-./blind.sh <new folder>/compare <new folder>/key.txt <new folder>/skill/work/design.html <new folder>/baseline/work/design.html
+../blind.sh <new folder>/compare <new folder>/key.txt <new folder>/skill/work/design.html <new folder>/baseline/work/design.html
 ```
+
+If a session stops early, for example at a usage limit, run the same command with `CONTINUE=1` in front of it.
 
 The user compares the files in `compare/` on a phone and a desktop width and says which they prefer and how clearly, before anyone opens the key. A design made by the user is compared separately, since they would recognize it.
 

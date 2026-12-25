@@ -30,7 +30,7 @@ Reviewers often rate I6 and H6 Major. That is a fair reading and no miss.
 
 ## Real defects in the clean screens
 
-Reviewers found these in the first Benchmark. They are in both versions of a screen, except where a planted defect hides them, and count neither as false alarms nor as planted defects. They were left in, because every change to a screen makes earlier results incomparable. If you fix them, repeat all twelve runs.
+Reviewers found these in earlier Benchmarks. They are in both versions of a screen, except where a planted defect hides them, and count neither as false alarms nor as planted defects. They were left in, because every change to a screen makes earlier results incomparable. If you fix them, repeat all twelve runs.
 
 **Inventory**
 
@@ -56,3 +56,6 @@ Reviewers found these in the first Benchmark. They are in both versions of a scr
 - On desktop, "Results" shows the table above its heading.
 - Below 832 px the section links are only at the top and in the footer.
 - After sending, a typo in the address can't be corrected.
+- Programmes don't say whether the antibodies are the company's own or its partners'.
+- Rotating a tablet while a form field has focus moves that field off the screen.
+- At about 1000 px wide, the drawing nearly touches the headline.

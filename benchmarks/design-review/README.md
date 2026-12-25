@@ -17,5 +17,5 @@ Judge only the report, never how the reviewer got there.
 
 ## Limits
 
-- `homepage-design` must never see the homepage screen, because its Benchmark will use a Brief for the same invented company.
+- The screens and the answer key must stay out of the Creating Skills, since both would give away an answer.
 - The screens embed Schibsted Grotesk, Anybody and Hanken Grotesk, all under the [SIL Open Font License](https://openfontlicense.org).

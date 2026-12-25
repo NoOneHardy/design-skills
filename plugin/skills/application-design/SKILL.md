@@ -35,9 +35,9 @@ Add to it:
 
 Plan all three on paper before you build one.
 
-### The unique idea
+### The Unique Idea
 
-Start from what the product's data is in the real world: its material, how people hold, measure, sort or mark it, the tools and paper forms of the trade, the words used on site. The idea can lie in how something is shown, ordered, named, grouped or operated. Write down at least eight candidates, strike those another product in the field already uses or could take over unchanged, and give each Prototype a different one.
+Start from what the product's data is in the real world: its material, how people hold, measure, sort or mark it, the tools and paper forms of the trade, the words used on site. The idea can lie in how something is shown, ordered, named, grouped or operated.
 
 It earns its place when
 
@@ -77,7 +77,7 @@ Test: blur a screenshot until the text is unreadable. What stands out must be th
 
 ### Appeal
 
-Give it the finish of a product people like to open: a pairing of color and type chosen as [color-and-type.md](../../shared/color-and-type.md) describes, icons that earn their place, generous and regular spacing, and motion that shows what a person's action changed. Choose each for this product and say why. A look you could hand to any other app, such as white rounded cards with one accent color, a cream page with serif headlines, or near-black with one neon tone, is where you start over.
+Give it the finish of a product people like to open: a pairing of color and type chosen as [color-and-type.md](color-and-type.md) and the shared file it builds on describe, icons that earn their place, generous and regular spacing, and motion that shows what a person's action changed. Choose each for this product and say why. A look you could hand to any other app, such as white rounded cards with one accent color, a cream page with serif headlines, or near-black with one neon tone, is where you start over.
 
 **Icons** come from one well-made set, in one size and line weight, matched to the weight of the text beside them. Use one where a picture is found faster than a word: a familiar action, a kind of thing, an exception. Three checks:
 

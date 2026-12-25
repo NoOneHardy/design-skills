@@ -12,7 +12,9 @@ Done when the three answers and the comparison are written down. The answers go 
 
 Do the main task from the basis at a phone and a desktop width. Note the first click, wrong turns, waiting and doubt. Then answer the questions for this type of design:
 
-- **Homepage** (makes someone understand and remember a product): Are the offer and the next action clear at once? Does every link and call to action lead where it says? Is there a detail only this product could have? Put a competitor's name in: if the page still fits perfectly, it is generic.
+- **Homepage** (makes someone understand and remember a product, organization, person, event or place): Does every link and call to action lead where it says? Two things decide how good it is, so give each its own result:
+  - **Clarity**: from the first screen, could a stranger say what is offered, for whom and what to do next? Does proof follow the promise, and is the most obvious doubt answered? Report effects that delay or cover the offer.
+  - **Memorability**, which includes uniqueness: look away and write down what stuck. Name the idea only this product could have, and say whether it helps to understand or remember the promise. Put a competitor's name in: if the page still fits perfectly, it is generic, however polished. An effect that explains nothing doesn't count as an idea.
 - **Application** (gets a task done): Can someone spot the priority item, finish the task, recover from a mistake, and return without losing their place, filters, sorting or input? Do counts, totals and status agree everywhere, before and after a change? Try the empty, no-result and error states you can reach. Three things decide how good it is, so give each its own result:
   - **Usability**: the questions above, plus restraint. Report elements that support no decision, facts shown more than once, and detail that is only needed after opening something.
   - **Contrast between relevant and less relevant**: look at a blurred or shrunken screenshot of the main screen. What stands out must be what matters most now, and the rest must step back in clear levels, through color and weight and not through position alone. Report a screen where everything has the same strength, and one where several things shout at once.
@@ -57,6 +59,6 @@ A few sentences on beauty and originality, in words, without a score or grade. S
 
 ## Checks to report
 
-Core task on phone, core task on desktop, essential controls by keyboard and with names, input kept, values correct, first impression matches the priority, the questions for the design's type (for an Application: usability, contrast between relevant and less relevant, uniqueness), form fits purpose, color has a job, 360 / 768 / 1440 px and between, keyboard order, visible focus, zoom and reflow, contrast, names and announcements, touch targets, self-starting movement, reduced motion, motion.
+Core task on phone, core task on desktop, essential controls by keyboard and with names, input kept, values correct, first impression matches the priority, the questions for the design's type (for a Homepage: clarity, memorability; for an Application: usability, contrast between relevant and less relevant, uniqueness), form fits purpose, color has a job, 360 / 768 / 1440 px and between, keyboard order, visible focus, zoom and reflow, contrast, names and announcements, touch targets, self-starting movement, reduced motion, motion.
 
 Done when each of these has a result and the opinion is written.
