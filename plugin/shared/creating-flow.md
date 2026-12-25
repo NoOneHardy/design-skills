@@ -77,13 +77,13 @@ Done when the approved entries are written, or there was nothing to propose.
 1. Build the states that the chosen Prototype doesn't show yet. Those that normal use can't reach get a **switch outside the design**: a small, closed control at the edge of the page, labeled as belonging to the Prototype, covering nothing.
 2. Call `design-review` for a **Detailed Review** with the Brief. If `DESIGN.md` describes this design, name that file too, so that the reviewer checks conformity once its report is complete.
 3. Fix Blocking and Major findings, and Minor ones where that is simple. Fix by changing or removing something before you add something, and look at the whole screen afterwards: several small additions can bury a clear design.
-4. Check the fixes yourself: repeat the retest steps of each fixed finding, then do the main task once more at 360 and 1440 px and look at the widths between them again, in case a fix broke something else. A Blocking finding is fixed only when its retest passes.
+4. Check the fixes yourself: repeat the retest steps of each fixed finding, then do the main task once more at 360 and 1440 px and look at the widths between them again, in case a fix broke something else. A Blocking finding is fixed only when its retest passes: keep working on that one, if needed by replacing the part that causes it. If it still fails, the design isn't finished, and that is the first thing you tell the user in step 7.
 
 There is one review and one round of fixes; the user judges the result next. Another review happens only if they ask for it.
 
 Where the design departs from `DESIGN.md`, correct the design, or note the departure as a change to propose in step 7.
 
-Done when every Blocking and Major finding passes its retest or, for a Major one that couldn't be fixed, is noted as open.
+Done when every Blocking and Major finding passes its retest or is noted as open.
 
 ## 7. Handover
 
