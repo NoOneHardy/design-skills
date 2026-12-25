@@ -1,4 +1,4 @@
-# Craft: sections, seams, motion and controls
+# Craft: sections, joins, motion and controls
 
 What separates a page people remember from a good opening with filler below it. Read this before you build in either stage, and work through the craft pass at the end.
 
@@ -6,16 +6,16 @@ What separates a page people remember from a good opening with filler below it. 
 
 A scene shows its core message happening, in the world of the Unique Idea. A visitor who can't read the language should still guess what each one is about.
 
-- Write down for each section, before building it, **what is seen, what it tells, and whether it moves, reacts or stands still**. "A headline beside a photo" isn't an answer. If the message is that something lasts, show it lasting.
+- Write down for each section, before building it, **what is seen, what it tells, and whether it moves, reacts or stands still**. "A headline beside a photo" isn't an answer. If the message is that something fits, show it fitting.
 - **A picture tells more than its words.** Cover the text: the picture still says something about the offer. Cover the picture: something is missing. Drawing the number or the object that the headline names, once or in rows, adds nothing. A message without such a picture gets no scene of its own; its words go into the neighboring scene that already shows it.
-- The opening has the showpiece. The scenes below are smaller, and each uses the idea in another way: another scale, another moment, seen from the other side. Repeating the opening's artwork doesn't count.
+- The scenes below the showpiece are smaller, and each uses the idea in another way: another scale, another moment, seen from the other side. Repeating the opening's artwork doesn't count.
 - **One try-out per experience.** What the visitor could try in the opening is known from then on. A later scene about it builds on that: it says what it means, compares or explains, as a composed still.
 - **Size follows importance.** An illustration that supports a fact stays smaller than the scenes that carry the story, and the last scene before the footer is finished as carefully as the first.
 - **Few of a kind.** Repeat a motif only as often as its message needs: "many" is told by a handful drawn well, and a field full of the same thing turns into wallpaper. Take copies away until the message would suffer.
 - A supplied photo becomes part of a scene: cropped hard, let into the artwork, continued by a drawing, lit and colored like the page. An untouched rectangle in a column is raw material.
 - Quiet areas are composed too. Emptiness points at something; an area that is only left over gets closed.
 
-## One world, without seams
+## One world, without visible joins
 
 The page has an atmosphere: the material, light and depth everything in it shares. Carry it from the first pixel to the footer.
 

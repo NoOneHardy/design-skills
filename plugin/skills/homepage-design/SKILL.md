@@ -112,7 +112,7 @@ Build three complete pages in the chosen direction, in a folder `pages/` beside 
 
 In Extend, all three wear the site's existing look and navigation. They also differ in their opening, so run the first-glance test on them here. If the site has a Unique Idea, all three keep it, and each finds a different way for it to carry this page's promise. Otherwise each has one of its own.
 
-In New and Redesign, most of the page is new in this stage, and it deserves the care the opening got. Plan every scene and every join as [craft.md](craft.md) describes, then do its **craft pass** along the whole page and use each page at both widths and look at those between. Then follow the flow's step 3 for the **Light Review** and step 4 for the choice, with these differences:
+Most of the page is new in this stage, and it deserves the care of an opening. Plan every scene and every join as [craft.md](craft.md) describes; in Extend, read that file now and apply it within the site's look. Then do its **craft pass** along the whole page, use each page at both widths, look at those between, and run the test of the swapped name from stage one. Then follow the flow's step 3 for the **Light Review** and step 4 for the choice, with these differences:
 
 - What the user, or whoever chooses for them, criticizes in the chosen page is a task even though the page won. Fix the cause before the Detailed Review; for a criticized movement or drawing that means redesigning it, not adjusting its speed or size.
 - After a second rejection, go back to the **choice of direction**, and from there on with the direction the user picks. In Extend, go back to the Brief.
@@ -159,7 +159,7 @@ Use anything a browser can do, WebGL and shaders included, as long as
 - **reduced motion** gets a version designed for it, showing the same content and the idea in a still form;
 - it runs smoothly on an ordinary phone.
 
-A page has **at most one showpiece**, and it carries the Unique Idea. The other scenes have smaller moments of their own. Every movement has a trigger, a purpose and an end, and moves as craft.md describes. What the visitor does by pointer also works by touch and keyboard, with visible focus and a name for every control. Artwork that tells something has a text that tells the same, and the headings alone give the story.
+A page has **at most one showpiece**, and it carries the Unique Idea. How much the other scenes move, and how, is in craft.md. Every movement has a trigger, a purpose and an end. What the visitor does by pointer also works by touch and keyboard, with visible focus and a name for every control. Artwork that tells something has a text that tells the same, and the headings alone give the story.
 
 The page works like the real one: what is on it responds, and a form shows its result. A link that leaves the page opens a small note, marked as belonging to the Prototype, that names where it will lead.
 
